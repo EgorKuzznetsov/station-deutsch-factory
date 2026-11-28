@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T20:22:17Z",
+ "updated": "2026-11-28T21:12:42Z",
  "weights": {
   "translate": 1.3,
   "find_error": 1.3,
@@ -22,12 +22,12 @@
   },
   "tiktok": {
    "count": 4,
-   "views": 1767,
-   "avg": 442,
-   "likes": 25,
+   "views": 1855,
+   "avg": 464,
+   "likes": 26,
    "comments": 0,
    "accountVideos": 4,
-   "accountViews": 1767,
+   "accountViews": 1855,
    "connected": true
   }
  },
@@ -47,7 +47,7 @@
    "date": "2026-11-28",
    "views": {
     "youtube": 193,
-    "tiktok": 1379
+    "tiktok": 1467
    },
    "videos": {
     "youtube": 2,
@@ -56,6 +56,22 @@
   }
  ],
  "slots": {
+  "09:00": {
+   "youtube": {
+    "count": 1,
+    "views": 7,
+    "avg": 7,
+    "likes": 1,
+    "comments": 0
+   },
+   "tiktok": {
+    "count": 0,
+    "views": 0,
+    "avg": 0,
+    "likes": 0,
+    "comments": 0
+   }
+  },
   "12:00": {
    "youtube": {
     "count": 2,
@@ -66,8 +82,8 @@
    },
    "tiktok": {
     "count": 1,
-    "views": 466,
-    "avg": 466,
+    "views": 525,
+    "avg": 525,
     "likes": 9,
     "comments": 0
    }
@@ -82,18 +98,34 @@
    },
    "tiktok": {
     "count": 3,
-    "views": 1301,
-    "avg": 434,
-    "likes": 16,
+    "views": 1330,
+    "avg": 443,
+    "likes": 17,
+    "comments": 0
+   }
+  },
+  "21:00": {
+   "youtube": {
+    "count": 0,
+    "views": 0,
+    "avg": 0,
+    "likes": 0,
+    "comments": 0
+   },
+   "tiktok": {
+    "count": 0,
+    "views": 0,
+    "avg": 0,
+    "likes": 0,
     "comments": 0
    }
   },
   "manual": {
    "youtube": {
-    "count": 1,
-    "views": 7,
-    "avg": 7,
-    "likes": 1,
+    "count": 0,
+    "views": 0,
+    "avg": 0,
+    "likes": 0,
     "comments": 0
    },
    "tiktok": {
@@ -152,8 +184,8 @@
    },
    "tiktok": {
     "count": 1,
-    "views": 466,
-    "avg": 466,
+    "views": 525,
+    "avg": 525,
     "likes": 9,
     "comments": 0
    },
@@ -206,9 +238,9 @@
    },
    "tiktok": {
     "count": 1,
-    "views": 218,
-    "avg": 218,
-    "likes": 3,
+    "views": 247,
+    "avg": 247,
+    "likes": 4,
     "comments": 0
    },
    "weight": 1.3,
@@ -289,6 +321,6 @@
  },
  "totals": {
   "videos": 7,
-  "views": 2093
+  "views": 2181
  }
 }
