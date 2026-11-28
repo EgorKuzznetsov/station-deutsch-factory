@@ -22,7 +22,7 @@
 
 const DEFAULTS = {
   enabled: true, botHandle: "station_deutsch_bot", botUrl: "https://t.me/station_deutsch_bot",
-  uiLang: "uk", timezone: "Europe/Berlin", schedule: ["12:00", "18:00"],
+  uiLang: "uk", timezone: "Europe/Berlin", schedule: ["12:00", "18:00"], tiktokExtra: ["09:00", "21:00"],
   levels: ["A1", "A2", "B1", "B2"], theme: "rotate", thinkSeconds: 5, sound: { enabled: true, volume: 70 }, cooldownDays: 60, autoOptimize: true,
   cta: { line1: "", line3: "" },
   formats: Object.fromEntries(["translate", "find_error", "article", "level_test", "a1_vs_b2", "five_words",
@@ -219,13 +219,14 @@ async function tick(env) {
   const s = await getSettings(env);
   const now = localNow(s.timezone);
   if (s.enabled) {
-    for (const slot of s.schedule || []) {
+    const jobs = (s.schedule || []).map(t => [t, ""]).concat((s.tiktokExtra || []).map(t => [t, "tiktok"]));
+    for (const [slot, platforms] of jobs) {
       const d = now.min - toMin(slot);
       if (d >= 0 && d < 30) {
-        const key = `run:${now.date}:${slot}`;
+        const key = `run:${now.date}:${slot}:${platforms || "all"}`;
         if (!(await env.KV.get(key))) {
           await env.KV.put(key, "1", { expirationTtl: 172800 });
-          try { await dispatch(env, "produce.yml", { count: "1", slot }); }
+          try { await dispatch(env, "produce.yml", { count: "1", slot, platforms }); }
           catch (e) { await env.KV.put("last_error", String(e).slice(0, 500)); }
         }
       }
@@ -235,8 +236,9 @@ async function tick(env) {
 
 function nextRuns(s) {
   const now = localNow(s.timezone);
-  const slots = [...(s.schedule || [])].sort((a, b) => toMin(a) - toMin(b));
-  return slots.map(x => ({ time: x, today: toMin(x) > now.min }));
+  const slots = (s.schedule || []).map(t => ({ time: t, tt: false }))
+    .concat((s.tiktokExtra || []).map(t => ({ time: t, tt: true }))).sort((a, b) => toMin(a.time) - toMin(b.time));
+  return slots.map(x => ({ time: x.time, tt: x.tt, today: toMin(x.time) > now.min }));
 }
 
 // ------------------------------------------------------------------ API панели
@@ -268,6 +270,7 @@ async function apiState(env) {
 function cleanSettings(input) {
   const s = merge(DEFAULTS, input || {});
   s.schedule = (s.schedule || []).filter(x => /^\d{2}:\d{2}$/.test(x)).slice(0, 6);
+  s.tiktokExtra = (s.tiktokExtra || []).filter(x => /^\d{2}:\d{2}$/.test(x)).slice(0, 6);
   s.thinkSeconds = Math.min(8, Math.max(3, Number(s.thinkSeconds) || 5));
   s.sound.volume = Math.min(100, Math.max(0, Number(s.sound.volume) || 0));
   s.sound.enabled = !!s.sound.enabled;
@@ -433,8 +436,8 @@ function fmtDate(s){if(!s)return'';var d=new Date(s);return d.toLocaleDateString
 function views(e){function g(p){return e[p]&&e[p].stats?e[p].stats.views||0:'—'}return 'YouTube '+g('youtube')+' · TikTok '+g('tiktok')}
 
 function vHome(){var s=S.settings,c=S.connections,h='';
- h+='<div class="card"><div class="row"><div><div class="big">'+S.today+' / '+s.schedule.length+'</div><div class="mu">роликов сегодня</div></div>'+sw('en',s.enabled)+'</div>';
- h+='<div class="row"><span class="mu">Расписание ('+esc(s.timezone)+')</span><span>'+S.next.map(function(n){return '<span class="chip '+(n.today?'ac':'')+'">'+n.time+'</span>'}).join(' ')+'</span></div></div>';
+ h+='<div class="card"><div class="row"><div><div class="big">'+S.today+' / '+(s.schedule.length+(s.tiktokExtra||[]).length)+'</div><div class="mu">роликов сегодня · YouTube '+s.schedule.length+' · TikTok '+(s.schedule.length+(s.tiktokExtra||[]).length)+'</div></div>'+sw('en',s.enabled)+'</div>';
+ h+='<div class="row"><span class="mu">Расписание ('+esc(s.timezone)+')<br><small>TT = только TikTok</small></span><span style="text-align:right">'+S.next.map(function(n){return '<span class="chip '+(n.today?'ac':'')+'">'+n.time+(n.tt?' TT':'')+'</span>'}).join(' ')+'</span></div></div>';
  h+='<div class="card"><button class="btn" id="run">▶ Создать видео сейчас</button><div style="height:10px"></div><div class="row"><select id="rf"><option value="">Формат: авто</option>'+Object.keys(FMT).map(function(k){return '<option value="'+k+'">'+FMT[k]+'</option>'}).join('')+'</select><select id="rc" style="width:90px"><option>1</option><option>2</option><option>3</option></select></div></div>';
  if(S.lastError)h+='<div class="card"><div class="row"><span class="err">⚠ '+esc(S.lastError)+'</span><button class="btn sec sm" id="ce">OK</button></div></div>';
  var q=S.history.filter(function(e){return e.tiktok&&e.tiktok.status==='awaiting_approval'});
@@ -462,7 +465,7 @@ function vStats(){var st=S.stats||{},P=st.platforms||{},pl=window.PL||'youtube',
  h+='<div class="row"><span class="mu">Обновлено: '+fmtDate(st.updated)+' · авто каждые 3 ч</span><button class="btn sec sm" id="an">Обновить</button></div></div>';
  var d=(st.daily||[]).slice(-14),mx=1;d.forEach(function(x){mx=Math.max(mx,(x.views||{})[pl]||0)});
  h+='<h2>Просмотры по дням · '+NM[pl]+'</h2><div class="card">'+(d.length?'<div style="display:flex;align-items:flex-end;gap:4px;height:140px">'+d.map(function(x){var v=(x.views||{})[pl]||0;return '<div style="flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%"><span style="font-size:10px;color:var(--mu)">'+(v||'')+'</span><i style="display:block;width:100%;max-width:28px;border-radius:5px 5px 2px 2px;background:var(--ac);height:'+Math.max(2,Math.round(110*v/mx))+'px"></i><span style="font-size:9px;color:var(--mu);margin-top:4px">'+x.date.slice(8)+'.'+x.date.slice(5,7)+'</span></div>'}).join('')+'</div>':'<span class="mu">Данные появятся после первых суток.</span>')+'</div>';
- var SL={'12:00':'12:00','18:00':'18:00','manual':'Вручную'},sl=st.slots||{};
+ var SL={'09:00':'09:00','12:00':'12:00','18:00':'18:00','21:00':'21:00','manual':'Вручную'},sl=st.slots||{};
  h+='<h2>Время выхода · '+NM[pl]+'</h2><div class="card">'+Object.keys(SL).map(function(k){var b=(sl[k]||{})[pl]||{};return '<div class="row"><b>'+SL[k]+'</b><span class="mu">'+(b.count||0)+' роликов · в среднем <b style="color:var(--tx)">'+(b.avg||0)+'</b> просм.</span></div>'}).join('')+'</div>';
  var bf=st.byFormat||{},mxa=1;Object.keys(FMT).forEach(function(k){mxa=Math.max(mxa,((bf[k]||{})[pl]||{}).avg||0)});
  h+='<h2>Форматы · '+NM[pl]+'</h2><div class="card">'+Object.keys(FMT).map(function(k){var b=(bf[k]||{})[pl]||{};return '<div class="row" style="display:block"><div class="row" style="min-height:0"><b>'+FMT[k]+'</b><span class="mu">'+(b.count||0)+' вид. · ср. '+(b.avg||0)+' · всего '+(b.views||0)+'</span></div><div class="bar"><i style="width:'+Math.round(100*(b.avg||0)/mxa)+'%"></i></div></div>'}).join('')+'</div>';
@@ -474,7 +477,8 @@ function vSet(){var s=DRAFT,h='';
  h+='<div class="row"><span>Язык роликов</span><select id="s_lang" style="width:150px"><option value="uk"'+(s.uiLang==='uk'?' selected':'')+'>Українська</option><option value="ru"'+(s.uiLang==='ru'?' selected':'')+'>Русский</option></select></div>';
  h+='<div class="row" style="display:block"><span class="mu">Telegram-бот</span><input type="text" id="s_bot" value="'+esc(s.botHandle)+'"></div>';
  h+='<div class="row" style="display:block"><span class="mu">Текст призыва (пусто = по умолчанию)</span><input type="text" id="s_c1" value="'+esc(s.cta.line1)+'" placeholder="Більше завдань щодня у Telegram"><div style="height:8px"></div><input type="text" id="s_c3" value="'+esc(s.cta.line3)+'" placeholder="3 дні повного доступу безкоштовно"></div></div>';
- h+='<h2>Расписание</h2><div class="card">'+s.schedule.map(function(t,i){return '<div class="row"><input type="time" data-sch="'+i+'" value="'+esc(t)+'"><button class="btn sec sm" data-rm="'+i+'">✕</button></div>'}).join('')+'<div class="row"><button class="btn sec sm" id="add">+ Добавить время</button><span class="mu">'+esc(s.timezone)+'</span></div></div>';
+ h+='<h2>Расписание</h2><div class="card">'+s.schedule.map(function(t,i){return '<div class="row"><input type="time" data-sch="'+i+'" value="'+esc(t)+'"><button class="btn sec sm" data-rm="'+i+'">✕</button></div>'}).join('')+'<div class="row"><button class="btn sec sm" id="add">+ Добавить время</button><span class="mu">YouTube + TikTok</span></div></div>';
+ h+='<h2>Только TikTok</h2><div class="card">'+(s.tiktokExtra||[]).map(function(t,i){return '<div class="row"><input type="time" data-tte="'+i+'" value="'+esc(t)+'"><button class="btn sec sm" data-rmt="'+i+'">✕</button></div>'}).join('')+'<div class="row"><button class="btn sec sm" id="addt">+ Добавить время</button><span class="mu">'+esc(s.timezone)+'</span></div></div>';
  h+='<h2>Дизайн</h2><div class="card"><div class="themes">'+Object.keys(THEMES).map(function(k){return '<div class="th'+(s.theme===k?' on':'')+'" data-th="'+k+'"><i style="background:'+THEMES[k][1]+'"></i>'+THEMES[k][0]+'</div>'}).join('')+'</div>';
  h+='<div class="row"><span>Время на ответ: <b id="tsv">'+s.thinkSeconds+'</b> с</span><input type="range" min="3" max="8" step="1" id="s_ts" value="'+s.thinkSeconds+'"></div>';
  h+='<div class="row"><span>Звуки анимаций</span>'+sw('s_snd',s.sound.enabled)+'</div><div class="row"><span>Громкость: <b id="svv">'+s.sound.volume+'</b>%</span><input type="range" min="10" max="100" step="5" id="s_sv" value="'+s.sound.volume+'"></div></div>';
@@ -492,6 +496,7 @@ function vSet(){var s=DRAFT,h='';
 function collect(){var s=DRAFT;function c(id){var e=document.getElementById(id);return e?e.checked:false}function v(id){var e=document.getElementById(id);return e?e.value:''}
  s.enabled=c('s_en');s.uiLang=v('s_lang');s.botHandle=v('s_bot');s.cta.line1=v('s_c1');s.cta.line3=v('s_c3');s.thinkSeconds=Number(v('s_ts'));s.sound.enabled=c('s_snd');s.sound.volume=Number(v('s_sv'));
  s.schedule=[].slice.call(document.querySelectorAll('[data-sch]')).map(function(e){return e.value}).filter(Boolean);
+ s.tiktokExtra=[].slice.call(document.querySelectorAll('[data-tte]')).map(function(e){return e.value}).filter(Boolean);
  s.levels=[].slice.call(document.querySelectorAll('[data-lv]')).filter(function(e){return e.checked}).map(function(e){return e.dataset.lv});
  s.autoOptimize=c('s_ao');Object.keys(FMT).forEach(function(k){s.formats[k].enabled=c('fe_'+k);s.formats[k].weight=Number(document.querySelector('[data-fw="'+k+'"]').value)});
  s.publish.youtube=c('p_yt');s.publish.tiktok=c('p_tt');s.publish.telegram=c('p_tg');s.youtube.privacy=v('yt_pr');
@@ -510,6 +515,8 @@ function bind(){var e;
  document.querySelectorAll('[data-th]').forEach(function(b){b.onclick=function(){collect();DRAFT.theme=b.dataset.th;render()}});
  document.querySelectorAll('[data-rm]').forEach(function(b){b.onclick=function(){collect();DRAFT.schedule.splice(Number(b.dataset.rm),1);render()}});
  if(e=$('#add'))e.onclick=function(){collect();DRAFT.schedule.push('12:00');render()};
+ document.querySelectorAll('[data-rmt]').forEach(function(b){b.onclick=function(){collect();DRAFT.tiktokExtra.splice(Number(b.dataset.rmt),1);render()}});
+ if(e=$('#addt'))e.onclick=function(){collect();(DRAFT.tiktokExtra=DRAFT.tiktokExtra||[]).push('21:00');render()};
  if(e=$('#s_ts'))e.oninput=function(){$('#tsv').textContent=this.value};
  if(e=$('#s_sv'))e.oninput=function(){$('#svv').textContent=this.value};
  if(e=$('#save'))e.onclick=function(){collect();api('/api/settings',DRAFT).then(function(){toast('Сохранено ✓');load()}).catch(function(x){toast(x.message)})};

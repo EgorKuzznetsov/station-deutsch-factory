@@ -32,10 +32,9 @@ def parse(ts):
 
 def slot_of(e):
     h = parse(e["created"]).astimezone(BERLIN).hour
-    if 11 <= h <= 13:
-        return "12:00"
-    if 17 <= h <= 19:
-        return "18:00"
+    for slot, hours in (("09:00", (8, 9, 10)), ("12:00", (11, 12, 13)), ("18:00", (17, 18, 19)), ("21:00", (20, 21, 22))):
+        if h in hours:
+            return slot
     return "manual"
 
 
@@ -154,7 +153,7 @@ def run():
 
     # --- по времени выхода и по форматам (отдельно для каждой площадки)
     slots = {s: {p: agg([e for e in hist.items if slot_of(e) == s], p) for p in PLATFORMS}
-             for s in ("12:00", "18:00", "manual")}
+             for s in ("09:00", "12:00", "18:00", "21:00", "manual")}
     by_format = {f: {p: agg([e for e in hist.items if e.get("format") == f], p) for p in PLATFORMS}
                  for f in FORMATS}
 

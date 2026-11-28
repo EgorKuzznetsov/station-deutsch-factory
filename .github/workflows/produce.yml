@@ -7,6 +7,7 @@ on:
       count: { description: "Сколько роликов", default: "1" }
       format: { description: "Формат (пусто = автоматически)", default: "" }
       slot: { description: "Слот расписания", default: "manual" }
+      platforms: { description: "Площадки (пусто = все; tiktok = только TikTok)", default: "" }
   schedule:
     # Резервное расписание: 12:00 и 18:00 по Берлину (летом и зимой — шаг ниже отсекает лишний час).
     # Работает, только если в Settings → Variables создать USE_GH_SCHEDULE = 1 (когда панель не используется).
@@ -53,6 +54,7 @@ jobs:
         run: |
           ARGS="--count ${{ github.event.inputs.count || '1' }}"
           if [ -n "${{ github.event.inputs.format }}" ]; then ARGS="$ARGS --format ${{ github.event.inputs.format }}"; fi
+          if [ -n "${{ github.event.inputs.platforms }}" ]; then ARGS="$ARGS --platforms ${{ github.event.inputs.platforms }}"; fi
           python -m factory.main produce $ARGS
       - name: Сохранить видео (14 дней)
         if: always() && env.SKIP != '1'

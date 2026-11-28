@@ -76,7 +76,7 @@ def safe(fn, *a, **kw):
         return {"status": "error", "note": str(e)[:400]}
 
 
-def produce(count=1, fmt=None, no_publish=False, theme=None, force=False, record=True):
+def produce(count=1, fmt=None, no_publish=False, theme=None, force=False, record=True, platforms=None):
     worker = Worker()
     settings, weights = state.load_settings(worker)
     if not settings.get("enabled", True) and not force:
@@ -99,13 +99,16 @@ def produce(count=1, fmt=None, no_publish=False, theme=None, force=False, record
         cover = os.path.join(OUT, spec["id"] + ".jpg")
         duration = render(spec, th, mp4, brand="Station Deutsch", cover_path=cover, sound=settings.get("sound"))
         m = meta.build(spec, settings)
-        entry = {"id": spec["id"], "created": state.now_iso(), "format": spec["format"], "level": spec["level"],
+        entry = {"id": spec["id"], "created": state.now_iso(), "platforms": platforms or ["youtube", "tiktok"], "format": spec["format"], "level": spec["level"],
                  "lang": spec["lang"], "theme": tname, "duration": round(duration, 1), "title": m["title"],
                  "key": spec["key"], "runId": os.environ.get("GITHUB_RUN_ID"),
                  "youtube": None, "tiktok": None, "telegram": None}
         if record:
             hist.mark(spec)  # отмечаем сразу — даже при сбое публикации задание не повторится
-        pub = settings.get("publish", {})
+        pub = dict(settings.get("publish", {}))
+        if platforms:  # например только TikTok для дополнительных слотов
+            for p in ("youtube", "tiktok"):
+                pub[p] = pub.get(p, True) and p in platforms
         if not no_publish:
             if pub.get("youtube", True):
                 entry["youtube"] = safe(publish_youtube, entry, mp4, m, settings, worker)
@@ -198,6 +201,7 @@ def main():
     p.add_argument("--theme")
     p.add_argument("--no-publish", action="store_true")
     p.add_argument("--force", action="store_true", help="запуск даже если фабрика выключена")
+    p.add_argument("--platforms", help="через запятую: youtube,tiktok (по умолчанию все)")
     p = sub.add_parser("publish")
     p.add_argument("--id", required=True)
     p.add_argument("--platform", default="tiktok", choices=["tiktok", "youtube"])
@@ -209,7 +213,8 @@ def main():
     p.add_argument("--theme")
     a = ap.parse_args()
     if a.cmd == "produce":
-        produce(a.count, a.format, a.no_publish, a.theme, a.force)
+        produce(a.count, a.format, a.no_publish, a.theme, a.force,
+                platforms=[x.strip() for x in a.platforms.split(",")] if a.platforms else None)
     elif a.cmd == "publish":
         publish_one(a.id, a.platform)
     elif a.cmd == "analytics":

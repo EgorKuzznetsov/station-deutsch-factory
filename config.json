@@ -5,6 +5,7 @@
   "uiLang": "uk",
   "timezone": "Europe/Berlin",
   "schedule": ["12:00", "18:00"],
+  "tiktokExtra": ["09:00", "21:00"],
   "levels": ["A1", "A2", "B1", "B2"],
   "theme": "rotate",
   "thinkSeconds": 5,
