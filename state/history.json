@@ -255,5 +255,35 @@
   "telegram": {
    "ok": true
   }
+ },
+ {
+  "id": "20261129-170122-c0b107",
+  "created": "2026-11-29T17:01:31Z",
+  "platforms": [
+   "youtube",
+   "tiktok"
+  ],
+  "format": "translate",
+  "level": "B2",
+  "lang": "uk",
+  "theme": "mint",
+  "duration": 12.5,
+  "title": "Що означає «die Voraussetzung»? Німецька за 10 секунд",
+  "key": "translate:n:Voraussetzung",
+  "runId": "46287189553",
+  "youtube": {
+   "id": "PaU5r3VIzmU",
+   "url": "https://youtube.com/shorts/PaU5r3VIzmU",
+   "privacy": "public",
+   "status": "published"
+  },
+  "tiktok": {
+   "publish_id": "v_inbox_file~v2.7713639632667396118",
+   "mode": "inbox",
+   "status": "processing"
+  },
+  "telegram": {
+   "ok": true
+  }
  }
 ]
