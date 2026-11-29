@@ -1,28 +1,808 @@
 {
+"02a70bca027a8e9c": {
+"msg": [],
+"ok": true,
+"t": "Ich habe den Brief schon geschrieben."
+},
+"033cadbcffa4e3cc": {
+"msg": [],
+"ok": true,
+"t": "Ich würde gern über eine Gehaltserhöhung sprechen."
+},
+"04a03aa5d9ccb91f": {
+"msg": [],
+"ok": true,
+"t": "Je mehr ich übe, desto besser spreche ich."
+},
+"0574e5944caebd90": {
+"msg": [],
+"ok": true,
+"t": "Ich brauche deine Hilfe."
+},
+"0652ec7e2694a228": {
+"msg": [],
+"ok": true,
+"t": "Das ist nicht mein Bier."
+},
 "06ab108f89b04b05": {
 "msg": [],
 "ok": true,
 "t": "Passt schon."
+},
+"0742484435e10e2a": {
+"msg": [],
+"ok": true,
+"t": "Ich bin völlig erschöpft."
 },
 "076226f963b2ccdb": {
 "msg": [],
 "ok": true,
 "t": "Ich bitte um eine baldige Rückmeldung."
 },
+"08374f98aafcf444": {
+"msg": [],
+"ok": true,
+"t": "Mir ist kalt."
+},
+"08a259c1cdcb89fb": {
+"msg": [],
+"ok": true,
+"t": "Schönen Feierabend!"
+},
+"08c29b08992f428d": {
+"msg": [],
+"ok": true,
+"t": "Das Essen schmeckt gut."
+},
+"09c4b2be429f2ac9": {
+"msg": [],
+"ok": true,
+"t": "Halb so wild."
+},
+"0bbc049a891ac37d": {
+"msg": [],
+"ok": true,
+"t": "Keine Ahnung."
+},
+"0d7536ffb5b27f83": {
+"msg": [],
+"ok": true,
+"t": "Sie hat ein Kind."
+},
+"0d8b9aa5749b7ea3": {
+"msg": [],
+"ok": true,
+"t": "Kein Ding!"
+},
+"0e2cc8c076c78fb2": {
+"msg": [],
+"ok": true,
+"t": "Wie spät ist es?"
+},
+"0efdd2bfbfffeef6": {
+"msg": [],
+"ok": true,
+"t": "Ich warte auf dich."
+},
+"0efe0f401d6c5514": {
+"msg": [],
+"ok": true,
+"t": "Was geht?"
+},
+"0f568799faad563a": {
+"msg": [],
+"ok": true,
+"t": "Sie ist größer als ich."
+},
+"0f8b69e1d32797d7": {
+"msg": [],
+"ok": true,
+"t": "Es regnet, deshalb bleibe ich zu Hause."
+},
+"1344089538498f9b": {
+"msg": [],
+"ok": true,
+"t": "Das ist meine Freundin."
+},
+"1373f835dad12f7e": {
+"msg": [],
+"ok": true,
+"t": "Krass!"
+},
+"1462ba0d7e82f1fb": {
+"msg": [],
+"ok": true,
+"t": "Ich gehe zur Arbeit."
+},
+"14739acb94b78b57": {
+"msg": [],
+"ok": true,
+"t": "Das ist gut für die Umwelt."
+},
+"17dddac257cbacb7": {
+"msg": [],
+"ok": true,
+"t": "Ich bin an der Stelle sehr interessiert."
+},
+"19ec797029e66e02": {
+"msg": [],
+"ok": true,
+"t": "Na klar!"
+},
+"1a1c9b4353317f37": {
+"msg": [],
+"ok": true,
+"t": "Ich bleibe zu Hause, weil ich krank bin."
+},
+"1a28aeaade1607a9": {
+"msg": [],
+"ok": true,
+"t": "Das ist eine gute Idee."
+},
+"1b00cbef79ea18ad": {
+"msg": [],
+"ok": true,
+"t": "Ich habe gestern lange gearbeitet."
+},
+"1d800ef38d6636df": {
+"msg": [],
+"ok": true,
+"t": "Ich will den Job."
+},
+"20d5dfb56ccacefe": {
+"msg": [],
+"ok": true,
+"t": "Ich wohne seit drei Monaten in Berlin."
+},
+"221512cde556a419": {
+"msg": [],
+"ok": true,
+"t": "Ich habe vergessen, den Chef anzurufen."
+},
+"237ab290368ecf3a": {
+"msg": [],
+"ok": true,
+"t": "Ich bin krank."
+},
+"24be30ec1c0690f9": {
+"msg": [],
+"ok": true,
+"t": "Ich arbeite als Fahrer."
+},
+"267fbe90b1fa185e": {
+"msg": [],
+"ok": true,
+"t": "Er ist nach Berlin gefahren."
+},
+"268bde61e6d2304d": {
+"msg": [],
+"ok": true,
+"t": "Gute Besserung!"
+},
+"2699730b2d2bd6f7": {
+"msg": [],
+"ok": true,
+"t": "Ich fahre nach Hause."
+},
+"26a7b839aabd89d4": {
+"msg": [],
+"ok": true,
+"t": "Kopf hoch!"
+},
+"270d97c379c9bdbd": {
+"msg": [],
+"ok": true,
+"t": "Viele Leute arbeiten zu Hause."
+},
+"27837d073c78a589": {
+"msg": [],
+"ok": true,
+"t": "Ich hab keinen Bock."
+},
+"29699eec338af64f": {
+"msg": [],
+"ok": true,
+"t": "Der Vertrag muss bis Freitag unterschrieben werden."
+},
+"2a120a4e2844aea4": {
+"msg": [],
+"ok": true,
+"t": "Hast du einen Bruder?"
+},
+"2d3498ecefc65ffc": {
+"msg": [],
+"ok": true,
+"t": "Viel Erfolg!"
+},
+"2f6c18c1a9a1e2fe": {
+"msg": [],
+"ok": true,
+"t": "Er wartet auf den Bus."
+},
+"2fcbbd9ef67551d8": {
+"msg": [],
+"ok": true,
+"t": "Ich bin dabei!"
+},
+"303bde795803a252": {
+"msg": [],
+"ok": true,
+"t": "Ich frage dich etwas."
+},
+"325c5e12f1ca8536": {
+"msg": [],
+"ok": true,
+"t": "Es handelt sich um ein Missverständnis."
+},
+"32d5fd1ff646e245": {
+"msg": [],
+"ok": true,
+"t": "Da stimme ich Ihnen voll und ganz zu."
+},
+"347f1bc04115a5ac": {
+"msg": [],
+"ok": true,
+"t": "Ich fahre mit dem Bus zur Arbeit."
+},
+"34bbaa2c26cf5c95": {
+"msg": [],
+"ok": true,
+"t": "Die Frau, der ich gestern geholfen habe, ist Ärztin."
+},
+"3578a5bda6f6ed2e": {
+"msg": [],
+"ok": true,
+"t": "Ich bin gestern nach Hause gegangen."
+},
+"360ff27d79c63155": {
+"msg": [],
+"ok": true,
+"t": "Ich denke, das ist falsch."
+},
 "367060c29f18ac18": {
 "msg": [],
 "ok": true,
 "t": "Das ist schwer."
+},
+"3943b55b26efe4da": {
+"msg": [],
+"ok": true,
+"t": "Ich freue mich auf den Urlaub."
+},
+"3a3ed9536699aaa0": {
+"msg": [],
+"ok": true,
+"t": "Ich komme aus der Ukraine."
+},
+"3abb6d3d57d29f86": {
+"msg": [],
+"ok": true,
+"t": "Wenn ich reich wäre, würde ich reisen."
+},
+"3af393f1077ffff8": {
+"msg": [],
+"ok": true,
+"t": "Das ist mein Auto."
+},
+"3b7e74ab15e9aa94": {
+"msg": [],
+"ok": true,
+"t": "Nachdem er gegessen hatte, ging er zur Arbeit."
+},
+"3c163da7fc036709": {
+"msg": [],
+"ok": true,
+"t": "Stimmt!"
+},
+"3f1f81588fbb41ea": {
+"msg": [],
+"ok": true,
+"t": "Kannst du mir helfen?"
+},
+"40153f77fb4d93e9": {
+"msg": [],
+"ok": true,
+"t": "Ich verfüge über mehrjährige Berufserfahrung."
+},
+"4413afff0301ce6b": {
+"msg": [],
+"ok": true,
+"t": "Ich bin dagegen."
+},
+"46bea780182be0b2": {
+"msg": [],
+"ok": true,
+"t": "Ich bin 1999 geboren."
+},
+"46d07728c2ebd209": {
+"msg": [],
+"ok": true,
+"t": "Ich fahre nach Österreich."
+},
+"470e214d4bb0d447": {
+"msg": [],
+"ok": true,
+"t": "Falls du Fragen hast, schreib mir."
+},
+"4763a05360067e5a": {
+"msg": [],
+"ok": true,
+"t": "Er fragt, ob ich am Samstag arbeiten kann."
+},
+"4a3feb09f95a633d": {
+"msg": [],
+"ok": true,
+"t": "Sie ist so groß wie ihre Mutter."
+},
+"4a428dbda344677a": {
+"msg": [],
+"ok": true,
+"t": "Mein Bruder ist älter als ich."
+},
+"4a4eec8262971e4e": {
+"msg": [],
+"ok": true,
+"t": "Er sagt, dass er morgen kommt."
+},
+"4afd4782e601f0ec": {
+"msg": [],
+"ok": true,
+"t": "Ich gehe in den Supermarkt."
+},
+"4b5abf117617ff4b": {
+"msg": [],
+"ok": true,
+"t": "Gestern war ich im Kino."
+},
+"4bd77918a3b10ffd": {
+"msg": [],
+"ok": true,
+"t": "Das ist mir Wurst."
+},
+"4c1a269987e46662": {
+"msg": [],
+"ok": true,
+"t": "Morgen ist es mir leider nicht möglich, zu erscheinen."
+},
+"4c1a8fb27fdceaf4": {
+"msg": [],
+"ok": true,
+"t": "Immer mehr Menschen arbeiten im Homeoffice."
+},
+"4e6b8d568de32552": {
+"msg": [],
+"ok": true,
+"t": "Ich verstehe das nicht."
+},
+"4fc5509b9626804c": {
+"msg": [],
+"ok": true,
+"t": "Guten Tag, Herr Weber, haben Sie Zeit?"
+},
+"4ffe5b048937eb58": {
+"msg": [],
+"ok": true,
+"t": "Das lohnt sich."
+},
+"5141957fac843523": {
+"msg": [],
+"ok": true,
+"t": "Ich wasche mir die Hände."
+},
+"54585d0f318c2f2a": {
+"msg": [],
+"ok": true,
+"t": "Ich habe Angst vor Hunden."
+},
+"54a9b09fe0a83579": {
+"msg": [],
+"ok": true,
+"t": "Sie hat Angst vor der Prüfung."
+},
+"56d0a174a5460247": {
+"msg": [],
+"ok": true,
+"t": "Es ist wichtig, pünktlich zu sein."
+},
+"587b428a25fb9517": {
+"msg": [],
+"ok": true,
+"t": "Dieser Vorschlag klingt vielversprechend."
+},
+"58941f538b82b459": {
+"msg": [],
+"ok": true,
+"t": "Ich habe Erfahrung."
+},
+"5ac666cfeeffad96": {
+"msg": [],
+"ok": true,
+"t": "Ich muss morgen früh aufstehen."
+},
+"5fdf9d8861aad85f": {
+"msg": [],
+"ok": true,
+"t": "Das ist von großer Bedeutung."
+},
+"60a6340da34d7a27": {
+"msg": [],
+"ok": true,
+"t": "Könnten Sie mich dabei unterstützen?"
+},
+"60d3b2790addf94f": {
+"msg": [],
+"ok": true,
+"t": "Wir sehen uns am Montag."
+},
+"618d114b43252dde": {
+"msg": [],
+"ok": true,
+"t": "Ich weiß es nicht."
+},
+"6343278610b7e7b0": {
+"msg": [],
+"ok": true,
+"t": "Er tut so, als ob er nichts wüsste."
+},
+"64121bed1205d1a9": {
+"msg": [],
+"ok": true,
+"t": "Ich bin 25 Jahre alt."
+},
+"64203693291e07e4": {
+"msg": [],
+"ok": true,
+"t": "Ich bin nach Hause gegangen."
 },
 "653bd00c43f2c338": {
 "msg": [],
 "ok": true,
 "t": "Ich bin seit 2 Jahren hier."
 },
+"6566742505322e8e": {
+"msg": [],
+"ok": true,
+"t": "Das kann ich nicht ganz nachvollziehen."
+},
+"66eb86a914482936": {
+"msg": [],
+"ok": true,
+"t": "Hals- und Beinbruch!"
+},
+"6884c464e51bc3cb": {
+"msg": [],
+"ok": true,
+"t": "Ich bin pleite."
+},
+"68a1ca1706910dad": {
+"msg": [],
+"ok": true,
+"t": "Das Kind spielt im Garten."
+},
+"68c30687e15c053b": {
+"msg": [],
+"ok": true,
+"t": "Ich bin einverstanden."
+},
+"699de8649ff7ab22": {
+"msg": [],
+"ok": true,
+"t": "Ich trinke keinen Kaffee."
+},
+"6a50cb4a0bf6b513": {
+"msg": [],
+"ok": true,
+"t": "Ich bin zeitlich leider sehr eingeschränkt."
+},
+"6a5f1bccc9587e57": {
+"msg": [],
+"ok": true,
+"t": "Das ist teuer."
+},
+"6d4d4ee65e6a2646": {
+"msg": [],
+"ok": true,
+"t": "Wir treffen uns am Montag."
+},
+"6d82b1324204e20b": {
+"msg": [],
+"ok": true,
+"t": "Darüber bin ich leider nicht informiert."
+},
+"70c75e45fd8820a5": {
+"msg": [],
+"ok": true,
+"t": "Ich fahre mit dem Zug."
+},
+"71916ef9cefa2fc1": {
+"msg": [],
+"ok": true,
+"t": "Ich bin mit meiner Arbeit zufrieden."
+},
+"75aac4528d597090": {
+"msg": [],
+"ok": true,
+"t": "Auf jeden Fall!"
+},
+"76c09b16cd8cc576": {
+"msg": [],
+"ok": true,
+"t": "Ich spreche Deutsch."
+},
+"7737cb63485b5ce0": {
+"msg": [],
+"ok": true,
+"t": "Ich habe eine Frage."
+},
+"784d9e81192debd7": {
+"msg": [],
+"ok": true,
+"t": "Obwohl es kalt ist, gehe ich spazieren."
+},
+"7878217b2c2395e0": {
+"msg": [],
+"ok": true,
+"t": "Ich interessiere mich für Musik."
+},
+"789b70c8cc8533ff": {
+"msg": [],
+"ok": true,
+"t": "Ich möchte mehr Geld."
+},
+"792733dc3b835e1e": {
+"msg": [],
+"ok": true,
+"t": "Ich komme zu spät."
+},
+"7c9adf3929e01864": {
+"msg": [],
+"ok": true,
+"t": "Ich habe keine Zeit."
+},
+"7cbfb1adea7a3bf0": {
+"msg": [],
+"ok": true,
+"t": "Wir treffen uns um 18 Uhr."
+},
+"7dc6bafd4be72189": {
+"msg": [],
+"ok": true,
+"t": "Wenn ich Zeit habe, komme ich."
+},
+"7f4f52c9667439f7": {
+"msg": [],
+"ok": true,
+"t": "Ich muss morgen arbeiten."
+},
+"822e32dd9511388e": {
+"msg": [],
+"ok": true,
+"t": "Ich rufe dich morgen an."
+},
+"84a5bcdbfcd2beb9": {
+"msg": [],
+"ok": true,
+"t": "Ich hätte das nicht sagen sollen."
+},
+"85c5102979318971": {
+"msg": [],
+"ok": true,
+"t": "Wegen des Staus kam ich zu spät."
+},
+"86cfb18628876473": {
+"msg": [],
+"ok": true,
+"t": "Ich habe das Buch gelesen."
+},
+"88a6b02d88a5c16b": {
+"msg": [],
+"ok": true,
+"t": "Ich stehe dem eher skeptisch gegenüber."
+},
+"88b6ea29e7b5de70": {
+"msg": [],
+"ok": true,
+"t": "Als ich Kind war, wohnte ich in Kyjiw."
+},
+"88ff770d12d32cb1": {
+"msg": [],
+"ok": true,
+"t": "Das Meeting wurde auf nächste Woche verschoben."
+},
+"891b21ca40ae9c18": {
+"msg": [],
+"ok": true,
+"t": "Das Buch liegt auf dem Tisch."
+},
+"8ba6d40ff949cd4f": {
+"msg": [],
+"ok": true,
+"t": "Ich lerne täglich, um mich stetig zu verbessern."
+},
+"8bb6229527e131a8": {
+"msg": [],
+"ok": true,
+"t": "Der Mann, der dort steht, ist mein Chef."
+},
+"8d090b713a2fd2e7": {
+"msg": [],
+"ok": true,
+"t": "Ich bin fix und fertig."
+},
+"8d48cfa2c6c56345": {
+"msg": [],
+"ok": true,
+"t": "Ich wohne hier seit drei Jahren."
+},
+"8d501224b87292f5": {
+"msg": [],
+"ok": true,
+"t": "Ich bin größer als mein Bruder."
+},
 "8da90b28b4ee078e": {
 "msg": [],
 "ok": true,
 "t": "Es gibt ein Problem."
+},
+"8e2b6037872d8d9f": {
+"msg": [],
+"ok": true,
+"t": "Ich habe Hunger, weil ich nicht gefrühstückt habe."
+},
+"8f0cf88e35d348d0": {
+"msg": [],
+"ok": true,
+"t": "Ich mache blau."
+},
+"8f1693dec5178229": {
+"msg": [],
+"ok": true,
+"t": "Das übersteigt leider mein Budget."
+},
+"8f7b0bcce4c45d4d": {
+"msg": [],
+"ok": true,
+"t": "Mir ist langweilig."
+},
+"8ff8a122342b0000": {
+"msg": [],
+"ok": true,
+"t": "Mein Geburtstag ist im Mai."
+},
+"90d4b3e2c3873376": {
+"msg": [],
+"ok": true,
+"t": "Trotz des schlechten Wetters gehen wir raus."
+},
+"90e8b861cc2d1439": {
+"msg": [],
+"ok": true,
+"t": "Ich gratuliere dir zum Geburtstag."
+},
+"912df8450973aefa": {
+"msg": [],
+"ok": true,
+"t": "Ich habe eine Frage an dich."
+},
+"91f6b1c1a7622c11": {
+"msg": [],
+"ok": true,
+"t": "Ich gehe zum Arzt."
+},
+"94222542c0b37ca5": {
+"msg": [],
+"ok": true,
+"t": "Mach's gut!"
+},
+"9535663e53cd91a6": {
+"msg": [],
+"ok": true,
+"t": "Ich kann morgen nicht kommen."
+},
+"9556428c2f5bf351": {
+"msg": [],
+"ok": true,
+"t": "Ich verstehe nur Bahnhof."
+},
+"95f222844a26c80a": {
+"msg": [],
+"ok": true,
+"t": "Ich bin total im Stress."
+},
+"96e012965d7dd727": {
+"msg": [],
+"ok": true,
+"t": "Ich drücke dir die Daumen."
+},
+"9745774fa2034db0": {
+"msg": [],
+"ok": true,
+"t": "Na, alles klar?"
+},
+"980a8ce2b1a81e22": {
+"msg": [],
+"ok": true,
+"t": "Meiner Meinung nach trifft das nicht zu."
+},
+"9e12b6436f8784de": {
+"msg": [],
+"ok": true,
+"t": "Alles Gute!"
+},
+"9ef62f4d98bd1801": {
+"msg": [],
+"ok": true,
+"t": "Nachdem ich gegessen habe, gehe ich spazieren."
+},
+"a196927e418ca3f0": {
+"msg": [],
+"ok": true,
+"t": "Ich arbeite bei Siemens."
+},
+"a1dcdd147a9df511": {
+"msg": [],
+"ok": true,
+"t": "Er hat seinen Termin vergessen."
+},
+"a587e7d79fbd77cb": {
+"msg": [],
+"ok": true,
+"t": "Ich warte auf den Bus."
+},
+"a626adf8777c3839": {
+"msg": [],
+"ok": true,
+"t": "Ich danke dir."
+},
+"a629d49a7fe90d17": {
+"msg": [],
+"ok": true,
+"t": "Je mehr ich lerne, desto mehr verstehe ich."
+},
+"a76cfcbed888f2c8": {
+"msg": [],
+"ok": true,
+"t": "Ich habe keine Lust, heute zu kochen."
+},
+"a76e283a10f10010": {
+"msg": [],
+"ok": true,
+"t": "Ich hab's eilig."
+},
+"a9dfdc18db3a9013": {
+"msg": [],
+"ok": true,
+"t": "Ich bin im Supermarkt."
+},
+"aa0a472ec470e004": {
+"msg": [],
+"ok": true,
+"t": "Das ist mir egal."
+},
+"ac57b4e5f6913bc6": {
+"msg": [],
+"ok": true,
+"t": "Er hat sich für den Fehler entschuldigt."
+},
+"ad475879e470fef3": {
+"msg": [],
+"ok": true,
+"t": "Mir geht es gut."
+},
+"b0af141d517a4e2e": {
+"msg": [],
+"ok": true,
+"t": "Quatsch!"
+},
+"b429f52108827762": {
+"msg": [],
+"ok": true,
+"t": "Die Besprechung hat um 9 Uhr begonnen."
+},
+"b59b18c6ddb2c83e": {
+"msg": [],
+"ok": true,
+"t": "Mir ist heiß."
 },
 "b67514dc45f6c0e9": {
 "msg": [],
@@ -34,34 +814,304 @@
 "ok": true,
 "t": "Das stellt eine große Herausforderung dar."
 },
+"b6fed143e9d3f366": {
+"msg": [],
+"ok": true,
+"t": "Ich hoffe, dass du bald kommst."
+},
 "b86a0eef582faeed": {
 "msg": [],
 "ok": true,
 "t": "Ich halte das für eine hervorragende Idee."
+},
+"b923cd185ac5cb65": {
+"msg": [],
+"ok": true,
+"t": "Ich habe Spätschicht."
+},
+"b99ea0469f7a784b": {
+"msg": [],
+"ok": true,
+"t": "Geht klar."
+},
+"bd5f6944b083e5a6": {
+"msg": [],
+"ok": true,
+"t": "Trotz des Regens gehen wir spazieren."
+},
+"bf711c126a8ced97": {
+"msg": [],
+"ok": true,
+"t": "Morgen gehe ich zum Arzt."
+},
+"c0e7bb2a5a40454b": {
+"msg": [],
+"ok": true,
+"t": "Das Auto wird gerade in der Werkstatt repariert."
+},
+"c48bd09c1aada8d0": {
+"msg": [],
+"ok": true,
+"t": "Ich lerne Deutsch, weil ich in Deutschland arbeiten möchte."
+},
+"c4fbe5b80c5e9c71": {
+"msg": [],
+"ok": true,
+"t": "Schwein gehabt!"
 },
 "c52ef2d9054e0194": {
 "msg": [],
 "ok": true,
 "t": "Ich finde das gut."
 },
+"c630bd174b228c79": {
+"msg": [],
+"ok": true,
+"t": "Der Zug ist schon abgefahren."
+},
+"c6abe0ffae087a13": {
+"msg": [],
+"ok": true,
+"t": "Ich habe kein Auto."
+},
+"c7458cbe5cc058a6": {
+"msg": [],
+"ok": true,
+"t": "Was ist los?"
+},
+"c899df224ff17ad5": {
+"msg": [],
+"ok": true,
+"t": "Die Kosten hängen von der Größe der Wohnung ab."
+},
+"cb45f25ca4e2ab23": {
+"msg": [],
+"ok": true,
+"t": "Ich bin müde."
+},
+"cc8b32e38e1ab1ac": {
+"msg": [],
+"ok": true,
+"t": "Er spricht sehr gut Deutsch."
+},
+"cc9dc91e73a2f892": {
+"msg": [],
+"ok": true,
+"t": "Das Gericht ist ausgezeichnet zubereitet."
+},
+"ce0886ae34c5c96b": {
+"msg": [],
+"ok": true,
+"t": "Ich gebe der Kollegin das Dokument."
+},
+"d299568ce9712b6c": {
+"msg": [],
+"ok": true,
+"t": "Ich spare Geld, um ein Auto zu kaufen."
+},
+"d2bdb82c8a5ca4d3": {
+"msg": [],
+"ok": true,
+"t": "Ich fahre in die Schweiz."
+},
+"d32dde89948914ce": {
+"msg": [],
+"ok": true,
+"t": "Ich lerne Deutsch seit einem Jahr."
+},
+"d6133bc4831a47b8": {
+"msg": [],
+"ok": true,
+"t": "Ich rufe dich an, sobald ich angekommen bin."
+},
+"d731fb634a7a912c": {
+"msg": [],
+"ok": true,
+"t": "Ich trinke gern Tee."
+},
+"d800153288cb9d26": {
+"msg": [],
+"ok": true,
+"t": "Wenn ich Zeit habe, komme ich mit."
+},
+"d80d2fa8c7c62188": {
+"msg": [],
+"ok": true,
+"t": "Das ist der Mann, der mir geholfen hat."
+},
+"d885910a2abbd7b1": {
+"msg": [],
+"ok": true,
+"t": "Ich bin müde, deshalb gehe ich schlafen."
+},
+"d9bb828f6514a573": {
+"msg": [],
+"ok": true,
+"t": "Ich komme gleich."
+},
+"dcce21ba5f7030f5": {
+"msg": [],
+"ok": true,
+"t": "Als ich ein Kind war,"
+},
+"dd58460284ad6339": {
+"msg": [],
+"ok": true,
+"t": "Das kriegen wir hin."
+},
 "de2d8fafa4d142e2": {
 "msg": [],
 "ok": true,
 "t": "Ich bin nicht mit dir einverstanden."
+},
+"e1a4ea46172c9523": {
+"msg": [],
+"ok": true,
+"t": "Ich verstehe dich nicht."
+},
+"e2719275aee5bdea": {
+"msg": [],
+"ok": true,
+"t": "Ich bin krankgeschrieben."
+},
+"e2f0bee12c91d9f9": {
+"msg": [],
+"ok": true,
+"t": "Ich hätte noch eine Rückfrage."
+},
+"e335c5bd4d5b31ae": {
+"msg": [],
+"ok": true,
+"t": "Ich habe mich sehr gut gefühlt."
 },
 "e5110983c80bdb72": {
 "msg": [],
 "ok": true,
 "t": "Ich gebe meiner Kollegin das Dokument."
 },
+"ecd912fa361fa334": {
+"msg": [],
+"ok": true,
+"t": "Lass uns Feierabend machen."
+},
+"ed079dde82812c55": {
+"msg": [],
+"ok": true,
+"t": "Das ist der Hammer!"
+},
+"ed5bfbb47ebb8eed": {
+"msg": [],
+"ok": true,
+"t": "Ich weiß nicht, ob er morgen kommt."
+},
+"edbeafda71053490": {
+"msg": [],
+"ok": true,
+"t": "Ich lerne jeden Tag."
+},
+"ee30adf3120d53bc": {
+"msg": [],
+"ok": true,
+"t": "Er arbeitet als Koch."
+},
+"ee5c32687b388fb1": {
+"msg": [],
+"ok": true,
+"t": "Er hat den Brief geschrieben."
+},
+"eea61957b6bc8efd": {
+"msg": [],
+"ok": true,
+"t": "Er steht jeden Tag um 6 Uhr auf."
+},
+"ef4a32e2432e8a27": {
+"msg": [],
+"ok": true,
+"t": "Ich lege das Buch auf den Tisch."
+},
+"ef4b613d5347e275": {
+"msg": [],
+"ok": true,
+"t": "Ich bin leider arbeitsunfähig."
+},
+"ef57aaabc38dfda4": {
+"msg": [],
+"ok": true,
+"t": "Gestern hatte ich keine Zeit."
+},
+"f0527616c7dbd3cb": {
+"msg": [],
+"ok": true,
+"t": "Echt jetzt?"
+},
 "f0e967ce0a2e6a34": {
 "msg": [],
 "ok": true,
 "t": "Bitte antworte schnell."
 },
+"f13b7351c014dccf": {
+"msg": [],
+"ok": true,
+"t": "Ich denke oft an meine Familie."
+},
+"f15f5fb54bddd027": {
+"msg": [],
+"ok": true,
+"t": "Wir sind am Wochenende nach Hamburg gefahren."
+},
+"f1868000796d86a4": {
+"msg": [],
+"ok": true,
+"t": "Ich interessiere mich für Technik."
+},
+"f284c7c4b6c79372": {
+"msg": [],
+"ok": true,
+"t": "Ich habe einen Termin beim Arzt."
+},
+"f39a9f98ae407c17": {
+"msg": [],
+"ok": true,
+"t": "Jetzt mal ehrlich"
+},
+"f3ca9f63798e74dd": {
+"msg": [],
+"ok": true,
+"t": "Ich rufe dich an."
+},
 "f3e3e5d1357593be": {
 "msg": [],
 "ok": true,
 "t": "Es ist ein Problem aufgetreten."
+},
+"f42184f2328437a5": {
+"msg": [],
+"ok": true,
+"t": "Ich verspäte mich leider um einige Minuten."
+},
+"f47bfdb96034643c": {
+"msg": [],
+"ok": true,
+"t": "Das ist wichtig."
+},
+"f6fef81308f47eb1": {
+"msg": [],
+"ok": true,
+"t": "Ich studiere Medizin."
+},
+"f8bd59e1d0e1e37e": {
+"msg": [],
+"ok": true,
+"t": "Ich kümmere mich um die Kinder."
+},
+"f94344e4d3b9604c": {
+"msg": [],
+"ok": true,
+"t": "Das wirkt sich positiv auf die Umwelt aus."
+},
+"fff78a7cfe736079": {
+"msg": [],
+"ok": true,
+"t": "Ich hätte gern einen Kaffee."
 }
 }
