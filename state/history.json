@@ -224,5 +224,29 @@
   "telegram": {
    "ok": true
   }
+ },
+ {
+  "id": "20261129-080159-8e2181",
+  "created": "2026-11-29T08:02:17Z",
+  "platforms": [
+   "tiktok"
+  ],
+  "format": "a1_vs_b2",
+  "level": "B2",
+  "lang": "uk",
+  "theme": "midnight",
+  "duration": 13.7,
+  "title": "«Bitte antworte schnell.»: як сказати на B2?",
+  "key": "a1_vs_b2:c01,c18",
+  "runId": "46240589476",
+  "youtube": null,
+  "tiktok": {
+   "publish_id": "v_inbox_file~v2.7713500679486359574",
+   "mode": "inbox",
+   "status": "processing"
+  },
+  "telegram": {
+   "ok": true
+  }
  }
 ]

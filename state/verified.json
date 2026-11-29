@@ -4,6 +4,11 @@
 "ok": true,
 "t": "Passt schon."
 },
+"076226f963b2ccdb": {
+"msg": [],
+"ok": true,
+"t": "Ich bitte um eine baldige Rückmeldung."
+},
 "367060c29f18ac18": {
 "msg": [],
 "ok": true,
@@ -29,6 +34,16 @@
 "ok": true,
 "t": "Das stellt eine große Herausforderung dar."
 },
+"b86a0eef582faeed": {
+"msg": [],
+"ok": true,
+"t": "Ich halte das für eine hervorragende Idee."
+},
+"c52ef2d9054e0194": {
+"msg": [],
+"ok": true,
+"t": "Ich finde das gut."
+},
 "de2d8fafa4d142e2": {
 "msg": [],
 "ok": true,
@@ -38,6 +53,11 @@
 "msg": [],
 "ok": true,
 "t": "Ich gebe meiner Kollegin das Dokument."
+},
+"f0e967ce0a2e6a34": {
+"msg": [],
+"ok": true,
+"t": "Bitte antworte schnell."
 },
 "f3e3e5d1357593be": {
 "msg": [],

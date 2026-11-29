@@ -6,7 +6,8 @@
   "translate:n:Wind",
   "mistakes:m10,m23,m30",
   "article:n:Kaffee,n:Nachbar,n:Woche",
-  "five_words:n:Amt,n:Behörde,n:Büro,n:Chef,n:Steuer"
+  "five_words:n:Amt,n:Behörde,n:Büro,n:Chef,n:Steuer",
+  "a1_vs_b2:c01,c18"
  ],
  "items": {
   "p02": "2026-11-27",
@@ -26,6 +27,8 @@
   "n:Behörde": "2026-11-28",
   "n:Büro": "2026-11-28",
   "n:Chef": "2026-11-28",
-  "n:Steuer": "2026-11-28"
+  "n:Steuer": "2026-11-28",
+  "c01": "2026-11-29",
+  "c18": "2026-11-29"
  }
 }
