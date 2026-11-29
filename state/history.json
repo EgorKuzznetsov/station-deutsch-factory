@@ -37,7 +37,7 @@
    "privacy": "public",
    "status": "published",
    "stats": {
-    "views": 7,
+    "views": 8,
     "likes": 1,
     "comments": 0,
     "privacy": "public"
@@ -67,7 +67,7 @@
    "privacy": "public",
    "status": "published",
    "stats": {
-    "views": 121,
+    "views": 123,
     "likes": 1,
     "comments": 0,
     "privacy": "public"
@@ -98,7 +98,7 @@
    "status": "published",
    "post_id": "7712888535040150823",
    "stats": {
-    "views": 525,
+    "views": 526,
     "likes": 6,
     "comments": 0,
     "shares": 0
@@ -125,7 +125,7 @@
    "privacy": "public",
    "status": "published",
    "stats": {
-    "views": 8,
+    "views": 12,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -176,7 +176,7 @@
    "status": "published",
    "post_id": "7713182722721664289",
    "stats": {
-    "views": 525,
+    "views": 527,
     "likes": 9,
     "comments": 0,
     "shares": 0
@@ -203,7 +203,7 @@
    "privacy": "public",
    "status": "published",
    "stats": {
-    "views": 176,
+    "views": 207,
     "likes": 2,
     "comments": 0,
     "privacy": "public"
@@ -215,8 +215,8 @@
    "status": "published",
    "post_id": "7713269484017962273",
    "stats": {
-    "views": 247,
-    "likes": 4,
+    "views": 388,
+    "likes": 5,
     "comments": 0,
     "shares": 0
    }
