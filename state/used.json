@@ -8,7 +8,8 @@
   "article:n:Kaffee,n:Nachbar,n:Woche",
   "five_words:n:Amt,n:Behörde,n:Büro,n:Chef,n:Steuer",
   "a1_vs_b2:c01,c18",
-  "translate:n:Voraussetzung"
+  "translate:n:Voraussetzung",
+  "find_error:e04"
  ],
  "items": {
   "p02": "2026-11-27",
@@ -31,6 +32,7 @@
   "n:Steuer": "2026-11-28",
   "c01": "2026-11-29",
   "c18": "2026-11-29",
-  "n:Voraussetzung": "2026-11-29"
+  "n:Voraussetzung": "2026-11-29",
+  "e04": "2026-11-29"
  }
 }

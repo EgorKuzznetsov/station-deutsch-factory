@@ -285,5 +285,29 @@
   "telegram": {
    "ok": true
   }
+ },
+ {
+  "id": "20261129-200120-6d8e66",
+  "created": "2026-11-29T20:01:29Z",
+  "platforms": [
+   "tiktok"
+  ],
+  "format": "find_error",
+  "level": "A1",
+  "lang": "uk",
+  "theme": "berlin",
+  "duration": 13.3,
+  "title": "Знайди помилку (A1): «Ich habe keine Auto.»",
+  "key": "find_error:e04",
+  "runId": "46304072073",
+  "youtube": null,
+  "tiktok": {
+   "publish_id": "v_inbox_file~v2.7713686020655728662",
+   "mode": "inbox",
+   "status": "processing"
+  },
+  "telegram": {
+   "ok": true
+  }
  }
 ]
