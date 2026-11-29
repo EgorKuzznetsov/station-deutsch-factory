@@ -203,7 +203,7 @@
    "privacy": "public",
    "status": "published",
    "stats": {
-    "views": 207,
+    "views": 208,
     "likes": 2,
     "comments": 0,
     "privacy": "public"
@@ -215,8 +215,8 @@
    "status": "published",
    "post_id": "7713269484017962273",
    "stats": {
-    "views": 388,
-    "likes": 5,
+    "views": 536,
+    "likes": 6,
     "comments": 0,
     "shares": 0
    }
@@ -243,7 +243,14 @@
   "tiktok": {
    "publish_id": "v_inbox_file~v2.7713500679486359574",
    "mode": "inbox",
-   "status": "processing"
+   "status": "published",
+   "post_id": "7713507456873139489",
+   "stats": {
+    "views": 24,
+    "likes": 1,
+    "comments": 0,
+    "shares": 0
+   }
   },
   "telegram": {
    "ok": true
