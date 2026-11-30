@@ -12,6 +12,7 @@
   "sound": {"enabled": true, "volume": 70},
   "cooldownDays": 60,
   "autoOptimize": true,
+  "variantMode": "ab",
   "cta": {"line1": "", "line3": ""},
   "formats": {
     "translate": {"enabled": true, "weight": 1},

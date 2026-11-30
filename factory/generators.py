@@ -135,21 +135,51 @@ class Gen:
                 "handle": "@" + self.s.get("botHandle", "station_deutsch_bot").lstrip("@"),
                 "line3": c.get("line3") if c.get("line3") is not None else self.t["cta3"]}
 
-    def build(self, fmt):
+    def build(self, fmt, variant="A"):
         fn = getattr(self, "f_" + fmt)
         res = fn()
         if not res:
             return None
         scenes, items, level, extra = res
         hook_extra = extra.get("topic") if extra else None
-        for sc in scenes:
-            if sc["type"] in ("mcq", "error"):
-                sc["hint"] = self.t["q"]["write_comments"]
-        scenes = [self.hook(fmt, hook_extra)] + scenes + [self.cta()]
+        hook = self.hook(fmt, hook_extra)
+        if variant == "B":
+            # Вариант B: вопрос с первой секунды, крупный призыв к комментарию, короткий финал
+            for sc in scenes:
+                if sc["type"] == "mcq":
+                    sc["cq"] = self.t["cq"]["article" if sc["style"] == "article" else "abc"]
+                elif sc["type"] == "error":
+                    sc["cq"] = self.t["cq"]["error"]
+                elif sc["type"] == "result":
+                    sc["cq"] = self.t["cq"]["score"]
+            last = scenes[-1]
+            if last["type"] == "card":
+                last["cq"] = self.t["cq"]["learn"]
+            elif last["type"] == "compare":
+                last["cq"] = self.t["cq"]["compare"] if last["mode"] == "level" else self.t["cq"]["learn"]
+            for sc in scenes:
+                if sc.get("cq"):
+                    sc["comment"] = self.t["comment"]
+            scenes[0]["headline"] = hook["title"]
+            cta = self.cta()
+            cta["dur"] = 2.0
+            scenes = scenes + [cta]
+            total = sum(s["dur"] for s in scenes)
+            if total < 10.3:  # минимум 10 секунд: удлиняем показ ответа
+                tgt = next(s for s in reversed(scenes) if s["type"] != "cta")
+                extra = round(10.3 - total, 2)
+                tgt["dur"] += extra
+                if "reveal" in tgt:
+                    tgt["reveal"] += extra
+        else:
+            for sc in scenes:
+                if sc["type"] in ("mcq", "error"):
+                    sc["hint"] = self.t["q"]["write_comments"]
+            scenes = [hook] + scenes + [self.cta()]
         ids = sorted(i["id"] for i in items)
         key = fmt + ":" + ",".join(ids)
         vid = datetime.utcnow().strftime("%Y%m%d-%H%M%S") + "-" + hashlib.sha1(key.encode()).hexdigest()[:6]
-        return {"id": vid, "format": fmt, "level": level, "lang": self.lang, "key": key, "items": ids,
+        return {"id": vid, "format": fmt, "level": level, "lang": self.lang, "key": key, "items": ids, "variant": variant,
                 "scenes": scenes, "extra": extra or {}, "itemsData": items}
 
     def f_translate(self):

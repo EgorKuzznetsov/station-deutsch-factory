@@ -33,11 +33,17 @@ def summary(text):
             f.write(text + "\n")
 
 
+def pick_variant(settings, rng):
+    mode = settings.get("variantMode", "ab")
+    return mode if mode in ("A", "B") else rng.choice(["A", "B"])
+
+
 def make_spec(bank, hist, settings, weights, checker, rng, fmt=None):
     tried = []
+    variant = pick_variant(settings, rng)
     for _ in range(30):
         f = fmt or choose_format(settings, weights, hist.recent_formats(2), rng)
-        spec = Gen(bank, hist.used, settings, rng).build(f)
+        spec = Gen(bank, hist.used, settings, rng).build(f, variant)
         if not spec or hist.is_used(spec["key"]):
             tried.append(f + ": нет уникальных заданий")
             continue
@@ -99,7 +105,7 @@ def produce(count=1, fmt=None, no_publish=False, theme=None, force=False, record
         cover = os.path.join(OUT, spec["id"] + ".jpg")
         duration = render(spec, th, mp4, brand="Station Deutsch", cover_path=cover, sound=settings.get("sound"))
         m = meta.build(spec, settings)
-        entry = {"id": spec["id"], "created": state.now_iso(), "platforms": platforms or ["youtube", "tiktok"], "format": spec["format"], "level": spec["level"],
+        entry = {"id": spec["id"], "created": state.now_iso(), "platforms": platforms or ["youtube", "tiktok"], "variant": spec.get("variant", "A"), "format": spec["format"], "level": spec["level"],
                  "lang": spec["lang"], "theme": tname, "duration": round(duration, 1), "title": m["title"],
                  "key": spec["key"], "runId": os.environ.get("GITHUB_RUN_ID"),
                  "youtube": None, "tiktok": None, "telegram": None}
@@ -134,7 +140,7 @@ def produce(count=1, fmt=None, no_publish=False, theme=None, force=False, record
         if record:
             worker.safe_post("/factory/history", entry)
         yt, tt = entry.get("youtube") or {}, entry.get("tiktok") or {}
-        summary(f"✅ {spec['format']} · {spec['level']} · {duration:.1f}s · «{m['title']}»\n"
+        summary(f"✅ {spec['format']} · {spec['level']} · вариант {spec.get('variant', 'A')} · {duration:.1f}s · «{m['title']}»\n"
                 f"   YouTube: {yt.get('status', '—')} {yt.get('url', '')}  ·  TikTok: {tt.get('status', '—')}")
         for name, r in (("YouTube", yt), ("TikTok", tt)):
             if r.get("status") in ("error", "failed", "locked_private"):

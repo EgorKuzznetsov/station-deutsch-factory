@@ -393,7 +393,10 @@ def s_mcq(ctx, sc, lt, seed):
     # подсказка / объяснение
     if rev < 0:
         a = 200 * clamp(prog(lt, 0.8, 0.4))
-        ctx.text(W / 2, 1500, sc.get("hint", ""), 34, "semibold", "muted", a)
+        if sc.get("cq"):
+            comment_cta(ctx, sc, lt)
+        else:
+            ctx.text(W / 2, 1500, sc.get("hint", ""), 34, "semibold", "muted", a)
     elif sc.get("explain"):
         k = ease_back(prog(rev, 0.35, 0.45))
         size, lines = fit(sc["explain"], 820, 42, 28, "extrabold", 2)
@@ -480,7 +483,10 @@ def s_error(ctx, sc, lt, seed):
             ctx.lines(W / 2, 1465 + ssz * 0.6 * len(lines), lines, ssz, "extrabold", "accent_text", 255 * clamp(k3))
     else:
         ctx.text(W / 2, 1050, "?", 220, "black", "accent", 120 + 80 * math.sin(lt * 4))
-        ctx.text(W / 2, 1500, sc.get("hint", ""), 34, "semibold", "muted", 200 * clamp(prog(lt, 0.8, 0.4)))
+        if sc.get("cq"):
+            comment_cta(ctx, sc, lt)
+        else:
+            ctx.text(W / 2, 1500, sc.get("hint", ""), 34, "semibold", "muted", 200 * clamp(prog(lt, 0.8, 0.4)))
 
 
 def s_compare(ctx, sc, lt, seed):
@@ -521,6 +527,8 @@ def s_compare(ctx, sc, lt, seed):
     if k3 > 0 and sc.get("note"):
         ssz, nl = fit(sc["note"], 820, 42, 28, "bold", 2)
         ctx.lines(W / 2, 1420 + (1 - k3) * 20, nl, ssz, "bold", "muted", 255 * k3)
+    if sc.get("cq"):
+        comment_cta(ctx, sc, lt - (1.8 if sc["type"] == "compare" else 0.6), 1540 if sc["type"] == "compare" else 1480)
 
 
 def s_card(ctx, sc, lt, seed):
@@ -546,6 +554,8 @@ def s_card(ctx, sc, lt, seed):
              yy + size * 0.6 * len(lines) + 48, r=4, fill="accent", alpha=255)
     s2, l2 = fit(sc["tr"], 820, 60, 34, "bold", 2)
     ctx.lines(W / 2, yy + size * 0.6 * len(lines) + 130 + (1 - k2) * 30, l2, s2, "bold", "accent", 255 * k2)
+    if sc.get("cq"):
+        comment_cta(ctx, sc, lt - (1.8 if sc["type"] == "compare" else 0.6), 1540 if sc["type"] == "compare" else 1480)
 
 
 def s_result(ctx, sc, lt, seed):
@@ -559,6 +569,8 @@ def s_result(ctx, sc, lt, seed):
                  alpha=(255 if i == len(sc["lines"]) - 1 else ctx.th["card_alpha"] + 20) * clamp(kk))
         ctx.text(W / 2 + (1 - clamp(kk)) * 120, y, l, 50, "extrabold",
                  "accent_text" if i == len(sc["lines"]) - 1 else "text", 255 * clamp(kk))
+    if sc.get("cq"):
+        comment_cta(ctx, sc, lt - (1.8 if sc["type"] == "compare" else 0.6), 1540 if sc["type"] == "compare" else 1480)
 
 
 def plane(ctx, cx, cy, s, alpha):
@@ -595,6 +607,31 @@ def s_cta(ctx, sc, lt, seed):
     ctx.line([(W / 2 - 30, ay), (W / 2, ay + 30), (W / 2 + 30, ay)], "accent", 9, 255 * k4)
 
 
+def comment_cta(ctx, sc, lt, y=1525):
+    """Крупный призыв ответить в комментариях (вариант B)."""
+    k = ease_back(prog(lt, 0.5, 0.45))
+    if k <= 0:
+        return
+    pulse = 1 + 0.025 * math.sin(lt * 5)
+    size, lines = fit(sc["cq"], 820, 46, 30, "black", 1)
+    f = font(size * pulse, "black")
+    w = f.getlength(lines[0])
+    yy = y + (1 - clamp(k)) * 40
+    ctx.rect(W / 2 - w / 2 - 40, yy - 44, W / 2 + w / 2 + 40, yy + 44, r=44, fill="accent", alpha=255 * clamp(k))
+    ctx.text(W / 2, yy, lines[0], size * pulse, "black", "accent_text", 255 * clamp(k))
+    ctx.text(W / 2, yy + 80, sc.get("comment", ""), 34, "extrabold", "text", 230 * clamp(k))
+
+
+def headline(ctx, text, lt):
+    """Заголовок-крючок поверх первой сцены (вариант B), вместо отдельной заставки."""
+    k = ease_out(prog(lt, 0.0, 0.3))
+    size, lines = fit(text, 900, 46, 30, "black", 2)
+    lh = size * 1.15
+    top = 312 - lh * (len(lines) - 1) / 2
+    for i, l in enumerate(lines):
+        ctx.text(W / 2, top + i * lh, l, size, "black", "accent", 255 * k)
+
+
 SCENES = {"hook": s_hook, "mcq": s_mcq, "error": s_error, "compare": s_compare, "card": s_card,
           "result": s_result, "cta": s_cta}
 
@@ -617,6 +654,11 @@ def frame_at(spec, theme, bg, t, total, brand):
             if sc["type"] == "hook":
                 SCENES["hook"](ctx, sc, lt)
             else:
+                if i == 0 and sc.get("headline"):
+                    ga, dy = ctx.ga, ctx.dy
+                    ctx.ga, ctx.dy = 1.0, 0
+                    headline(ctx, sc["headline"], lt)
+                    ctx.ga, ctx.dy = ga, dy
                 SCENES[sc["type"]](ctx, sc, lt, hash(spec["id"]) + i)
             break
         acc += sc["dur"]

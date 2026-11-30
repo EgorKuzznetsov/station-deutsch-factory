@@ -75,6 +75,11 @@ def build(spec, settings):
     yt_title = (title[:88] + " #shorts") if len(title) > 88 else title + " #shorts"
     learn = spec["format"] in ("five_words", "phrases", "a1_vs_b2", "mistakes")
     ans = t["desc_save"] if learn else t["desc_answer"]
+    if spec.get("variant") == "B":  # явный вопрос → больше комментариев
+        cq = next((sc["cq"] for sc in spec["scenes"] if sc.get("cq") and sc["type"] == "result"),
+                  next((sc["cq"] for sc in spec["scenes"] if sc.get("cq")), None))
+        if cq:
+            ans = cq + " " + t["comment"].replace(" ↓", " 👇")
     yt_desc = (f"{title}\n\n{ans}\n\n{t['desc_cta']}\n👉 Telegram: {link}\n\n" + " ".join(tags))
     tt_caption = (f"{title} 🇩🇪\n{ans}\n"
                   f"{'Більше у Telegram' if spec['lang'] == 'uk' else 'Больше в Telegram'}: @{handle}\n"

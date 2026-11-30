@@ -156,6 +156,8 @@ def run():
              for s in ("09:00", "12:00", "18:00", "21:00", "manual")}
     by_format = {f: {p: agg([e for e in hist.items if e.get("format") == f], p) for p in PLATFORMS}
                  for f in FORMATS}
+    by_variant = {v: {p: agg([e for e in hist.items if e.get("variant", "A") == v], p) for p in PLATFORMS}
+                  for v in ("A", "B")}
 
     # --- веса: средний «счёт» формата за 30 дней (ролики старше 20 часов, обе площадки вместе)
     mature = [e for e in hist.items if now - timedelta(days=30) <= parse(e["created"]) <= now - timedelta(hours=20)]
@@ -171,7 +173,7 @@ def run():
         by_format[f]["mature"] = len(per[f])
 
     stats = {"updated": state.now_iso(), "weights": weights, "platforms": platforms, "daily": series[-21:],
-             "slots": slots, "byFormat": by_format,
+             "slots": slots, "byFormat": by_format, "byVariant": by_variant,
              "totals": {"videos": len(hist.items),
                         "views": platforms["youtube"]["views"] + platforms["tiktok"]["views"]}}
     state.save("stats.json", stats)
