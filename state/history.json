@@ -329,5 +329,30 @@
   "telegram": {
    "ok": true
   }
+ },
+ {
+  "id": "20261130-080121-32f9db",
+  "created": "2026-11-30T08:01:30Z",
+  "platforms": [
+   "tiktok"
+  ],
+  "variant": "A",
+  "format": "fill_blank",
+  "level": "B2",
+  "lang": "uk",
+  "theme": "paper",
+  "duration": 12.7,
+  "title": "Встав слово: «Die Kosten hängen ___ der Größe der Wohnung ab.»",
+  "key": "fill_blank:f62",
+  "runId": "46378145986",
+  "youtube": null,
+  "tiktok": {
+   "publish_id": "v_inbox_file~v2.7713871236581312515",
+   "mode": "inbox",
+   "status": "processing"
+  },
+  "telegram": {
+   "ok": true
+  }
  }
 ]
