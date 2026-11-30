@@ -436,5 +436,30 @@
   "telegram": {
    "ok": true
   }
+ },
+ {
+  "id": "20261130-200130-b690e9",
+  "created": "2026-11-30T20:01:39Z",
+  "platforms": [
+   "tiktok"
+  ],
+  "variant": "B",
+  "format": "fill_blank",
+  "level": "B2",
+  "lang": "uk",
+  "theme": "berlin",
+  "duration": 10.3,
+  "title": "Встав слово: «Wegen ___ Staus kam ich zu spät.»",
+  "key": "fill_blank:f58",
+  "runId": "46501476977",
+  "youtube": null,
+  "tiktok": {
+   "publish_id": "v_inbox_file~v2.7714057126619908098",
+   "mode": "inbox",
+   "status": "processing"
+  },
+  "telegram": {
+   "ok": true
+  }
  }
 ]
