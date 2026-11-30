@@ -11,7 +11,8 @@
   "translate:n:Voraussetzung",
   "find_error:e04",
   "fill_blank:f62",
-  "mini_exam:f01,n:Arbeitszeit,n:Gelegenheit"
+  "mini_exam:f01,n:Arbeitszeit,n:Gelegenheit",
+  "phrases:p33,p34,p39"
  ],
  "items": {
   "p02": "2026-11-27",
@@ -39,6 +40,9 @@
   "f62": "2026-11-30",
   "f01": "2026-11-30",
   "n:Arbeitszeit": "2026-11-30",
-  "n:Gelegenheit": "2026-11-30"
+  "n:Gelegenheit": "2026-11-30",
+  "p33": "2026-11-30",
+  "p34": "2026-11-30",
+  "p39": "2026-11-30"
  }
 }

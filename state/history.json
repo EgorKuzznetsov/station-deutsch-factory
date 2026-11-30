@@ -405,5 +405,36 @@
   "telegram": {
    "ok": true
   }
+ },
+ {
+  "id": "20261130-170402-2943ee",
+  "created": "2026-11-30T17:04:10Z",
+  "platforms": [
+   "youtube",
+   "tiktok"
+  ],
+  "variant": "A",
+  "format": "phrases",
+  "level": "B1",
+  "lang": "uk",
+  "theme": "berlin",
+  "duration": 14.8,
+  "title": "Розмовна німецька: «Ich bin krankgeschrieben.» і ще 2 фрази",
+  "key": "phrases:p33,p34,p39",
+  "runId": "46468464290",
+  "youtube": {
+   "id": "sxZMHgu6noc",
+   "url": "https://youtube.com/shorts/sxZMHgu6noc",
+   "privacy": "public",
+   "status": "published"
+  },
+  "tiktok": {
+   "publish_id": "v_inbox_file~v2.7714011435470325782",
+   "mode": "inbox",
+   "status": "processing"
+  },
+  "telegram": {
+   "ok": true
+  }
  }
 ]
