@@ -199,7 +199,11 @@ class Background:
 # ---------------------------------------------------------------- общие элементы
 
 def header(ctx, spec, t, total, brand):
-    ctx.text(90, 200, brand.upper(), 30, "extrabold", "text", 230, anchor="lm")
+    if spec.get("brandLine"):  # вариант B: ник бота весь ролик вместо финальной заставки
+        w = ctx.text_on_pill(90 + font(30, "extrabold").getlength(spec["brandLine"]) / 2 + 30, 200, spec["brandLine"],
+                             30, (42, 171, 238), (255, 255, 255), 235, padx=30, pady=10)
+    else:
+        ctx.text(90, 200, brand.upper(), 30, "extrabold", "text", 230, anchor="lm")
     lv = spec.get("level")
     if lv:
         ctx.text_on_pill(W - 150, 200, lv, 30, "accent", "accent_text", 255, padx=26, pady=12)

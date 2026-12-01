@@ -161,12 +161,10 @@ class Gen:
                 if sc.get("cq"):
                     sc["comment"] = self.t["comment"]
             scenes[0]["headline"] = hook["title"]
-            cta = self.cta()
-            cta["dur"] = 2.0
-            scenes = scenes + [cta]
+            # без финальной заставки: ролик заканчивается ответом и уходит в повтор (досмотры!)
             total = sum(s["dur"] for s in scenes)
             if total < 10.3:  # минимум 10 секунд: удлиняем показ ответа
-                tgt = next(s for s in reversed(scenes) if s["type"] != "cta")
+                tgt = scenes[-1]
                 extra = round(10.3 - total, 2)
                 tgt["dur"] += extra
                 if "reveal" in tgt:
@@ -180,6 +178,7 @@ class Gen:
         key = fmt + ":" + ",".join(ids)
         vid = datetime.utcnow().strftime("%Y%m%d-%H%M%S") + "-" + hashlib.sha1(key.encode()).hexdigest()[:6]
         return {"id": vid, "format": fmt, "level": level, "lang": self.lang, "key": key, "items": ids, "variant": variant,
+                "brandLine": ("@" + self.s.get("botHandle", "station_deutsch_bot").lstrip("@")) if variant == "B" else None,
                 "scenes": scenes, "extra": extra or {}, "itemsData": items}
 
     def f_translate(self):
