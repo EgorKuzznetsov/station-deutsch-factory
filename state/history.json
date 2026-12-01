@@ -37,7 +37,7 @@
    "privacy": "public",
    "status": "published",
    "stats": {
-    "views": 10,
+    "views": 15,
     "likes": 1,
     "comments": 0,
     "privacy": "public"
@@ -67,7 +67,7 @@
    "privacy": "public",
    "status": "published",
    "stats": {
-    "views": 124,
+    "views": 125,
     "likes": 1,
     "comments": 0,
     "privacy": "public"
@@ -125,7 +125,7 @@
    "privacy": "public",
    "status": "published",
    "stats": {
-    "views": 13,
+    "views": 14,
     "likes": 1,
     "comments": 0,
     "privacy": "public"
@@ -164,7 +164,7 @@
    "privacy": "public",
    "status": "published",
    "stats": {
-    "views": 16,
+    "views": 17,
     "likes": 2,
     "comments": 0,
     "privacy": "public"
@@ -203,7 +203,7 @@
    "privacy": "public",
    "status": "published",
    "stats": {
-    "views": 208,
+    "views": 209,
     "likes": 3,
     "comments": 2,
     "privacy": "public"
@@ -277,7 +277,7 @@
    "privacy": "public",
    "status": "published",
    "stats": {
-    "views": 43,
+    "views": 44,
     "likes": 1,
     "comments": 0,
     "privacy": "public"
@@ -384,8 +384,8 @@
    "privacy": "public",
    "status": "published",
    "stats": {
-    "views": 88,
-    "likes": 2,
+    "views": 317,
+    "likes": 3,
     "comments": 0,
     "privacy": "public"
    }
@@ -465,7 +465,7 @@
    "status": "published",
    "post_id": "7714061025150078247",
    "stats": {
-    "views": 60,
+    "views": 62,
     "likes": 1,
     "comments": 0,
     "shares": 0
@@ -494,7 +494,14 @@
   "tiktok": {
    "publish_id": "v_inbox_file~v2.7714242649615566870",
    "mode": "inbox",
-   "status": "processing"
+   "status": "published",
+   "post_id": "7714250853883972903",
+   "stats": {
+    "views": 63,
+    "likes": 1,
+    "comments": 0,
+    "shares": 0
+   }
   },
   "telegram": {
    "ok": true
@@ -520,12 +527,25 @@
    "id": "3D4BSsVJLvs",
    "url": "https://youtube.com/shorts/3D4BSsVJLvs",
    "privacy": "public",
-   "status": "published"
+   "status": "published",
+   "stats": {
+    "views": 278,
+    "likes": 2,
+    "comments": 0,
+    "privacy": "public"
+   }
   },
   "tiktok": {
    "publish_id": "v_inbox_file~v2.7714289062240307222",
    "mode": "inbox",
-   "status": "processing"
+   "status": "published",
+   "post_id": "7714289868536319265",
+   "stats": {
+    "views": 52,
+    "likes": 1,
+    "comments": 0,
+    "shares": 0
+   }
   },
   "telegram": {
    "ok": true
