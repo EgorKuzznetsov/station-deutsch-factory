@@ -474,5 +474,30 @@
   "telegram": {
    "ok": true
   }
+ },
+ {
+  "id": "20261201-080121-95d6c8",
+  "created": "2026-12-01T08:01:38Z",
+  "platforms": [
+   "tiktok"
+  ],
+  "variant": "B",
+  "format": "mini_exam",
+  "level": "B1",
+  "lang": "uk",
+  "theme": "berlin",
+  "duration": 21.6,
+  "title": "Міні-іспит з німецької: 3 питання",
+  "key": "mini_exam:f50,n:Bier,n:Möglichkeit",
+  "runId": "46603170422",
+  "youtube": null,
+  "tiktok": {
+   "publish_id": "v_inbox_file~v2.7714242649615566870",
+   "mode": "inbox",
+   "status": "processing"
+  },
+  "telegram": {
+   "ok": true
+  }
  }
 ]
