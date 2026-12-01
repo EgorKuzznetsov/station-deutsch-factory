@@ -16,7 +16,8 @@
   "fill_blank:f58",
   "mini_exam:f50,n:Bier,n:Möglichkeit",
   "level_test:f10,f26,f42,f56",
-  "article:n:Kurs,n:Musik,n:Werkzeug"
+  "article:n:Kurs,n:Musik,n:Werkzeug",
+  "five_words:n:Boden,n:Küche,n:Kühlschrank,n:Stuhl,n:Waschmaschine"
  ],
  "items": {
   "p02": "2026-11-27",
@@ -58,6 +59,11 @@
   "f56": "2026-12-01",
   "n:Kurs": "2026-12-01",
   "n:Musik": "2026-12-01",
-  "n:Werkzeug": "2026-12-01"
+  "n:Werkzeug": "2026-12-01",
+  "n:Boden": "2026-12-01",
+  "n:Küche": "2026-12-01",
+  "n:Kühlschrank": "2026-12-01",
+  "n:Stuhl": "2026-12-01",
+  "n:Waschmaschine": "2026-12-01"
  }
 }

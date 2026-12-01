@@ -581,5 +581,30 @@
   "telegram": {
    "ok": true
   }
+ },
+ {
+  "id": "20261201-200122-a4665c",
+  "created": "2026-12-01T20:01:31Z",
+  "platforms": [
+   "tiktok"
+  ],
+  "variant": "A",
+  "format": "five_words",
+  "level": "A2",
+  "lang": "uk",
+  "theme": "sunset",
+  "duration": 16.4,
+  "title": "5 німецьких слів: дім",
+  "key": "five_words:n:Boden,n:Küche,n:Kühlschrank,n:Stuhl,n:Waschmaschine",
+  "runId": "46732861403",
+  "youtube": null,
+  "tiktok": {
+   "publish_id": "v_inbox_file~v2.7714428167175587843",
+   "mode": "inbox",
+   "status": "processing"
+  },
+  "telegram": {
+   "ok": true
+  }
  }
 ]
