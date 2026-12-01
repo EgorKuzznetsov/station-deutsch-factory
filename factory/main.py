@@ -16,7 +16,7 @@ import traceback
 from . import analytics, meta, state
 from .bank import Bank
 from .checker import Checker
-from .generators import FORMATS, Gen, choose_format
+from .generators import FORMATS, Gen, choose_format, to_variant
 from .net import Worker
 from .publish import telegram, tiktok, youtube
 from .render import render
@@ -40,10 +40,9 @@ def pick_variant(settings, rng):
 
 def make_spec(bank, hist, settings, weights, checker, rng, fmt=None):
     tried = []
-    variant = pick_variant(settings, rng)
     for _ in range(30):
         f = fmt or choose_format(settings, weights, hist.recent_formats(2), rng)
-        spec = Gen(bank, hist.used, settings, rng).build(f, variant)
+        spec = Gen(bank, hist.used, settings, rng).build(f, "A")  # YouTube всегда в версии A
         if not spec or hist.is_used(spec["key"]):
             tried.append(f + ": нет уникальных заданий")
             continue
@@ -101,23 +100,34 @@ def produce(count=1, fmt=None, no_publish=False, theme=None, force=False, record
             telegram.send_text(f"⚠️ Фабрика: {e}")
             continue
         tname, th = get_theme(theme or settings.get("theme", "rotate"), rng)
-        mp4 = os.path.join(OUT, spec["id"] + ".mp4")
+        pub = dict(settings.get("publish", {}))
+        if platforms:  # например только TikTok для дополнительных слотов
+            for p in ("youtube", "tiktok"):
+                pub[p] = pub.get(p, True) and p in platforms
+        # TikTok: версия A или B (тест); YouTube: всегда A
+        tt_variant = pick_variant(settings, rng)
+        spec_tt = to_variant(spec, tt_variant, settings.get("botHandle", "station_deutsch_bot"))
+        if checker.structural(spec_tt):
+            spec_tt, tt_variant = spec, "A"
+        mp4 = os.path.join(OUT, spec["id"] + ".mp4")          # версия для TikTok / Telegram
+        mp4_yt = os.path.join(OUT, spec["id"] + "_yt.mp4")    # версия для YouTube (если отличается)
         cover = os.path.join(OUT, spec["id"] + ".jpg")
-        duration = render(spec, th, mp4, brand="Station Deutsch", cover_path=cover, sound=settings.get("sound"))
-        m = meta.build(spec, settings)
-        entry = {"id": spec["id"], "created": state.now_iso(), "platforms": platforms or ["youtube", "tiktok"], "variant": spec.get("variant", "A"), "format": spec["format"], "level": spec["level"],
+        duration = render(spec_tt, th, mp4, brand="Station Deutsch", cover_path=cover, sound=settings.get("sound"))
+        if tt_variant == "A":
+            mp4_yt = mp4
+        elif pub.get("youtube", True) and not no_publish:
+            render(spec, th, mp4_yt, brand="Station Deutsch", sound=settings.get("sound"))
+        m = meta.build(spec_tt, settings)
+        m["youtube"] = meta.build(spec, settings)["youtube"]
+        entry = {"id": spec["id"], "created": state.now_iso(), "platforms": platforms or ["youtube", "tiktok"], "variant": tt_variant, "format": spec["format"], "level": spec["level"],
                  "lang": spec["lang"], "theme": tname, "duration": round(duration, 1), "title": m["title"],
                  "key": spec["key"], "runId": os.environ.get("GITHUB_RUN_ID"),
                  "youtube": None, "tiktok": None, "telegram": None}
         if record:
             hist.mark(spec)  # отмечаем сразу — даже при сбое публикации задание не повторится
-        pub = dict(settings.get("publish", {}))
-        if platforms:  # например только TikTok для дополнительных слотов
-            for p in ("youtube", "tiktok"):
-                pub[p] = pub.get(p, True) and p in platforms
         if not no_publish:
             if pub.get("youtube", True):
-                entry["youtube"] = safe(publish_youtube, entry, mp4, m, settings, worker)
+                entry["youtube"] = safe(publish_youtube, entry, mp4_yt, m, settings, worker)
             if pub.get("tiktok", True):
                 entry["tiktok"] = safe(publish_tiktok, entry, mp4, m, settings, worker, duration)
         if pub.get("telegram", True):
@@ -135,12 +145,13 @@ def produce(count=1, fmt=None, no_publish=False, theme=None, force=False, record
             hist.save()
         checker.save()
         with open(os.path.join(OUT, spec["id"] + ".json"), "w", encoding="utf-8") as f:
-            json.dump({"spec": {k: v for k, v in spec.items() if k != "itemsData"}, "meta": m, "entry": entry},
+            json.dump({"spec": {k: v for k, v in spec_tt.items() if k not in ("itemsData", "_core")}, "meta": m,
+                       "entry": entry},
                       f, ensure_ascii=False, indent=1)
         if record:
             worker.safe_post("/factory/history", entry)
         yt, tt = entry.get("youtube") or {}, entry.get("tiktok") or {}
-        summary(f"✅ {spec['format']} · {spec['level']} · вариант {spec.get('variant', 'A')} · {duration:.1f}s · «{m['title']}»\n"
+        summary(f"✅ {spec['format']} · {spec['level']} · TikTok-версия {tt_variant} · {duration:.1f}s · «{m['title']}»\n"
                 f"   YouTube: {yt.get('status', '—')} {yt.get('url', '')}  ·  TikTok: {tt.get('status', '—')}")
         for name, r in (("YouTube", yt), ("TikTok", tt)):
             if r.get("status") in ("error", "failed", "locked_private"):
@@ -154,6 +165,8 @@ def publish_one(vid, platform):
     settings, _ = state.load_settings(worker)
     hist = state.History()
     path = os.path.join(OUT, vid + ".mp4")
+    if platform == "youtube" and os.path.exists(os.path.join(OUT, vid + "_yt.mp4")):
+        path = os.path.join(OUT, vid + "_yt.mp4")
     with open(os.path.join(OUT, vid + ".json"), encoding="utf-8") as f:
         data = json.load(f)
     entry = hist.get(vid) or data["entry"]

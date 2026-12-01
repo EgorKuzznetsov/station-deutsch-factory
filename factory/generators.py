@@ -1,4 +1,5 @@
 """Генераторы 10 форматов. Каждый возвращает «сценарий» (spec): список сцен + использованные задания."""
+import copy
 import hashlib
 import random
 from datetime import date, datetime
@@ -143,43 +144,14 @@ class Gen:
         scenes, items, level, extra = res
         hook_extra = extra.get("topic") if extra else None
         hook = self.hook(fmt, hook_extra)
-        if variant == "B":
-            # Вариант B: вопрос с первой секунды, крупный призыв к комментарию, короткий финал
-            for sc in scenes:
-                if sc["type"] == "mcq":
-                    sc["cq"] = self.t["cq"]["article" if sc["style"] == "article" else "abc"]
-                elif sc["type"] == "error":
-                    sc["cq"] = self.t["cq"]["error"]
-                elif sc["type"] == "result":
-                    sc["cq"] = self.t["cq"]["score"]
-            last = scenes[-1]
-            if last["type"] == "card":
-                last["cq"] = self.t["cq"]["learn"]
-            elif last["type"] == "compare":
-                last["cq"] = self.t["cq"]["compare"] if last["mode"] == "level" else self.t["cq"]["learn"]
-            for sc in scenes:
-                if sc.get("cq"):
-                    sc["comment"] = self.t["comment"]
-            scenes[0]["headline"] = hook["title"]
-            # без финальной заставки: ролик заканчивается ответом и уходит в повтор (досмотры!)
-            total = sum(s["dur"] for s in scenes)
-            if total < 10.3:  # минимум 10 секунд: удлиняем показ ответа
-                tgt = scenes[-1]
-                extra = round(10.3 - total, 2)
-                tgt["dur"] += extra
-                if "reveal" in tgt:
-                    tgt["reveal"] += extra
-        else:
-            for sc in scenes:
-                if sc["type"] in ("mcq", "error"):
-                    sc["hint"] = self.t["q"]["write_comments"]
-            scenes = [hook] + scenes + [self.cta()]
+        core = copy.deepcopy({"scenes": scenes, "hook": hook, "cta": self.cta()})
+        scenes = dress(core, variant, self.t)
         ids = sorted(i["id"] for i in items)
         key = fmt + ":" + ",".join(ids)
         vid = datetime.utcnow().strftime("%Y%m%d-%H%M%S") + "-" + hashlib.sha1(key.encode()).hexdigest()[:6]
         return {"id": vid, "format": fmt, "level": level, "lang": self.lang, "key": key, "items": ids, "variant": variant,
                 "brandLine": ("@" + self.s.get("botHandle", "station_deutsch_bot").lstrip("@")) if variant == "B" else None,
-                "scenes": scenes, "extra": extra or {}, "itemsData": items}
+                "scenes": scenes, "extra": extra or {}, "itemsData": items, "_core": core}
 
     def f_translate(self):
         if self.rng.random() < 0.55:
@@ -288,6 +260,49 @@ class Gen:
         scenes = [{"type": "card", "article": None, "de": p["de"], "tr": p[self.lang],
                    "counter": f"{i + 1}/3", "dur": 3.3} for i, p in enumerate(ps)]
         return scenes, ps, _max_level(ps), {}
+
+
+def dress(core, variant, t):
+    """Собирает сцены ролика из «ядра» задания в нужной версии.
+    A — заставка + призыв в конце (старая, YouTube); B — вопрос сразу, «пиши в комментах», без заставки."""
+    core = copy.deepcopy(core)
+    scenes, hook, cta = core["scenes"], core["hook"], core["cta"]
+    if variant == "B":
+        for sc in scenes:
+            if sc["type"] == "mcq":
+                sc["cq"] = t["cq"]["article" if sc["style"] == "article" else "abc"]
+            elif sc["type"] == "error":
+                sc["cq"] = t["cq"]["error"]
+            elif sc["type"] == "result":
+                sc["cq"] = t["cq"]["score"]
+        last = scenes[-1]
+        if last["type"] == "card":
+            last["cq"] = t["cq"]["learn"]
+        elif last["type"] == "compare":
+            last["cq"] = t["cq"]["compare"] if last["mode"] == "level" else t["cq"]["learn"]
+        for sc in scenes:
+            if sc.get("cq"):
+                sc["comment"] = t["comment"]
+        scenes[0]["headline"] = hook["title"]
+        total = sum(s["dur"] for s in scenes)
+        if total < 10.3:  # минимум 10 секунд: удлиняем показ ответа
+            extra = round(10.3 - total, 2)
+            scenes[-1]["dur"] += extra
+            if "reveal" in scenes[-1]:
+                scenes[-1]["reveal"] += extra
+        return scenes
+    for sc in scenes:
+        if sc["type"] in ("mcq", "error"):
+            sc["hint"] = t["q"]["write_comments"]
+    return [hook] + scenes + [cta]
+
+
+def to_variant(spec, variant, handle="station_deutsch_bot"):
+    out = {k: v for k, v in spec.items()}
+    out["scenes"] = dress(spec["_core"], variant, tr(spec["lang"]))
+    out["variant"] = variant
+    out["brandLine"] = ("@" + handle.lstrip("@")) if variant == "B" else None
+    return out
 
 
 def _max_level(items):
