@@ -550,5 +550,36 @@
   "telegram": {
    "ok": true
   }
+ },
+ {
+  "id": "20261201-170123-6768d3",
+  "created": "2026-12-01T17:01:44Z",
+  "platforms": [
+   "youtube",
+   "tiktok"
+  ],
+  "variant": "B",
+  "format": "article",
+  "level": "B1",
+  "lang": "uk",
+  "theme": "mint",
+  "duration": 13.8,
+  "title": "der, die чи das? Musik, Kurs, Werkzeug",
+  "key": "article:n:Kurs,n:Musik,n:Werkzeug",
+  "runId": "46698107856",
+  "youtube": {
+   "id": "_u5sUQCDqQU",
+   "url": "https://youtube.com/shorts/_u5sUQCDqQU",
+   "privacy": "public",
+   "status": "published"
+  },
+  "tiktok": {
+   "publish_id": "v_inbox_file~v2.7714381865863546902",
+   "mode": "inbox",
+   "status": "processing"
+  },
+  "telegram": {
+   "ok": true
+  }
  }
 ]

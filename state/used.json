@@ -15,7 +15,8 @@
   "phrases:p33,p34,p39",
   "fill_blank:f58",
   "mini_exam:f50,n:Bier,n:Möglichkeit",
-  "level_test:f10,f26,f42,f56"
+  "level_test:f10,f26,f42,f56",
+  "article:n:Kurs,n:Musik,n:Werkzeug"
  ],
  "items": {
   "p02": "2026-11-27",
@@ -54,6 +55,9 @@
   "f10": "2026-12-01",
   "f26": "2026-12-01",
   "f42": "2026-12-01",
-  "f56": "2026-12-01"
+  "f56": "2026-12-01",
+  "n:Kurs": "2026-12-01",
+  "n:Musik": "2026-12-01",
+  "n:Werkzeug": "2026-12-01"
  }
 }
