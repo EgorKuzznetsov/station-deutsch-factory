@@ -20,7 +20,8 @@
   "five_words:n:Boden,n:Küche,n:Kühlschrank,n:Stuhl,n:Waschmaschine",
   "mini_exam:f29,n:Garten,n:Ziel",
   "fill_blank:f49",
-  "phrases:p11,p12,p16"
+  "phrases:p11,p12,p16",
+  "article:n:Führerschein,n:Gewitter,n:Zusammenhang"
  ],
  "items": {
   "p02": "2026-11-27",
@@ -74,6 +75,9 @@
   "f49": "2026-12-02",
   "p11": "2026-12-02",
   "p12": "2026-12-02",
-  "p16": "2026-12-02"
+  "p16": "2026-12-02",
+  "n:Führerschein": "2026-12-02",
+  "n:Gewitter": "2026-12-02",
+  "n:Zusammenhang": "2026-12-02"
  }
 }

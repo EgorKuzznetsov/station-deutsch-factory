@@ -706,5 +706,29 @@
   "telegram": {
    "ok": true
   }
+ },
+ {
+  "id": "20261202-200142-f5a0b7",
+  "created": "2026-12-02T20:01:53Z",
+  "platforms": [
+   "tiktok"
+  ],
+  "variant": "A",
+  "format": "article",
+  "level": "B2",
+  "lang": "uk",
+  "theme": "sunset",
+  "duration": 18.7,
+  "title": "der, die чи das? Zusammenhang, Gewitter, Führerschein",
+  "key": "article:n:Führerschein,n:Gewitter,n:Zusammenhang",
+  "runId": "46958538726",
+  "youtube": null,
+  "tiktok": {
+   "status": "error",
+   "note": "HTTP 404: null"
+  },
+  "telegram": {
+   "ok": true
+  }
  }
 ]
