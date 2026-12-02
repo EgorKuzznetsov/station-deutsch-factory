@@ -98,7 +98,7 @@
    "status": "published",
    "post_id": "7712888535040150823",
    "stats": {
-    "views": 532,
+    "views": 536,
     "likes": 6,
     "comments": 0,
     "shares": 0
@@ -277,7 +277,7 @@
    "privacy": "public",
    "status": "published",
    "stats": {
-    "views": 44,
+    "views": 45,
     "likes": 1,
     "comments": 0,
     "privacy": "public"
@@ -384,7 +384,7 @@
    "privacy": "public",
    "status": "published",
    "stats": {
-    "views": 317,
+    "views": 316,
     "likes": 3,
     "comments": 0,
     "privacy": "public"
@@ -428,7 +428,7 @@
    "privacy": "public",
    "status": "published",
    "stats": {
-    "views": 109,
+    "views": 108,
     "likes": 1,
     "comments": 0,
     "privacy": "public"
@@ -465,7 +465,7 @@
    "status": "published",
    "post_id": "7714061025150078247",
    "stats": {
-    "views": 62,
+    "views": 63,
     "likes": 1,
     "comments": 0,
     "shares": 0
@@ -497,7 +497,7 @@
    "status": "published",
    "post_id": "7714250853883972903",
    "stats": {
-    "views": 63,
+    "views": 70,
     "likes": 1,
     "comments": 0,
     "shares": 0
@@ -529,7 +529,7 @@
    "privacy": "public",
    "status": "published",
    "stats": {
-    "views": 278,
+    "views": 335,
     "likes": 2,
     "comments": 0,
     "privacy": "public"
@@ -541,8 +541,8 @@
    "status": "published",
    "post_id": "7714289868536319265",
    "stats": {
-    "views": 52,
-    "likes": 1,
+    "views": 64,
+    "likes": 2,
     "comments": 0,
     "shares": 0
    }
@@ -571,7 +571,13 @@
    "id": "_u5sUQCDqQU",
    "url": "https://youtube.com/shorts/_u5sUQCDqQU",
    "privacy": "public",
-   "status": "published"
+   "status": "published",
+   "stats": {
+    "views": 191,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
   },
   "tiktok": {
    "publish_id": "v_inbox_file~v2.7714381865863546902",
@@ -601,7 +607,14 @@
   "tiktok": {
    "publish_id": "v_inbox_file~v2.7714428167175587843",
    "mode": "inbox",
-   "status": "processing"
+   "status": "published",
+   "post_id": "7714429245723888935",
+   "stats": {
+    "views": 56,
+    "likes": 5,
+    "comments": 0,
+    "shares": 0
+   }
   },
   "telegram": {
    "ok": true
