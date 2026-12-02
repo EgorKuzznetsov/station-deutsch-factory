@@ -644,5 +644,36 @@
   "telegram": {
    "ok": true
   }
+ },
+ {
+  "id": "20261202-110124-5ecfeb",
+  "created": "2026-12-02T11:01:42Z",
+  "platforms": [
+   "youtube",
+   "tiktok"
+  ],
+  "variant": "B",
+  "format": "fill_blank",
+  "level": "B1",
+  "lang": "uk",
+  "theme": "paper",
+  "duration": 10.3,
+  "title": "Встав слово: «Ich bin ___ meiner Arbeit zufrieden.»",
+  "key": "fill_blank:f49",
+  "runId": "46866962479",
+  "youtube": {
+   "id": "wSmJcI4brX4",
+   "url": "https://youtube.com/shorts/wSmJcI4brX4",
+   "privacy": "public",
+   "status": "published"
+  },
+  "tiktok": {
+   "publish_id": "v_inbox_file~v2.7714660151575496726",
+   "mode": "inbox",
+   "status": "processing"
+  },
+  "telegram": {
+   "ok": true
+  }
  }
 ]

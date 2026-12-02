@@ -18,7 +18,8 @@
   "level_test:f10,f26,f42,f56",
   "article:n:Kurs,n:Musik,n:Werkzeug",
   "five_words:n:Boden,n:Küche,n:Kühlschrank,n:Stuhl,n:Waschmaschine",
-  "mini_exam:f29,n:Garten,n:Ziel"
+  "mini_exam:f29,n:Garten,n:Ziel",
+  "fill_blank:f49"
  ],
  "items": {
   "p02": "2026-11-27",
@@ -68,6 +69,7 @@
   "n:Waschmaschine": "2026-12-01",
   "f29": "2026-12-02",
   "n:Garten": "2026-12-02",
-  "n:Ziel": "2026-12-02"
+  "n:Ziel": "2026-12-02",
+  "f49": "2026-12-02"
  }
 }
