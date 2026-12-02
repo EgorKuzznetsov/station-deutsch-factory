@@ -58,10 +58,18 @@ def _source(path):
 def post(path, caption, token, cfg, duration):
     mode = cfg.get("mode", "inbox")
     if mode == "inbox":
-        res, _ = request("POST", API + "/post/publish/inbox/video/init/", data={"source_info": _source(path)},
-                         headers=_h(token))
-        d = _check(res)
-        _upload(d["upload_url"], path)
+        for attempt in range(3):  # ссылка загрузки TikTok иногда отвечает 404 → берём новую и пробуем ещё раз
+            res, _ = request("POST", API + "/post/publish/inbox/video/init/", data={"source_info": _source(path)},
+                             headers=_h(token))
+            d = _check(res)
+            try:
+                _upload(d["upload_url"], path)
+                break
+            except Exception as e:
+                print(f"TikTok: загрузка не удалась ({e}), попытка {attempt + 2}/3")
+                if attempt == 2:
+                    raise
+                time.sleep(10 * (attempt + 1))
         out = {"publish_id": d["publish_id"], "mode": "inbox", "status": "uploaded"}
         out.update(wait_status(token, d["publish_id"], tries=15))  # реальный статус обработки у TikTok
         print("TikTok inbox status:", out)
