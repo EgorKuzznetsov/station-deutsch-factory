@@ -675,5 +675,36 @@
   "telegram": {
    "ok": true
   }
+ },
+ {
+  "id": "20261202-170122-57870c",
+  "created": "2026-12-02T17:01:35Z",
+  "platforms": [
+   "youtube",
+   "tiktok"
+  ],
+  "variant": "B",
+  "format": "phrases",
+  "level": "B2",
+  "lang": "uk",
+  "theme": "berlin",
+  "duration": 10.3,
+  "title": "Розмовна німецька: «Hals- und Beinbruch!» і ще 2 фрази",
+  "key": "phrases:p11,p12,p16",
+  "runId": "46930677659",
+  "youtube": {
+   "id": "hIi5_D4PApc",
+   "url": "https://youtube.com/shorts/hIi5_D4PApc",
+   "privacy": "public",
+   "status": "published"
+  },
+  "tiktok": {
+   "publish_id": "v_inbox_file~v2.7714752921983993878",
+   "mode": "inbox",
+   "status": "processing"
+  },
+  "telegram": {
+   "ok": true
+  }
  }
 ]
