@@ -619,5 +619,30 @@
   "telegram": {
    "ok": true
   }
+ },
+ {
+  "id": "20261202-080124-1aba78",
+  "created": "2026-12-02T08:01:39Z",
+  "platforms": [
+   "tiktok"
+  ],
+  "variant": "B",
+  "format": "mini_exam",
+  "level": "A2",
+  "lang": "uk",
+  "theme": "berlin",
+  "duration": 19.6,
+  "title": "Міні-іспит з німецької: 3 питання",
+  "key": "mini_exam:f29,n:Garten,n:Ziel",
+  "runId": "46837472766",
+  "youtube": null,
+  "tiktok": {
+   "publish_id": "v_inbox_file~v2.7714613742314981398",
+   "mode": "inbox",
+   "status": "processing"
+  },
+  "telegram": {
+   "ok": true
+  }
  }
 ]
