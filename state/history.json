@@ -826,5 +826,36 @@
   "telegram": {
    "ok": true
   }
+ },
+ {
+  "id": "20261203-170131-9702e8",
+  "created": "2026-12-03T17:02:06Z",
+  "platforms": [
+   "youtube",
+   "tiktok"
+  ],
+  "variant": "B",
+  "format": "mini_exam",
+  "level": "B1",
+  "lang": "uk",
+  "theme": "mint",
+  "duration": 19.6,
+  "title": "Міні-іспит з німецької: 3 питання",
+  "key": "mini_exam:f40,n:Fieber,n:Zahn",
+  "runId": "47157448088",
+  "youtube": {
+   "id": "6VzvPgHfWDU",
+   "url": "https://youtube.com/shorts/6VzvPgHfWDU",
+   "privacy": "public",
+   "status": "published"
+  },
+  "tiktok": {
+   "publish_id": "v_inbox_file~v2.7715124153992431638",
+   "mode": "inbox",
+   "status": "processing"
+  },
+  "telegram": {
+   "ok": true
+  }
  }
 ]

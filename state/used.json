@@ -23,7 +23,8 @@
   "phrases:p11,p12,p16",
   "article:n:Führerschein,n:Gewitter,n:Zusammenhang",
   "five_words:n:Apfel,n:Ei,n:Fisch,n:Obst,n:Zwiebel",
-  "fill_blank:f35"
+  "fill_blank:f35",
+  "mini_exam:f40,n:Fieber,n:Zahn"
  ],
  "items": {
   "p02": "2026-11-27",
@@ -86,6 +87,9 @@
   "n:Fisch": "2026-12-03",
   "n:Obst": "2026-12-03",
   "n:Zwiebel": "2026-12-03",
-  "f35": "2026-12-03"
+  "f35": "2026-12-03",
+  "f40": "2026-12-03",
+  "n:Fieber": "2026-12-03",
+  "n:Zahn": "2026-12-03"
  }
 }
