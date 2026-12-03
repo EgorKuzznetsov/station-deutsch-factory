@@ -21,7 +21,8 @@
   "mini_exam:f29,n:Garten,n:Ziel",
   "fill_blank:f49",
   "phrases:p11,p12,p16",
-  "article:n:Führerschein,n:Gewitter,n:Zusammenhang"
+  "article:n:Führerschein,n:Gewitter,n:Zusammenhang",
+  "five_words:n:Apfel,n:Ei,n:Fisch,n:Obst,n:Zwiebel"
  ],
  "items": {
   "p02": "2026-11-27",
@@ -78,6 +79,11 @@
   "p16": "2026-12-02",
   "n:Führerschein": "2026-12-02",
   "n:Gewitter": "2026-12-02",
-  "n:Zusammenhang": "2026-12-02"
+  "n:Zusammenhang": "2026-12-02",
+  "n:Apfel": "2026-12-03",
+  "n:Ei": "2026-12-03",
+  "n:Fisch": "2026-12-03",
+  "n:Obst": "2026-12-03",
+  "n:Zwiebel": "2026-12-03"
  }
 }

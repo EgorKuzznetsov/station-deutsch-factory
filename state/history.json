@@ -770,5 +770,30 @@
   "telegram": {
    "ok": true
   }
+ },
+ {
+  "id": "20261203-080124-fb2301",
+  "created": "2026-12-03T08:01:31Z",
+  "platforms": [
+   "tiktok"
+  ],
+  "variant": "B",
+  "format": "five_words",
+  "level": "A2",
+  "lang": "uk",
+  "theme": "sunset",
+  "duration": 11.5,
+  "title": "5 німецьких слів: їжа",
+  "key": "five_words:n:Apfel,n:Ei,n:Fisch,n:Obst,n:Zwiebel",
+  "runId": "47062750165",
+  "youtube": null,
+  "tiktok": {
+   "publish_id": "v_inbox_file~v2.7714984786297587734",
+   "mode": "inbox",
+   "status": "processing"
+  },
+  "telegram": {
+   "ok": true
+  }
  }
 ]
