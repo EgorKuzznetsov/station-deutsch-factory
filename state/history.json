@@ -795,5 +795,36 @@
   "telegram": {
    "ok": true
   }
+ },
+ {
+  "id": "20261203-110124-ee17c6",
+  "created": "2026-12-03T11:01:29Z",
+  "platforms": [
+   "youtube",
+   "tiktok"
+  ],
+  "variant": "A",
+  "format": "fill_blank",
+  "level": "B1",
+  "lang": "uk",
+  "theme": "midnight",
+  "duration": 12.7,
+  "title": "Встав слово: «Ich weiß nicht, ob er morgen ___.»",
+  "key": "fill_blank:f35",
+  "runId": "47091761331",
+  "youtube": {
+   "id": "PWgcyvxK4Z8",
+   "url": "https://youtube.com/shorts/PWgcyvxK4Z8",
+   "privacy": "public",
+   "status": "published"
+  },
+  "tiktok": {
+   "publish_id": "v_inbox_file~v2.7715031211890100246",
+   "mode": "inbox",
+   "status": "processing"
+  },
+  "telegram": {
+   "ok": true
+  }
  }
 ]

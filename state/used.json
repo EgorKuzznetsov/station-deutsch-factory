@@ -22,7 +22,8 @@
   "fill_blank:f49",
   "phrases:p11,p12,p16",
   "article:n:Führerschein,n:Gewitter,n:Zusammenhang",
-  "five_words:n:Apfel,n:Ei,n:Fisch,n:Obst,n:Zwiebel"
+  "five_words:n:Apfel,n:Ei,n:Fisch,n:Obst,n:Zwiebel",
+  "fill_blank:f35"
  ],
  "items": {
   "p02": "2026-11-27",
@@ -84,6 +85,7 @@
   "n:Ei": "2026-12-03",
   "n:Fisch": "2026-12-03",
   "n:Obst": "2026-12-03",
-  "n:Zwiebel": "2026-12-03"
+  "n:Zwiebel": "2026-12-03",
+  "f35": "2026-12-03"
  }
 }
