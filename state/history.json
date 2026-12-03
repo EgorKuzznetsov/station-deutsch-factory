@@ -352,7 +352,7 @@
    "status": "published",
    "post_id": "7713881197813779745",
    "stats": {
-    "views": 75,
+    "views": 76,
     "likes": 6,
     "comments": 0,
     "shares": 0
@@ -428,7 +428,7 @@
    "privacy": "public",
    "status": "published",
    "stats": {
-    "views": 108,
+    "views": 109,
     "likes": 1,
     "comments": 0,
     "privacy": "public"
@@ -465,7 +465,7 @@
    "status": "published",
    "post_id": "7714061025150078247",
    "stats": {
-    "views": 63,
+    "views": 65,
     "likes": 1,
     "comments": 0,
     "shares": 0
@@ -529,7 +529,7 @@
    "privacy": "public",
    "status": "published",
    "stats": {
-    "views": 335,
+    "views": 343,
     "likes": 2,
     "comments": 0,
     "privacy": "public"
@@ -610,8 +610,8 @@
    "status": "published",
    "post_id": "7714429245723888935",
    "stats": {
-    "views": 56,
-    "likes": 5,
+    "views": 79,
+    "likes": 7,
     "comments": 0,
     "shares": 0
    }
@@ -639,7 +639,14 @@
   "tiktok": {
    "publish_id": "v_inbox_file~v2.7714613742314981398",
    "mode": "inbox",
-   "status": "processing"
+   "status": "published",
+   "post_id": "7714614605170986279",
+   "stats": {
+    "views": 226,
+    "likes": 6,
+    "comments": 0,
+    "shares": 0
+   }
   },
   "telegram": {
    "ok": true
@@ -665,12 +672,25 @@
    "id": "wSmJcI4brX4",
    "url": "https://youtube.com/shorts/wSmJcI4brX4",
    "privacy": "public",
-   "status": "published"
+   "status": "published",
+   "stats": {
+    "views": 217,
+    "likes": 1,
+    "comments": 0,
+    "privacy": "public"
+   }
   },
   "tiktok": {
    "publish_id": "v_inbox_file~v2.7714660151575496726",
    "mode": "inbox",
-   "status": "processing"
+   "status": "published",
+   "post_id": "7714670593034947873",
+   "stats": {
+    "views": 245,
+    "likes": 6,
+    "comments": 0,
+    "shares": 0
+   }
   },
   "telegram": {
    "ok": true
@@ -696,12 +716,25 @@
    "id": "hIi5_D4PApc",
    "url": "https://youtube.com/shorts/hIi5_D4PApc",
    "privacy": "public",
-   "status": "published"
+   "status": "published",
+   "stats": {
+    "views": 260,
+    "likes": 1,
+    "comments": 0,
+    "privacy": "public"
+   }
   },
   "tiktok": {
    "publish_id": "v_inbox_file~v2.7714752921983993878",
    "mode": "inbox",
-   "status": "processing"
+   "status": "published",
+   "post_id": "7714754737119251745",
+   "stats": {
+    "views": 125,
+    "likes": 4,
+    "comments": 1,
+    "shares": 0
+   }
   },
   "telegram": {
    "ok": true
@@ -724,8 +757,15 @@
   "runId": "46958538726",
   "youtube": null,
   "tiktok": {
-   "status": "error",
-   "note": "HTTP 404: null"
+   "status": "published",
+   "note": "HTTP 404: null",
+   "post_id": "7714808489566113063",
+   "stats": {
+    "views": 125,
+    "likes": 2,
+    "comments": 0,
+    "shares": 0
+   }
   },
   "telegram": {
    "ok": true
