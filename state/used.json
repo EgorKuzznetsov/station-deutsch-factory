@@ -24,7 +24,8 @@
   "article:n:Führerschein,n:Gewitter,n:Zusammenhang",
   "five_words:n:Apfel,n:Ei,n:Fisch,n:Obst,n:Zwiebel",
   "fill_blank:f35",
-  "mini_exam:f40,n:Fieber,n:Zahn"
+  "mini_exam:f40,n:Fieber,n:Zahn",
+  "find_error:e19"
  ],
  "items": {
   "p02": "2026-11-27",
@@ -90,6 +91,7 @@
   "f35": "2026-12-03",
   "f40": "2026-12-03",
   "n:Fieber": "2026-12-03",
-  "n:Zahn": "2026-12-03"
+  "n:Zahn": "2026-12-03",
+  "e19": "2026-12-03"
  }
 }

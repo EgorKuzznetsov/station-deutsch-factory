@@ -857,5 +857,30 @@
   "telegram": {
    "ok": true
   }
+ },
+ {
+  "id": "20261203-200118-41b635",
+  "created": "2026-12-03T20:01:26Z",
+  "platforms": [
+   "tiktok"
+  ],
+  "variant": "B",
+  "format": "find_error",
+  "level": "B1",
+  "lang": "uk",
+  "theme": "midnight",
+  "duration": 10.3,
+  "title": "Знайди помилку (B1): «Ich bin müde, deshalb ich gehe schlafen.»",
+  "key": "find_error:e19",
+  "runId": "47191307351",
+  "youtube": null,
+  "tiktok": {
+   "publish_id": "v_inbox_file~v2.7715170340107765782",
+   "mode": "inbox",
+   "status": "processing"
+  },
+  "telegram": {
+   "ok": true
+  }
  }
 ]
