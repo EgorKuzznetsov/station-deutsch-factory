@@ -922,5 +922,30 @@
   "telegram": {
    "ok": true
   }
+ },
+ {
+  "id": "20261204-080122-ca0fe5",
+  "created": "2026-12-04T08:01:33Z",
+  "platforms": [
+   "tiktok"
+  ],
+  "variant": "B",
+  "format": "article",
+  "level": "B1",
+  "lang": "uk",
+  "theme": "midnight",
+  "duration": 13.8,
+  "title": "der, die чи das? Krankenkasse, Schule, Idee",
+  "key": "article:n:Idee,n:Krankenkasse,n:Schule",
+  "runId": "47293873635",
+  "youtube": null,
+  "tiktok": {
+   "publish_id": "v_inbox_file~v2.7715355884309858326",
+   "mode": "inbox",
+   "status": "processing"
+  },
+  "telegram": {
+   "ok": true
+  }
  }
 ]

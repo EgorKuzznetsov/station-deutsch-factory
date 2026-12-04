@@ -25,7 +25,8 @@
   "five_words:n:Apfel,n:Ei,n:Fisch,n:Obst,n:Zwiebel",
   "fill_blank:f35",
   "mini_exam:f40,n:Fieber,n:Zahn",
-  "find_error:e19"
+  "find_error:e19",
+  "article:n:Idee,n:Krankenkasse,n:Schule"
  ],
  "items": {
   "p02": "2026-11-27",
@@ -92,6 +93,9 @@
   "f40": "2026-12-03",
   "n:Fieber": "2026-12-03",
   "n:Zahn": "2026-12-03",
-  "e19": "2026-12-03"
+  "e19": "2026-12-03",
+  "n:Idee": "2026-12-04",
+  "n:Krankenkasse": "2026-12-04",
+  "n:Schule": "2026-12-04"
  }
 }
