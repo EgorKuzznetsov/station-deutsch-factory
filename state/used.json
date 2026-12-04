@@ -26,7 +26,8 @@
   "fill_blank:f35",
   "mini_exam:f40,n:Fieber,n:Zahn",
   "find_error:e19",
-  "article:n:Idee,n:Krankenkasse,n:Schule"
+  "article:n:Idee,n:Krankenkasse,n:Schule",
+  "phrases:p04,p07,p30"
  ],
  "items": {
   "p02": "2026-11-27",
@@ -96,6 +97,9 @@
   "e19": "2026-12-03",
   "n:Idee": "2026-12-04",
   "n:Krankenkasse": "2026-12-04",
-  "n:Schule": "2026-12-04"
+  "n:Schule": "2026-12-04",
+  "p04": "2026-12-04",
+  "p07": "2026-12-04",
+  "p30": "2026-12-04"
  }
 }

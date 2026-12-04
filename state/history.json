@@ -947,5 +947,36 @@
   "telegram": {
    "ok": true
   }
+ },
+ {
+  "id": "20261204-110124-eb2f90",
+  "created": "2026-12-04T11:01:40Z",
+  "platforms": [
+   "youtube",
+   "tiktok"
+  ],
+  "variant": "B",
+  "format": "phrases",
+  "level": "B1",
+  "lang": "uk",
+  "theme": "paper",
+  "duration": 10.3,
+  "title": "Розмовна німецька: «Ich bin fix und fertig.» і ще 2 фрази",
+  "key": "phrases:p04,p07,p30",
+  "runId": "47321263062",
+  "youtube": {
+   "id": "j2Ib5pyNGT8",
+   "url": "https://youtube.com/shorts/j2Ib5pyNGT8",
+   "privacy": "public",
+   "status": "published"
+  },
+  "tiktok": {
+   "publish_id": "v_inbox_file~v2.7715402348784273430",
+   "mode": "inbox",
+   "status": "processing"
+  },
+  "telegram": {
+   "ok": true
+  }
  }
 ]
