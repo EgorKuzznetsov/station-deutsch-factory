@@ -998,5 +998,36 @@
   "telegram": {
    "ok": true
   }
+ },
+ {
+  "id": "20261204-170153-1465cd",
+  "created": "2026-12-04T17:02:04Z",
+  "platforms": [
+   "youtube",
+   "tiktok"
+  ],
+  "variant": "A",
+  "format": "mistakes",
+  "level": "A2",
+  "lang": "uk",
+  "theme": "mint",
+  "duration": 16.6,
+  "title": "«Ich habe Termin beim Arzt.»: так не кажуть!",
+  "key": "mistakes:m11,m21,m27",
+  "runId": "47382340282",
+  "youtube": {
+   "id": "Vy0pcPQPoac",
+   "url": "https://youtube.com/shorts/Vy0pcPQPoac",
+   "privacy": "public",
+   "status": "published"
+  },
+  "tiktok": {
+   "publish_id": "v_inbox_file~v2.7715495234201208854",
+   "mode": "inbox",
+   "status": "processing"
+  },
+  "telegram": {
+   "ok": true
+  }
  }
 ]
