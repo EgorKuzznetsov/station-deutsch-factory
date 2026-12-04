@@ -1029,5 +1029,30 @@
   "telegram": {
    "ok": true
   }
+ },
+ {
+  "id": "20261204-200213-3f4d1d",
+  "created": "2026-12-04T20:02:22Z",
+  "platforms": [
+   "tiktok"
+  ],
+  "variant": "B",
+  "format": "translate",
+  "level": "B1",
+  "lang": "uk",
+  "theme": "paper",
+  "duration": 10.3,
+  "title": "Що означає: «Das ist mir Wurst.» Німецька за 10 секунд",
+  "key": "translate:p05",
+  "runId": "47414211222",
+  "youtube": null,
+  "tiktok": {
+   "publish_id": "v_inbox_file~v2.7715541633458505750",
+   "mode": "inbox",
+   "status": "processing"
+  },
+  "telegram": {
+   "ok": true
+  }
  }
 ]
