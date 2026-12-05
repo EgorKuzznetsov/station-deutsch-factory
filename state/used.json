@@ -32,7 +32,8 @@
   "translate:p05",
   "five_words:n:Bank,n:Einkauf,n:Geld,n:Kasse,n:Tasche",
   "phrases:p31,p41,p42",
-  "find_error:e26"
+  "find_error:e26",
+  "translate:p37"
  ],
  "items": {
   "p02": "2026-11-27",
@@ -118,6 +119,7 @@
   "p31": "2026-12-05",
   "p41": "2026-12-05",
   "p42": "2026-12-05",
-  "e26": "2026-12-05"
+  "e26": "2026-12-05",
+  "p37": "2026-12-05"
  }
 }

@@ -1180,5 +1180,30 @@
   "telegram": {
    "ok": true
   }
+ },
+ {
+  "id": "20261205-200121-dfe168",
+  "created": "2026-12-05T20:01:28Z",
+  "platforms": [
+   "tiktok"
+  ],
+  "variant": "B",
+  "format": "translate",
+  "level": "A2",
+  "lang": "uk",
+  "theme": "berlin",
+  "duration": 10.3,
+  "title": "Що означає: «Krass!» Німецька за 10 секунд",
+  "key": "translate:p37",
+  "runId": "47562873443",
+  "youtube": null,
+  "tiktok": {
+   "publish_id": "v_inbox_file~v2.7715912507801847811",
+   "mode": "inbox",
+   "status": "processing"
+  },
+  "telegram": {
+   "ok": true
+  }
  }
 ]
