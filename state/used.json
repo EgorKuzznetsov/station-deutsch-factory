@@ -30,7 +30,8 @@
   "phrases:p04,p07,p30",
   "mistakes:m11,m21,m27",
   "translate:p05",
-  "five_words:n:Bank,n:Einkauf,n:Geld,n:Kasse,n:Tasche"
+  "five_words:n:Bank,n:Einkauf,n:Geld,n:Kasse,n:Tasche",
+  "phrases:p31,p41,p42"
  ],
  "items": {
   "p02": "2026-11-27",
@@ -112,6 +113,9 @@
   "n:Einkauf": "2026-12-05",
   "n:Geld": "2026-12-05",
   "n:Kasse": "2026-12-05",
-  "n:Tasche": "2026-12-05"
+  "n:Tasche": "2026-12-05",
+  "p31": "2026-12-05",
+  "p41": "2026-12-05",
+  "p42": "2026-12-05"
  }
 }

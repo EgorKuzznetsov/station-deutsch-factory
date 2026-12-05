@@ -1099,5 +1099,36 @@
   "telegram": {
    "ok": true
   }
+ },
+ {
+  "id": "20261205-110119-a7f860",
+  "created": "2026-12-05T11:01:35Z",
+  "platforms": [
+   "youtube",
+   "tiktok"
+  ],
+  "variant": "B",
+  "format": "phrases",
+  "level": "B1",
+  "lang": "uk",
+  "theme": "mint",
+  "duration": 10.3,
+  "title": "Розмовна німецька: «Das kriegen wir hin.» і ще 2 фрази",
+  "key": "phrases:p31,p41,p42",
+  "runId": "47512261254",
+  "youtube": {
+   "id": "_38eitVGOUs",
+   "url": "https://youtube.com/shorts/_38eitVGOUs",
+   "privacy": "public",
+   "status": "published"
+  },
+  "tiktok": {
+   "publish_id": "v_inbox_file~v2.7715773390400817174",
+   "mode": "inbox",
+   "status": "processing"
+  },
+  "telegram": {
+   "ok": true
+  }
  }
 ]
