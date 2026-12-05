@@ -1130,5 +1130,36 @@
   "telegram": {
    "ok": true
   }
+ },
+ {
+  "id": "20261205-170119-8785ca",
+  "created": "2026-12-05T17:01:33Z",
+  "platforms": [
+   "youtube",
+   "tiktok"
+  ],
+  "variant": "B",
+  "format": "find_error",
+  "level": "B1",
+  "lang": "uk",
+  "theme": "sunset",
+  "duration": 10.3,
+  "title": "Знайди помилку (B1): «Er arbeitet als ein Koch.»",
+  "key": "find_error:e26",
+  "runId": "47545320794",
+  "youtube": {
+   "id": "RKEbsGl-b4M",
+   "url": "https://youtube.com/shorts/RKEbsGl-b4M",
+   "privacy": "public",
+   "status": "published"
+  },
+  "tiktok": {
+   "publish_id": "v_inbox_file~v2.7715866171803846678",
+   "mode": "inbox",
+   "status": "processing"
+  },
+  "telegram": {
+   "ok": true
+  }
  }
 ]
