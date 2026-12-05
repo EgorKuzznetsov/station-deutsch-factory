@@ -67,7 +67,7 @@
    "privacy": "public",
    "status": "published",
    "stats": {
-    "views": 126,
+    "views": 127,
     "likes": 1,
     "comments": 0,
     "privacy": "public"
@@ -384,7 +384,7 @@
    "privacy": "public",
    "status": "published",
    "stats": {
-    "views": 315,
+    "views": 316,
     "likes": 3,
     "comments": 0,
     "privacy": "public"
@@ -686,7 +686,7 @@
    "status": "published",
    "post_id": "7714670593034947873",
    "stats": {
-    "views": 253,
+    "views": 254,
     "likes": 8,
     "comments": 2,
     "shares": 0
@@ -825,7 +825,7 @@
    "privacy": "public",
    "status": "published",
    "stats": {
-    "views": 343,
+    "views": 344,
     "likes": 3,
     "comments": 0,
     "privacy": "public"
@@ -869,7 +869,7 @@
    "privacy": "public",
    "status": "published",
    "stats": {
-    "views": 287,
+    "views": 293,
     "likes": 3,
     "comments": 0,
     "privacy": "public"
@@ -989,7 +989,7 @@
    "status": "published",
    "post_id": "7715418858747612449",
    "stats": {
-    "views": 244,
+    "views": 246,
     "likes": 11,
     "comments": 1,
     "shares": 1
@@ -1021,7 +1021,7 @@
    "privacy": "public",
    "status": "published",
    "stats": {
-    "views": 58,
+    "views": 57,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1065,7 +1065,7 @@
    "status": "published",
    "post_id": "7715549966357351713",
    "stats": {
-    "views": 240,
+    "views": 244,
     "likes": 6,
     "comments": 0,
     "shares": 0
@@ -1120,12 +1120,25 @@
    "id": "_38eitVGOUs",
    "url": "https://youtube.com/shorts/_38eitVGOUs",
    "privacy": "public",
-   "status": "published"
+   "status": "published",
+   "stats": {
+    "views": 282,
+    "likes": 2,
+    "comments": 0,
+    "privacy": "public"
+   }
   },
   "tiktok": {
    "publish_id": "v_inbox_file~v2.7715773390400817174",
    "mode": "inbox",
-   "status": "processing"
+   "status": "published",
+   "post_id": "7715778041225497895",
+   "stats": {
+    "views": 220,
+    "likes": 2,
+    "comments": 1,
+    "shares": 0
+   }
   },
   "telegram": {
    "ok": true
@@ -1151,7 +1164,13 @@
    "id": "RKEbsGl-b4M",
    "url": "https://youtube.com/shorts/RKEbsGl-b4M",
    "privacy": "public",
-   "status": "published"
+   "status": "published",
+   "stats": {
+    "views": 39,
+    "likes": 1,
+    "comments": 0,
+    "privacy": "public"
+   }
   },
   "tiktok": {
    "publish_id": "v_inbox_file~v2.7715866171803846678",
