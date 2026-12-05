@@ -1074,5 +1074,30 @@
   "telegram": {
    "ok": true
   }
+ },
+ {
+  "id": "20261205-080127-a70d49",
+  "created": "2026-12-05T08:01:38Z",
+  "platforms": [
+   "tiktok"
+  ],
+  "variant": "A",
+  "format": "five_words",
+  "level": "A2",
+  "lang": "uk",
+  "theme": "sunset",
+  "duration": 16.4,
+  "title": "5 німецьких слів: покупки і гроші",
+  "key": "five_words:n:Bank,n:Einkauf,n:Geld,n:Kasse,n:Tasche",
+  "runId": "47496904501",
+  "youtube": null,
+  "tiktok": {
+   "publish_id": "v_inbox_file~v2.7715726959011153923",
+   "mode": "inbox",
+   "status": "processing"
+  },
+  "telegram": {
+   "ok": true
+  }
  }
 ]
