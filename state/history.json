@@ -1268,5 +1268,36 @@
   "telegram": {
    "ok": true
   }
+ },
+ {
+  "id": "20261206-170134-284917",
+  "created": "2026-12-06T17:01:41Z",
+  "platforms": [
+   "youtube",
+   "tiktok"
+  ],
+  "variant": "A",
+  "format": "phrases",
+  "level": "B1",
+  "lang": "uk",
+  "theme": "berlin",
+  "duration": 14.8,
+  "title": "Розмовна німецька: «Kein Ding!» і ще 2 фрази",
+  "key": "phrases:p03,p15,p28",
+  "runId": "47676498421",
+  "youtube": {
+   "id": "M5AiyIY_0uA",
+   "url": "https://youtube.com/shorts/M5AiyIY_0uA",
+   "privacy": "public",
+   "status": "published"
+  },
+  "tiktok": {
+   "publish_id": "v_inbox_file~v2.7716237040039839766",
+   "mode": "inbox",
+   "status": "processing"
+  },
+  "telegram": {
+   "ok": true
+  }
  }
 ]
