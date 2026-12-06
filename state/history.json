@@ -718,7 +718,7 @@
    "privacy": "public",
    "status": "published",
    "stats": {
-    "views": 613,
+    "views": 600,
     "likes": 2,
     "comments": 0,
     "privacy": "public"
@@ -881,7 +881,7 @@
    "status": "published",
    "post_id": "7715124829380300065",
    "stats": {
-    "views": 218,
+    "views": 220,
     "likes": 3,
     "comments": 1,
     "shares": 0
@@ -1178,8 +1178,8 @@
    "status": "published",
    "post_id": "7715912821036354849",
    "stats": {
-    "views": 123,
-    "likes": 1,
+    "views": 180,
+    "likes": 3,
     "comments": 1,
     "shares": 0
    }
