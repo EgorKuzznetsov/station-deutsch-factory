@@ -1237,5 +1237,36 @@
   "telegram": {
    "ok": true
   }
+ },
+ {
+  "id": "20261206-110145-b7a396",
+  "created": "2026-12-06T11:01:59Z",
+  "platforms": [
+   "youtube",
+   "tiktok"
+  ],
+  "variant": "B",
+  "format": "a1_vs_b2",
+  "level": "B2",
+  "lang": "uk",
+  "theme": "paper",
+  "duration": 10.3,
+  "title": "«Viele Leute arbeiten zu Hause.»: як сказати на B2?",
+  "key": "a1_vs_b2:c15,c20",
+  "runId": "47641491920",
+  "youtube": {
+   "id": "hB_Hd8l3Z6g",
+   "url": "https://youtube.com/shorts/hB_Hd8l3Z6g",
+   "privacy": "public",
+   "status": "published"
+  },
+  "tiktok": {
+   "publish_id": "v_inbox_file~v2.7716144593855154199",
+   "mode": "inbox",
+   "status": "processing"
+  },
+  "telegram": {
+   "ok": true
+  }
  }
 ]
