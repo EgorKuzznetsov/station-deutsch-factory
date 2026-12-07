@@ -1440,5 +1440,36 @@
   "telegram": {
    "ok": true
   }
+ },
+ {
+  "id": "20261207-170144-ab3973",
+  "created": "2026-12-07T17:01:57Z",
+  "platforms": [
+   "youtube",
+   "tiktok"
+  ],
+  "variant": "B",
+  "format": "phrases",
+  "level": "B1",
+  "lang": "uk",
+  "theme": "berlin",
+  "duration": 10.3,
+  "title": "Розмовна німецька: «Was geht?» і ще 2 фрази",
+  "key": "phrases:p08,p19,p32",
+  "runId": "47873508212",
+  "youtube": {
+   "id": "5xxI2fO6b8Q",
+   "url": "https://youtube.com/shorts/5xxI2fO6b8Q",
+   "privacy": "public",
+   "status": "published"
+  },
+  "tiktok": {
+   "publish_id": "v_inbox_file~v2.7716608234387228694",
+   "mode": "inbox",
+   "status": "processing"
+  },
+  "telegram": {
+   "ok": true
+  }
  }
 ]
