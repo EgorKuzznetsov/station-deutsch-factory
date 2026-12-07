@@ -1364,5 +1364,30 @@
   "telegram": {
    "ok": true
   }
+ },
+ {
+  "id": "20261207-080119-ff3bd5",
+  "created": "2026-12-07T08:01:28Z",
+  "platforms": [
+   "tiktok"
+  ],
+  "variant": "A",
+  "format": "a1_vs_b2",
+  "level": "B2",
+  "lang": "uk",
+  "theme": "mint",
+  "duration": 13.7,
+  "title": "«Ich bin dagegen.»: як сказати на B2?",
+  "key": "a1_vs_b2:c12,c19",
+  "runId": "47776549487",
+  "youtube": null,
+  "tiktok": {
+   "publish_id": "v_inbox_file~v2.7716469134162757654",
+   "mode": "inbox",
+   "status": "processing"
+  },
+  "telegram": {
+   "ok": true
+  }
  }
 ]
