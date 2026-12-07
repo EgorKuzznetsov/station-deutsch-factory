@@ -1471,5 +1471,30 @@
   "telegram": {
    "ok": true
   }
+ },
+ {
+  "id": "20261207-200129-19119a",
+  "created": "2026-12-07T20:01:36Z",
+  "platforms": [
+   "tiktok"
+  ],
+  "variant": "A",
+  "format": "fill_blank",
+  "level": "A2",
+  "lang": "uk",
+  "theme": "mint",
+  "duration": 12.7,
+  "title": "Встав слово: «Ich gehe ___ Supermarkt.»",
+  "key": "fill_blank:f24",
+  "runId": "47906368385",
+  "youtube": null,
+  "tiktok": {
+   "publish_id": "v_inbox_file~v2.7716654726322259991",
+   "mode": "inbox",
+   "status": "processing"
+  },
+  "telegram": {
+   "ok": true
+  }
  }
 ]
