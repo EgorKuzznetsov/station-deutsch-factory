@@ -1389,5 +1389,36 @@
   "telegram": {
    "ok": true
   }
+ },
+ {
+  "id": "20261207-110122-06b0b1",
+  "created": "2026-12-07T11:01:34Z",
+  "platforms": [
+   "youtube",
+   "tiktok"
+  ],
+  "variant": "A",
+  "format": "mistakes",
+  "level": "B1",
+  "lang": "uk",
+  "theme": "berlin",
+  "duration": 16.6,
+  "title": "«Ich warte für dich.»: так не кажуть!",
+  "key": "mistakes:m06,m15,m18",
+  "runId": "47805803054",
+  "youtube": {
+   "id": "aVKiPcujdl0",
+   "url": "https://youtube.com/shorts/aVKiPcujdl0",
+   "privacy": "public",
+   "status": "published"
+  },
+  "tiktok": {
+   "publish_id": "v_inbox_file~v2.7716515514717161494",
+   "mode": "inbox",
+   "status": "processing"
+  },
+  "telegram": {
+   "ok": true
+  }
  }
 ]
