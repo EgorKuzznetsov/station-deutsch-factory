@@ -98,7 +98,7 @@
    "status": "published",
    "post_id": "7712888535040150823",
    "stats": {
-    "views": 537,
+    "views": 538,
     "likes": 7,
     "comments": 0,
     "shares": 0
@@ -977,7 +977,7 @@
    "privacy": "public",
    "status": "published",
    "stats": {
-    "views": 229,
+    "views": 228,
     "likes": 1,
     "comments": 0,
     "privacy": "public"
@@ -1021,7 +1021,7 @@
    "privacy": "public",
    "status": "published",
    "stats": {
-    "views": 69,
+    "views": 68,
     "likes": 1,
     "comments": 0,
     "privacy": "public"
@@ -1355,7 +1355,7 @@
    "status": "published",
    "post_id": "7716284472551034145",
    "stats": {
-    "views": 242,
+    "views": 244,
     "likes": 8,
     "comments": 3,
     "shares": 0
@@ -1463,7 +1463,7 @@
    "privacy": "public",
    "status": "published",
    "stats": {
-    "views": 87,
+    "views": 88,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1475,7 +1475,7 @@
    "status": "published",
    "post_id": "7716611617982647585",
    "stats": {
-    "views": 182,
+    "views": 225,
     "likes": 3,
     "comments": 1,
     "shares": 0
@@ -1507,8 +1507,8 @@
    "status": "published",
    "post_id": "7716655438007176481",
    "stats": {
-    "views": 127,
-    "likes": 1,
+    "views": 235,
+    "likes": 2,
     "comments": 0,
     "shares": 0
    }
@@ -1562,12 +1562,25 @@
    "id": "JAluv02Wr4A",
    "url": "https://youtube.com/shorts/JAluv02Wr4A",
    "privacy": "public",
-   "status": "published"
+   "status": "published",
+   "stats": {
+    "views": 79,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
   },
   "tiktok": {
    "publish_id": "v_inbox_file~v2.7716886618212337686",
    "mode": "inbox",
-   "status": "processing"
+   "status": "published",
+   "post_id": "7716890823308201255",
+   "stats": {
+    "views": 220,
+    "likes": 6,
+    "comments": 0,
+    "shares": 0
+   }
   },
   "telegram": {
    "ok": true
@@ -1593,7 +1606,13 @@
    "id": "D0TrYdonMIA",
    "url": "https://youtube.com/shorts/D0TrYdonMIA",
    "privacy": "public",
-   "status": "published"
+   "status": "published",
+   "stats": {
+    "views": 56,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
   },
   "tiktok": {
    "publish_id": "v_inbox_file~v2.7716983519511152662",
