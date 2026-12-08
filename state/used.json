@@ -42,7 +42,8 @@
   "mistakes:m06,m15,m18",
   "phrases:p08,p19,p32",
   "fill_blank:f24",
-  "five_words:n:Konto,n:Preis,n:Rucksack,n:Supermarkt,n:Überweisung"
+  "five_words:n:Konto,n:Preis,n:Rucksack,n:Supermarkt,n:Überweisung",
+  "mistakes:m01,m05,m26"
  ],
  "items": {
   "p02": "2026-11-27",
@@ -156,6 +157,9 @@
   "n:Preis": "2026-12-08",
   "n:Rucksack": "2026-12-08",
   "n:Supermarkt": "2026-12-08",
-  "n:Überweisung": "2026-12-08"
+  "n:Überweisung": "2026-12-08",
+  "m01": "2026-12-08",
+  "m05": "2026-12-08",
+  "m26": "2026-12-08"
  }
 }

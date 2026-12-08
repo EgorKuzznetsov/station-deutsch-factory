@@ -1541,5 +1541,36 @@
   "telegram": {
    "ok": true
   }
+ },
+ {
+  "id": "20261208-110122-642603",
+  "created": "2026-12-08T11:01:29Z",
+  "platforms": [
+   "youtube",
+   "tiktok"
+  ],
+  "variant": "A",
+  "format": "mistakes",
+  "level": "B1",
+  "lang": "uk",
+  "theme": "paper",
+  "duration": 16.6,
+  "title": "«Ich will ein Kaffee.»: так не кажуть!",
+  "key": "mistakes:m01,m05,m26",
+  "runId": "48045495557",
+  "youtube": {
+   "id": "JAluv02Wr4A",
+   "url": "https://youtube.com/shorts/JAluv02Wr4A",
+   "privacy": "public",
+   "status": "published"
+  },
+  "tiktok": {
+   "publish_id": "v_inbox_file~v2.7716886618212337686",
+   "mode": "inbox",
+   "status": "processing"
+  },
+  "telegram": {
+   "ok": true
+  }
  }
 ]
