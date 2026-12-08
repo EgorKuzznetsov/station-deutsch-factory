@@ -1516,5 +1516,30 @@
   "telegram": {
    "ok": true
   }
+ },
+ {
+  "id": "20261208-080123-e71369",
+  "created": "2026-12-08T08:01:32Z",
+  "platforms": [
+   "tiktok"
+  ],
+  "variant": "A",
+  "format": "five_words",
+  "level": "B1",
+  "lang": "uk",
+  "theme": "sunset",
+  "duration": 16.4,
+  "title": "5 німецьких слів: покупки і гроші",
+  "key": "five_words:n:Konto,n:Preis,n:Rucksack,n:Supermarkt,n:Überweisung",
+  "runId": "48015617468",
+  "youtube": null,
+  "tiktok": {
+   "publish_id": "v_inbox_file~v2.7716840188706097175",
+   "mode": "inbox",
+   "status": "processing"
+  },
+  "telegram": {
+   "ok": true
+  }
  }
 ]
