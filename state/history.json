@@ -1572,5 +1572,36 @@
   "telegram": {
    "ok": true
   }
+ },
+ {
+  "id": "20261208-171759-efbbcc",
+  "created": "2026-12-08T17:18:06Z",
+  "platforms": [
+   "youtube",
+   "tiktok"
+  ],
+  "variant": "A",
+  "format": "find_error",
+  "level": "A1",
+  "lang": "uk",
+  "theme": "mint",
+  "duration": 13.3,
+  "title": "Знайди помилку (A1): «Ich muss morgen arbeite.»",
+  "key": "find_error:e21",
+  "runId": "48113054269",
+  "youtube": {
+   "id": "D0TrYdonMIA",
+   "url": "https://youtube.com/shorts/D0TrYdonMIA",
+   "privacy": "public",
+   "status": "published"
+  },
+  "tiktok": {
+   "publish_id": "v_inbox_file~v2.7716983519511152662",
+   "mode": "inbox",
+   "status": "processing"
+  },
+  "telegram": {
+   "ok": true
+  }
  }
 ]
