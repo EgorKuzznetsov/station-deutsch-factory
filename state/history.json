@@ -1622,5 +1622,30 @@
   "telegram": {
    "ok": true
   }
+ },
+ {
+  "id": "20261208-200153-2f4a13",
+  "created": "2026-12-08T20:02:10Z",
+  "platforms": [
+   "tiktok"
+  ],
+  "variant": "A",
+  "format": "mini_exam",
+  "level": "B1",
+  "lang": "uk",
+  "theme": "berlin",
+  "duration": 24.5,
+  "title": "Міні-іспит з німецької: 3 питання",
+  "key": "mini_exam:f36,n:Ampel,n:Hotel",
+  "runId": "48148801660",
+  "youtube": null,
+  "tiktok": {
+   "publish_id": "v_inbox_file~v2.7717025956519561238",
+   "mode": "inbox",
+   "status": "processing"
+  },
+  "telegram": {
+   "ok": true
+  }
  }
 ]

@@ -44,7 +44,8 @@
   "fill_blank:f24",
   "five_words:n:Konto,n:Preis,n:Rucksack,n:Supermarkt,n:Überweisung",
   "mistakes:m01,m05,m26",
-  "find_error:e21"
+  "find_error:e21",
+  "mini_exam:f36,n:Ampel,n:Hotel"
  ],
  "items": {
   "p02": "2026-11-27",
@@ -162,6 +163,9 @@
   "m01": "2026-12-08",
   "m05": "2026-12-08",
   "m26": "2026-12-08",
-  "e21": "2026-12-08"
+  "e21": "2026-12-08",
+  "f36": "2026-12-08",
+  "n:Ampel": "2026-12-08",
+  "n:Hotel": "2026-12-08"
  }
 }
