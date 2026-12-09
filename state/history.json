@@ -1703,5 +1703,36 @@
   "telegram": {
    "ok": true
   }
+ },
+ {
+  "id": "20261209-170131-a9fa60",
+  "created": "2026-12-09T17:01:39Z",
+  "platforms": [
+   "youtube",
+   "tiktok"
+  ],
+  "variant": "A",
+  "format": "a1_vs_b2",
+  "level": "B2",
+  "lang": "uk",
+  "theme": "midnight",
+  "duration": 13.7,
+  "title": "«Ich kann morgen nicht kommen.»: як сказати на B2?",
+  "key": "a1_vs_b2:c25,c26",
+  "runId": "48356288932",
+  "youtube": {
+   "id": "C74ByGYGRdE",
+   "url": "https://youtube.com/shorts/C74ByGYGRdE",
+   "privacy": "public",
+   "status": "published"
+  },
+  "tiktok": {
+   "publish_id": "v_inbox_file~v2.7717350524336687126",
+   "mode": "inbox",
+   "status": "processing"
+  },
+  "telegram": {
+   "ok": true
+  }
  }
 ]
