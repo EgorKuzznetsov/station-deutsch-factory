@@ -1734,5 +1734,30 @@
   "telegram": {
    "ok": true
   }
+ },
+ {
+  "id": "20261209-200123-1ff285",
+  "created": "2026-12-09T20:01:30Z",
+  "platforms": [
+   "tiktok"
+  ],
+  "variant": "B",
+  "format": "phrases",
+  "level": "B2",
+  "lang": "uk",
+  "theme": "berlin",
+  "duration": 10.3,
+  "title": "Розмовна німецька: «Quatsch!» і ще 2 фрази",
+  "key": "phrases:p21,p23,p36",
+  "runId": "48392661019",
+  "youtube": null,
+  "tiktok": {
+   "publish_id": "v_inbox_file~v2.7717396863036639254",
+   "mode": "inbox",
+   "status": "processing"
+  },
+  "telegram": {
+   "ok": true
+  }
  }
 ]
