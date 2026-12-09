@@ -1647,5 +1647,30 @@
   "telegram": {
    "ok": true
   }
+ },
+ {
+  "id": "20261209-080131-c8f8d7",
+  "created": "2026-12-09T08:01:37Z",
+  "platforms": [
+   "tiktok"
+  ],
+  "variant": "B",
+  "format": "phrases",
+  "level": "B1",
+  "lang": "uk",
+  "theme": "berlin",
+  "duration": 10.3,
+  "title": "Розмовна німецька: «Ich bin total im Stress.» і ще 2 фрази",
+  "key": "phrases:p14,p27,p40",
+  "runId": "48256937151",
+  "youtube": null,
+  "tiktok": {
+   "publish_id": "v_inbox_file~v2.7717211285347420182",
+   "mode": "inbox",
+   "status": "processing"
+  },
+  "telegram": {
+   "ok": true
+  }
  }
 ]
