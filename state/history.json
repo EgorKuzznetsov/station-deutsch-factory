@@ -1672,5 +1672,36 @@
   "telegram": {
    "ok": true
   }
+ },
+ {
+  "id": "20261209-110122-04fb7d",
+  "created": "2026-12-09T11:01:34Z",
+  "platforms": [
+   "youtube",
+   "tiktok"
+  ],
+  "variant": "A",
+  "format": "mistakes",
+  "level": "A2",
+  "lang": "uk",
+  "theme": "paper",
+  "duration": 16.6,
+  "title": "«Ich bin zu Hause gegangen.»: так не кажуть!",
+  "key": "mistakes:m14,m16,m19",
+  "runId": "48287016579",
+  "youtube": {
+   "id": "gJMffpfMl90",
+   "url": "https://youtube.com/shorts/gJMffpfMl90",
+   "privacy": "public",
+   "status": "published"
+  },
+  "tiktok": {
+   "publish_id": "v_inbox_file~v2.7717257731920381974",
+   "mode": "inbox",
+   "status": "processing"
+  },
+  "telegram": {
+   "ok": true
+  }
  }
 ]
