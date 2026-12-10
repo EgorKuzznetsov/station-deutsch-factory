@@ -1868,5 +1868,36 @@
   "telegram": {
    "ok": true
   }
+ },
+ {
+  "id": "20261210-170347-222f96",
+  "created": "2026-12-10T17:04:08Z",
+  "platforms": [
+   "youtube",
+   "tiktok"
+  ],
+  "variant": "B",
+  "format": "mistakes",
+  "level": "B1",
+  "lang": "uk",
+  "theme": "midnight",
+  "duration": 11.7,
+  "title": "«Ich bin kalt.»: так не кажуть!",
+  "key": "mistakes:m02,m17,m28",
+  "runId": "48599927989",
+  "youtube": {
+   "id": "mXnUAzvfUWg",
+   "url": "https://youtube.com/shorts/mXnUAzvfUWg",
+   "privacy": "public",
+   "status": "published"
+  },
+  "tiktok": {
+   "publish_id": "v_inbox_file~v2.7717722278770821142",
+   "mode": "inbox",
+   "status": "processing"
+  },
+  "telegram": {
+   "ok": true
+  }
  }
 ]
