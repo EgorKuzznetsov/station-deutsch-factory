@@ -1817,5 +1817,36 @@
   "telegram": {
    "ok": true
   }
+ },
+ {
+  "id": "20261210-110121-d9a849",
+  "created": "2026-12-10T11:01:26Z",
+  "platforms": [
+   "youtube",
+   "tiktok"
+  ],
+  "variant": "A",
+  "format": "find_error",
+  "level": "B1",
+  "lang": "uk",
+  "theme": "sunset",
+  "duration": 13.3,
+  "title": "Знайди помилку (B1): «Ich interessiere mich auf Musik.»",
+  "key": "find_error:e12",
+  "runId": "48530985469",
+  "youtube": {
+   "id": "p2w9IAqtamo",
+   "url": "https://youtube.com/shorts/p2w9IAqtamo",
+   "privacy": "public",
+   "status": "published"
+  },
+  "tiktok": {
+   "publish_id": "v_inbox_file~v2.7717628789459044374",
+   "mode": "inbox",
+   "status": "processing"
+  },
+  "telegram": {
+   "ok": true
+  }
  }
 ]
