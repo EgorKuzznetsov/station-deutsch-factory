@@ -1899,5 +1899,30 @@
   "telegram": {
    "ok": true
   }
+ },
+ {
+  "id": "20261210-200133-d43525",
+  "created": "2026-12-10T20:01:41Z",
+  "platforms": [
+   "tiktok"
+  ],
+  "variant": "B",
+  "format": "a1_vs_b2",
+  "level": "B2",
+  "lang": "uk",
+  "theme": "midnight",
+  "duration": 10.3,
+  "title": "«Ich verstehe das nicht.»: як сказати на B2?",
+  "key": "a1_vs_b2:c09,c14",
+  "runId": "48634918928",
+  "youtube": null,
+  "tiktok": {
+   "publish_id": "v_inbox_file~v2.7717767966540023830",
+   "mode": "inbox",
+   "status": "processing"
+  },
+  "telegram": {
+   "ok": true
+  }
  }
 ]
