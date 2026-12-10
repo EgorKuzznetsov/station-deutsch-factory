@@ -1792,5 +1792,30 @@
   "telegram": {
    "ok": true
   }
+ },
+ {
+  "id": "20261210-080134-4aad56",
+  "created": "2026-12-10T08:01:42Z",
+  "platforms": [
+   "tiktok"
+  ],
+  "variant": "A",
+  "format": "fill_blank",
+  "level": "B1",
+  "lang": "uk",
+  "theme": "paper",
+  "duration": 12.7,
+  "title": "Встав слово: «Ich interessiere mich ___ Technik.»",
+  "key": "fill_blank:f33",
+  "runId": "48500660976",
+  "youtube": null,
+  "tiktok": {
+   "publish_id": "v_inbox_file~v2.7717582412930304003",
+   "mode": "inbox",
+   "status": "processing"
+  },
+  "telegram": {
+   "ok": true
+  }
  }
 ]
