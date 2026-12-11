@@ -1986,5 +1986,36 @@
   "telegram": {
    "ok": true
   }
+ },
+ {
+  "id": "20261211-170124-0b8599",
+  "created": "2026-12-11T17:01:48Z",
+  "platforms": [
+   "youtube",
+   "tiktok"
+  ],
+  "variant": "B",
+  "format": "article",
+  "level": "B1",
+  "lang": "uk",
+  "theme": "mint",
+  "duration": 13.8,
+  "title": "der, die чи das? Freude, Vermieter, Schmerz",
+  "key": "article:n:Freude,n:Schmerz,n:Vermieter",
+  "runId": "48831451336",
+  "youtube": {
+   "id": "Z9ebWNjQl5Y",
+   "url": "https://youtube.com/shorts/Z9ebWNjQl5Y",
+   "privacy": "public",
+   "status": "published"
+  },
+  "tiktok": {
+   "publish_id": "v_inbox_file~v2.7718092751367063574",
+   "mode": "inbox",
+   "status": "processing"
+  },
+  "telegram": {
+   "ok": true
+  }
  }
 ]
