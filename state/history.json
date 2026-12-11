@@ -1955,5 +1955,36 @@
   "telegram": {
    "ok": true
   }
+ },
+ {
+  "id": "20261211-110121-394d0f",
+  "created": "2026-12-11T11:01:37Z",
+  "platforms": [
+   "youtube",
+   "tiktok"
+  ],
+  "variant": "B",
+  "format": "phrases",
+  "level": "A2",
+  "lang": "uk",
+  "theme": "sunset",
+  "duration": 10.3,
+  "title": "Розмовна німецька: «Stimmt!» і ще 2 фрази",
+  "key": "phrases:p17,p24,p26",
+  "runId": "48769034676",
+  "youtube": {
+   "id": "Y1S9BQiMqWY",
+   "url": "https://youtube.com/shorts/Y1S9BQiMqWY",
+   "privacy": "public",
+   "status": "published"
+  },
+  "tiktok": {
+   "publish_id": "v_inbox_file~v2.7717999919704967190",
+   "mode": "inbox",
+   "status": "processing"
+  },
+  "telegram": {
+   "ok": true
+  }
  }
 ]
