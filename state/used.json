@@ -56,7 +56,8 @@
   "a1_vs_b2:c09,c14",
   "fill_blank:f06",
   "phrases:p17,p24,p26",
-  "article:n:Freude,n:Schmerz,n:Vermieter"
+  "article:n:Freude,n:Schmerz,n:Vermieter",
+  "level_test:f09,f18,f46,f55"
  ],
  "items": {
   "p02": "2026-11-27",
@@ -202,6 +203,10 @@
   "p26": "2026-12-11",
   "n:Freude": "2026-12-11",
   "n:Schmerz": "2026-12-11",
-  "n:Vermieter": "2026-12-11"
+  "n:Vermieter": "2026-12-11",
+  "f09": "2026-12-11",
+  "f18": "2026-12-11",
+  "f46": "2026-12-11",
+  "f55": "2026-12-11"
  }
 }

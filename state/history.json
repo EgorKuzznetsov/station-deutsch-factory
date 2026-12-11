@@ -2017,5 +2017,30 @@
   "telegram": {
    "ok": true
   }
+ },
+ {
+  "id": "20261211-200127-bfb2e1",
+  "created": "2026-12-11T20:01:47Z",
+  "platforms": [
+   "tiktok"
+  ],
+  "variant": "A",
+  "format": "level_test",
+  "level": "B2",
+  "lang": "uk",
+  "theme": "berlin",
+  "duration": 28.5,
+  "title": "Тест: твій рівень німецької A1–B2",
+  "key": "level_test:f09,f18,f46,f55",
+  "runId": "48864285089",
+  "youtube": null,
+  "tiktok": {
+   "publish_id": "v_inbox_file~v2.7718139125274150934",
+   "mode": "inbox",
+   "status": "processing"
+  },
+  "telegram": {
+   "ok": true
+  }
  }
 ]
