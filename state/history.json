@@ -1930,5 +1930,30 @@
   "telegram": {
    "ok": true
   }
+ },
+ {
+  "id": "20261211-080120-b194c6",
+  "created": "2026-12-11T08:01:29Z",
+  "platforms": [
+   "tiktok"
+  ],
+  "variant": "A",
+  "format": "fill_blank",
+  "level": "A1",
+  "lang": "uk",
+  "theme": "paper",
+  "duration": 12.7,
+  "title": "Встав слово: «Ich habe ___ Zeit.»",
+  "key": "fill_blank:f06",
+  "runId": "48741077120",
+  "youtube": null,
+  "tiktok": {
+   "publish_id": "v_inbox_file~v2.7717953479817431062",
+   "mode": "inbox",
+   "status": "processing"
+  },
+  "telegram": {
+   "ok": true
+  }
  }
 ]
