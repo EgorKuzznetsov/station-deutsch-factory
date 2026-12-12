@@ -2131,5 +2131,36 @@
   "telegram": {
    "ok": true
   }
+ },
+ {
+  "id": "20261212-170118-97b1f3",
+  "created": "2026-12-12T17:01:24Z",
+  "platforms": [
+   "youtube",
+   "tiktok"
+  ],
+  "variant": "A",
+  "format": "a1_vs_b2",
+  "level": "B2",
+  "lang": "uk",
+  "theme": "berlin",
+  "duration": 13.7,
+  "title": "«Das ist teuer.»: як сказати на B2?",
+  "key": "a1_vs_b2:c08,c23",
+  "runId": "49001071430",
+  "youtube": {
+   "id": "yXIiqeTce6s",
+   "url": "https://youtube.com/shorts/yXIiqeTce6s",
+   "privacy": "public",
+   "status": "published"
+  },
+  "tiktok": {
+   "publish_id": "v_inbox_file~v2.7718463728303474690",
+   "mode": "inbox",
+   "status": "processing"
+  },
+  "telegram": {
+   "ok": true
+  }
  }
 ]
