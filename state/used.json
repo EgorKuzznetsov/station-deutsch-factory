@@ -57,7 +57,8 @@
   "fill_blank:f06",
   "phrases:p17,p24,p26",
   "article:n:Freude,n:Schmerz,n:Vermieter",
-  "level_test:f09,f18,f46,f55"
+  "level_test:f09,f18,f46,f55",
+  "mini_exam:f30,n:Buch,n:Straßenbahn"
  ],
  "items": {
   "p02": "2026-11-27",
@@ -207,6 +208,9 @@
   "f09": "2026-12-11",
   "f18": "2026-12-11",
   "f46": "2026-12-11",
-  "f55": "2026-12-11"
+  "f55": "2026-12-11",
+  "f30": "2026-12-12",
+  "n:Buch": "2026-12-12",
+  "n:Straßenbahn": "2026-12-12"
  }
 }

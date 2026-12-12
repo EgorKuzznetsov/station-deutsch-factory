@@ -2075,5 +2075,30 @@
   "telegram": {
    "ok": true
   }
+ },
+ {
+  "id": "20261212-080126-6b9f93",
+  "created": "2026-12-12T08:01:40Z",
+  "platforms": [
+   "tiktok"
+  ],
+  "variant": "B",
+  "format": "mini_exam",
+  "level": "A2",
+  "lang": "uk",
+  "theme": "midnight",
+  "duration": 19.6,
+  "title": "Міні-іспит з німецької: 3 питання",
+  "key": "mini_exam:f30,n:Buch,n:Straßenbahn",
+  "runId": "48949966962",
+  "youtube": null,
+  "tiktok": {
+   "publish_id": "v_inbox_file~v2.7718324601444665366",
+   "mode": "inbox",
+   "status": "processing"
+  },
+  "telegram": {
+   "ok": true
+  }
  }
 ]
