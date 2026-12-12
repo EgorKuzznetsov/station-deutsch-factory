@@ -58,7 +58,8 @@
   "phrases:p17,p24,p26",
   "article:n:Freude,n:Schmerz,n:Vermieter",
   "level_test:f09,f18,f46,f55",
-  "mini_exam:f30,n:Buch,n:Straßenbahn"
+  "mini_exam:f30,n:Buch,n:Straßenbahn",
+  "article:n:Datum,n:Staubsauger,n:Teller"
  ],
  "items": {
   "p02": "2026-11-27",
@@ -211,6 +212,9 @@
   "f55": "2026-12-11",
   "f30": "2026-12-12",
   "n:Buch": "2026-12-12",
-  "n:Straßenbahn": "2026-12-12"
+  "n:Straßenbahn": "2026-12-12",
+  "n:Datum": "2026-12-12",
+  "n:Staubsauger": "2026-12-12",
+  "n:Teller": "2026-12-12"
  }
 }

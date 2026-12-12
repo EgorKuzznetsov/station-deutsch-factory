@@ -2100,5 +2100,36 @@
   "telegram": {
    "ok": true
   }
+ },
+ {
+  "id": "20261212-110124-d0c117",
+  "created": "2026-12-12T11:01:38Z",
+  "platforms": [
+   "youtube",
+   "tiktok"
+  ],
+  "variant": "A",
+  "format": "article",
+  "level": "A2",
+  "lang": "uk",
+  "theme": "mint",
+  "duration": 18.7,
+  "title": "der, die чи das? Staubsauger, Teller, Datum",
+  "key": "article:n:Datum,n:Staubsauger,n:Teller",
+  "runId": "48966238373",
+  "youtube": {
+   "id": "ZvmJqGM2aZY",
+   "url": "https://youtube.com/shorts/ZvmJqGM2aZY",
+   "privacy": "public",
+   "status": "published"
+  },
+  "tiktok": {
+   "publish_id": "v_inbox_file~v2.7718371005416179735",
+   "mode": "inbox",
+   "status": "processing"
+  },
+  "telegram": {
+   "ok": true
+  }
  }
 ]
