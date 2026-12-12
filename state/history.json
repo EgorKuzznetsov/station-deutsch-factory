@@ -2188,5 +2188,30 @@
   "telegram": {
    "ok": true
   }
+ },
+ {
+  "id": "20261212-200122-165aee",
+  "created": "2026-12-12T20:01:30Z",
+  "platforms": [
+   "tiktok"
+  ],
+  "variant": "B",
+  "format": "fill_blank",
+  "level": "B1",
+  "lang": "uk",
+  "theme": "berlin",
+  "duration": 10.3,
+  "title": "Встав слово: «Der Mann, ___ dort steht, ist mein Chef.»",
+  "key": "fill_blank:f39",
+  "runId": "49019616011",
+  "youtube": null,
+  "tiktok": {
+   "publish_id": "v_inbox_file~v2.7718510113800079382",
+   "mode": "inbox",
+   "status": "processing"
+  },
+  "telegram": {
+   "ok": true
+  }
  }
 ]

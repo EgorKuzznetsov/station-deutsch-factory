@@ -60,7 +60,8 @@
   "level_test:f09,f18,f46,f55",
   "mini_exam:f30,n:Buch,n:Straßenbahn",
   "article:n:Datum,n:Staubsauger,n:Teller",
-  "a1_vs_b2:c08,c23"
+  "a1_vs_b2:c08,c23",
+  "fill_blank:f39"
  ],
  "items": {
   "p02": "2026-11-27",
@@ -218,6 +219,7 @@
   "n:Staubsauger": "2026-12-12",
   "n:Teller": "2026-12-12",
   "c08": "2026-12-12",
-  "c23": "2026-12-12"
+  "c23": "2026-12-12",
+  "f39": "2026-12-12"
  }
 }
