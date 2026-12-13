@@ -2252,5 +2252,36 @@
   "telegram": {
    "ok": true
   }
+ },
+ {
+  "id": "20261213-110124-cfd37d",
+  "created": "2026-12-13T11:01:45Z",
+  "platforms": [
+   "youtube",
+   "tiktok"
+  ],
+  "variant": "A",
+  "format": "level_test",
+  "level": "B2",
+  "lang": "uk",
+  "theme": "mint",
+  "duration": 28.5,
+  "title": "Тест: твій рівень німецької A1–B2",
+  "key": "level_test:f05,f17,f44,f59",
+  "runId": "49101357755",
+  "youtube": {
+   "id": "urx2kkHJ01U",
+   "url": "https://youtube.com/shorts/urx2kkHJ01U",
+   "privacy": "public",
+   "status": "published"
+  },
+  "tiktok": {
+   "publish_id": "v_inbox_file~v2.7718742103827974166",
+   "mode": "inbox",
+   "status": "processing"
+  },
+  "telegram": {
+   "ok": true
+  }
  }
 ]

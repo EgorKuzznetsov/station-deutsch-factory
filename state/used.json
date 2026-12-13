@@ -62,7 +62,8 @@
   "article:n:Datum,n:Staubsauger,n:Teller",
   "a1_vs_b2:c08,c23",
   "fill_blank:f39",
-  "article:n:Gabel,n:Hund,n:Ohr"
+  "article:n:Gabel,n:Hund,n:Ohr",
+  "level_test:f05,f17,f44,f59"
  ],
  "items": {
   "p02": "2026-11-27",
@@ -224,6 +225,10 @@
   "f39": "2026-12-12",
   "n:Gabel": "2026-12-13",
   "n:Hund": "2026-12-13",
-  "n:Ohr": "2026-12-13"
+  "n:Ohr": "2026-12-13",
+  "f05": "2026-12-13",
+  "f17": "2026-12-13",
+  "f44": "2026-12-13",
+  "f59": "2026-12-13"
  }
 }
