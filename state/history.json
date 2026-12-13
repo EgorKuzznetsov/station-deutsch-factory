@@ -2283,5 +2283,36 @@
   "telegram": {
    "ok": true
   }
+ },
+ {
+  "id": "20261213-170128-3092dd",
+  "created": "2026-12-13T17:01:37Z",
+  "platforms": [
+   "youtube",
+   "tiktok"
+  ],
+  "variant": "A",
+  "format": "a1_vs_b2",
+  "level": "B2",
+  "lang": "uk",
+  "theme": "midnight",
+  "duration": 13.7,
+  "title": "«Ich habe keine Zeit.»: як сказати на B2?",
+  "key": "a1_vs_b2:c02,c10",
+  "runId": "49137686818",
+  "youtube": {
+   "id": "yEwBYmLzF1M",
+   "url": "https://youtube.com/shorts/yEwBYmLzF1M",
+   "privacy": "public",
+   "status": "published"
+  },
+  "tiktok": {
+   "publish_id": "v_inbox_file~v2.7718834865549953046",
+   "mode": "inbox",
+   "status": "processing"
+  },
+  "telegram": {
+   "ok": true
+  }
  }
 ]
