@@ -2314,5 +2314,30 @@
   "telegram": {
    "ok": true
   }
+ },
+ {
+  "id": "20261213-200121-58ced0",
+  "created": "2026-12-13T20:01:29Z",
+  "platforms": [
+   "tiktok"
+  ],
+  "variant": "B",
+  "format": "phrases",
+  "level": "A2",
+  "lang": "uk",
+  "theme": "mint",
+  "duration": 10.3,
+  "title": "Розмовна німецька: «Auf jeden Fall!» і ще 2 фрази",
+  "key": "phrases:p01,p22,p29",
+  "runId": "49156828480",
+  "youtube": null,
+  "tiktok": {
+   "publish_id": "v_inbox_file~v2.7718881198843643926",
+   "mode": "inbox",
+   "status": "processing"
+  },
+  "telegram": {
+   "ok": true
+  }
  }
 ]
