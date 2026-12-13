@@ -61,7 +61,8 @@
   "mini_exam:f30,n:Buch,n:Straßenbahn",
   "article:n:Datum,n:Staubsauger,n:Teller",
   "a1_vs_b2:c08,c23",
-  "fill_blank:f39"
+  "fill_blank:f39",
+  "article:n:Gabel,n:Hund,n:Ohr"
  ],
  "items": {
   "p02": "2026-11-27",
@@ -220,6 +221,9 @@
   "n:Teller": "2026-12-12",
   "c08": "2026-12-12",
   "c23": "2026-12-12",
-  "f39": "2026-12-12"
+  "f39": "2026-12-12",
+  "n:Gabel": "2026-12-13",
+  "n:Hund": "2026-12-13",
+  "n:Ohr": "2026-12-13"
  }
 }

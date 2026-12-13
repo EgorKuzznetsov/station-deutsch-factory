@@ -2213,5 +2213,30 @@
   "telegram": {
    "ok": true
   }
+ },
+ {
+  "id": "20261213-080117-7089fc",
+  "created": "2026-12-13T08:01:29Z",
+  "platforms": [
+   "tiktok"
+  ],
+  "variant": "B",
+  "format": "article",
+  "level": "A1",
+  "lang": "uk",
+  "theme": "sunset",
+  "duration": 13.8,
+  "title": "der, die чи das? Ohr, Gabel, Hund",
+  "key": "article:n:Gabel,n:Hund,n:Ohr",
+  "runId": "49084782852",
+  "youtube": null,
+  "tiktok": {
+   "publish_id": "v_inbox_file~v2.7718695651298707478",
+   "mode": "inbox",
+   "status": "processing"
+  },
+  "telegram": {
+   "ok": true
+  }
  }
 ]
