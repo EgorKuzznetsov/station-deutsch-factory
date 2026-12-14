@@ -2492,5 +2492,30 @@
   "telegram": {
    "ok": true
   }
+ },
+ {
+  "id": "20261214-200136-7a19a9",
+  "created": "2026-12-14T20:01:43Z",
+  "platforms": [
+   "tiktok"
+  ],
+  "variant": "A",
+  "format": "mistakes",
+  "level": "B1",
+  "lang": "uk",
+  "theme": "midnight",
+  "duration": 16.6,
+  "title": "«Wenn ich ein Kind war, …»: так не кажуть!",
+  "key": "mistakes:m03,m09,m13",
+  "runId": "49379545839",
+  "youtube": null,
+  "tiktok": {
+   "publish_id": "v_inbox_file~v2.7719252376288315414",
+   "mode": "inbox",
+   "status": "processing"
+  },
+  "telegram": {
+   "ok": true
+  }
  }
 ]
