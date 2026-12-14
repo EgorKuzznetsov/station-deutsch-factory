@@ -67,7 +67,8 @@
   "a1_vs_b2:c02,c10",
   "phrases:p01,p22,p29",
   "level_test:f08,f15,f47,f60",
-  "mini_exam:f12,n:Glas,n:Umgebung"
+  "mini_exam:f12,n:Glas,n:Umgebung",
+  "article:n:Junge,n:Kartoffel,n:Kunde"
  ],
  "items": {
   "p02": "2026-11-27",
@@ -245,6 +246,9 @@
   "f60": "2026-12-14",
   "f12": "2026-12-14",
   "n:Glas": "2026-12-14",
-  "n:Umgebung": "2026-12-14"
+  "n:Umgebung": "2026-12-14",
+  "n:Junge": "2026-12-14",
+  "n:Kartoffel": "2026-12-14",
+  "n:Kunde": "2026-12-14"
  }
 }

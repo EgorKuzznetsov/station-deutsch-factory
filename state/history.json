@@ -2428,5 +2428,36 @@
   "telegram": {
    "ok": true
   }
+ },
+ {
+  "id": "20261214-170124-c6efe8",
+  "created": "2026-12-14T17:01:33Z",
+  "platforms": [
+   "youtube",
+   "tiktok"
+  ],
+  "variant": "A",
+  "format": "article",
+  "level": "A2",
+  "lang": "uk",
+  "theme": "sunset",
+  "duration": 18.7,
+  "title": "der, die чи das? Junge, Kunde, Kartoffel",
+  "key": "article:n:Junge,n:Kartoffel,n:Kunde",
+  "runId": "49342212520",
+  "youtube": {
+   "id": "YJRvj2LhM3E",
+   "url": "https://youtube.com/shorts/YJRvj2LhM3E",
+   "privacy": "public",
+   "status": "published"
+  },
+  "tiktok": {
+   "publish_id": "v_inbox_file~v2.7719205930340010006",
+   "mode": "inbox",
+   "status": "processing"
+  },
+  "telegram": {
+   "ok": true
+  }
  }
 ]
