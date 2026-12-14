@@ -2397,5 +2397,36 @@
   "telegram": {
    "ok": true
   }
+ },
+ {
+  "id": "20261214-110131-3bb103",
+  "created": "2026-12-14T11:01:52Z",
+  "platforms": [
+   "youtube",
+   "tiktok"
+  ],
+  "variant": "B",
+  "format": "mini_exam",
+  "level": "B1",
+  "lang": "uk",
+  "theme": "sunset",
+  "duration": 19.6,
+  "title": "Міні-іспит з німецької: 3 питання",
+  "key": "mini_exam:f12,n:Glas,n:Umgebung",
+  "runId": "49270956915",
+  "youtube": {
+   "id": "toJXIRV1YgQ",
+   "url": "https://youtube.com/shorts/toJXIRV1YgQ",
+   "privacy": "public",
+   "status": "published"
+  },
+  "tiktok": {
+   "publish_id": "v_inbox_file~v2.7719113243297712150",
+   "mode": "inbox",
+   "status": "processing"
+  },
+  "telegram": {
+   "ok": true
+  }
  }
 ]
