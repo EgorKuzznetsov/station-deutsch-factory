@@ -72,7 +72,8 @@
   "mistakes:m03,m09,m13",
   "mini_exam:f20,n:Apotheke,n:Herz",
   "find_error:e42",
-  "article:n:Bett,n:Regen,n:Stelle"
+  "article:n:Bett,n:Regen,n:Stelle",
+  "five_words:n:Aufzug,n:Fenster,n:Keller,n:Tisch,n:Treppe"
  ],
  "items": {
   "p02": "2026-11-27",
@@ -263,6 +264,11 @@
   "e42": "2026-12-15",
   "n:Bett": "2026-12-15",
   "n:Regen": "2026-12-15",
-  "n:Stelle": "2026-12-15"
+  "n:Stelle": "2026-12-15",
+  "n:Aufzug": "2026-12-15",
+  "n:Fenster": "2026-12-15",
+  "n:Keller": "2026-12-15",
+  "n:Tisch": "2026-12-15",
+  "n:Treppe": "2026-12-15"
  }
 }

@@ -2624,5 +2624,30 @@
   "telegram": {
    "ok": true
   }
+ },
+ {
+  "id": "20261215-200135-69ce25",
+  "created": "2026-12-15T20:01:45Z",
+  "platforms": [
+   "tiktok"
+  ],
+  "variant": "A",
+  "format": "five_words",
+  "level": "A2",
+  "lang": "uk",
+  "theme": "sunset",
+  "duration": 16.4,
+  "title": "5 німецьких слів: дім",
+  "key": "five_words:n:Aufzug,n:Fenster,n:Keller,n:Tisch,n:Treppe",
+  "runId": "49634249169",
+  "youtube": null,
+  "tiktok": {
+   "publish_id": "v_inbox_file~v2.7719623464352516118",
+   "mode": "inbox",
+   "status": "processing"
+  },
+  "telegram": {
+   "ok": true
+  }
  }
 ]
