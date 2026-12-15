@@ -2593,5 +2593,36 @@
   "telegram": {
    "ok": true
   }
+ },
+ {
+  "id": "20261215-170125-9cebf3",
+  "created": "2026-12-15T17:01:49Z",
+  "platforms": [
+   "youtube",
+   "tiktok"
+  ],
+  "variant": "B",
+  "format": "article",
+  "level": "A2",
+  "lang": "uk",
+  "theme": "berlin",
+  "duration": 13.8,
+  "title": "der, die чи das? Regen, Stelle, Bett",
+  "key": "article:n:Bett,n:Regen,n:Stelle",
+  "runId": "49596785295",
+  "youtube": {
+   "id": "L4HNR-54jkE",
+   "url": "https://youtube.com/shorts/L4HNR-54jkE",
+   "privacy": "public",
+   "status": "published"
+  },
+  "tiktok": {
+   "publish_id": "v_inbox_file~v2.7719577098771351574",
+   "mode": "inbox",
+   "status": "processing"
+  },
+  "telegram": {
+   "ok": true
+  }
  }
 ]
