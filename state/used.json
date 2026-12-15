@@ -69,7 +69,8 @@
   "level_test:f08,f15,f47,f60",
   "mini_exam:f12,n:Glas,n:Umgebung",
   "article:n:Junge,n:Kartoffel,n:Kunde",
-  "mistakes:m03,m09,m13"
+  "mistakes:m03,m09,m13",
+  "mini_exam:f20,n:Apotheke,n:Herz"
  ],
  "items": {
   "p02": "2026-11-27",
@@ -253,6 +254,9 @@
   "n:Kunde": "2026-12-14",
   "m03": "2026-12-14",
   "m09": "2026-12-14",
-  "m13": "2026-12-14"
+  "m13": "2026-12-14",
+  "f20": "2026-12-15",
+  "n:Apotheke": "2026-12-15",
+  "n:Herz": "2026-12-15"
  }
 }

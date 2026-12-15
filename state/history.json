@@ -2517,5 +2517,30 @@
   "telegram": {
    "ok": true
   }
+ },
+ {
+  "id": "20261215-080121-2388c1",
+  "created": "2026-12-15T08:01:39Z",
+  "platforms": [
+   "tiktok"
+  ],
+  "variant": "A",
+  "format": "mini_exam",
+  "level": "A2",
+  "lang": "uk",
+  "theme": "midnight",
+  "duration": 24.5,
+  "title": "Міні-іспит з німецької: 3 питання",
+  "key": "mini_exam:f20,n:Apotheke,n:Herz",
+  "runId": "49493229481",
+  "youtube": null,
+  "tiktok": {
+   "publish_id": "v_inbox_file~v2.7719437883945469974",
+   "mode": "inbox",
+   "status": "processing"
+  },
+  "telegram": {
+   "ok": true
+  }
  }
 ]
