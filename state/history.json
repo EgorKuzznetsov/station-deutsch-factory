@@ -2542,5 +2542,36 @@
   "telegram": {
    "ok": true
   }
+ },
+ {
+  "id": "20261215-110119-a9e203",
+  "created": "2026-12-15T11:01:30Z",
+  "platforms": [
+   "youtube",
+   "tiktok"
+  ],
+  "variant": "B",
+  "format": "find_error",
+  "level": "B2",
+  "lang": "uk",
+  "theme": "midnight",
+  "duration": 10.3,
+  "title": "Знайди помилку (B2): «Trotz dem schlechten Wetter gehen wir raus.»",
+  "key": "find_error:e42",
+  "runId": "49524695580",
+  "youtube": {
+   "id": "f5dXGACbHfc",
+   "url": "https://youtube.com/shorts/f5dXGACbHfc",
+   "privacy": "public",
+   "status": "published"
+  },
+  "tiktok": {
+   "publish_id": "v_inbox_file~v2.7719484252563310614",
+   "mode": "inbox",
+   "status": "processing"
+  },
+  "telegram": {
+   "ok": true
+  }
  }
 ]

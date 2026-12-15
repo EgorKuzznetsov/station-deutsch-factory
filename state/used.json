@@ -70,7 +70,8 @@
   "mini_exam:f12,n:Glas,n:Umgebung",
   "article:n:Junge,n:Kartoffel,n:Kunde",
   "mistakes:m03,m09,m13",
-  "mini_exam:f20,n:Apotheke,n:Herz"
+  "mini_exam:f20,n:Apotheke,n:Herz",
+  "find_error:e42"
  ],
  "items": {
   "p02": "2026-11-27",
@@ -257,6 +258,7 @@
   "m13": "2026-12-14",
   "f20": "2026-12-15",
   "n:Apotheke": "2026-12-15",
-  "n:Herz": "2026-12-15"
+  "n:Herz": "2026-12-15",
+  "e42": "2026-12-15"
  }
 }
