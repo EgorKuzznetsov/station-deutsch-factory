@@ -2718,5 +2718,36 @@
   "telegram": {
    "ok": true
   }
+ },
+ {
+  "id": "20261216-170121-239111",
+  "created": "2026-12-16T17:01:53Z",
+  "platforms": [
+   "youtube",
+   "tiktok"
+  ],
+  "variant": "B",
+  "format": "mini_exam",
+  "level": "B2",
+  "lang": "uk",
+  "theme": "berlin",
+  "duration": 19.6,
+  "title": "Міні-іспит з німецької: 3 питання",
+  "key": "mini_exam:f63,n:Adresse,n:Herausforderung",
+  "runId": "49853478422",
+  "youtube": {
+   "id": "qXOOxvPmMgM",
+   "url": "https://youtube.com/shorts/qXOOxvPmMgM",
+   "privacy": "public",
+   "status": "published"
+  },
+  "tiktok": {
+   "publish_id": "v_inbox_file~v2.7719948182588065814",
+   "mode": "inbox",
+   "status": "processing"
+  },
+  "telegram": {
+   "ok": true
+  }
  }
 ]
