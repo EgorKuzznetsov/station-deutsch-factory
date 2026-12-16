@@ -1,33 +1,33 @@
 {
- "updated": "2026-12-16T08:43:29Z",
+ "updated": "2026-12-16T19:31:43Z",
  "weights": {
-  "translate": 1.042,
-  "find_error": 1.01,
-  "article": 0.921,
-  "level_test": 1.142,
-  "a1_vs_b2": 0.924,
-  "five_words": 0.516,
-  "phrases": 1.445,
-  "fill_blank": 0.924,
-  "mistakes": 1.29,
-  "mini_exam": 0.787
+  "translate": 1.073,
+  "find_error": 1.04,
+  "article": 0.907,
+  "level_test": 1.18,
+  "a1_vs_b2": 0.952,
+  "five_words": 0.35,
+  "phrases": 1.489,
+  "fill_blank": 0.952,
+  "mistakes": 1.329,
+  "mini_exam": 0.811
  },
  "platforms": {
   "youtube": {
-   "count": 38,
-   "views": 5645,
-   "avg": 149,
-   "likes": 46,
+   "count": 40,
+   "views": 5815,
+   "avg": 145,
+   "likes": 48,
    "comments": 3
   },
   "tiktok": {
-   "count": 57,
-   "views": 13702,
-   "avg": 240,
-   "likes": 304,
+   "count": 58,
+   "views": 13799,
+   "avg": 238,
+   "likes": 314,
    "comments": 42,
-   "accountVideos": 59,
-   "accountViews": 14354,
+   "accountVideos": 60,
+   "accountViews": 14451,
    "connected": true
   }
  },
@@ -244,12 +244,12 @@
   {
    "date": "2026-12-16",
    "views": {
-    "youtube": 54,
-    "tiktok": 36
+    "youtube": 224,
+    "tiktok": 133
    },
    "videos": {
-    "youtube": 0,
-    "tiktok": 1
+    "youtube": 2,
+    "tiktok": 2
    }
   }
  ],
@@ -264,33 +264,33 @@
    },
    "tiktok": {
     "count": 15,
-    "views": 3085,
-    "avg": 206,
-    "likes": 73,
+    "views": 3141,
+    "avg": 209,
+    "likes": 81,
     "comments": 12
    }
   },
   "12:00": {
    "youtube": {
-    "count": 18,
-    "views": 3085,
-    "avg": 171,
-    "likes": 23,
+    "count": 19,
+    "views": 3237,
+    "avg": 170,
+    "likes": 25,
     "comments": 1
    },
    "tiktok": {
-    "count": 16,
-    "views": 3464,
-    "avg": 216,
-    "likes": 96,
+    "count": 17,
+    "views": 3505,
+    "avg": 206,
+    "likes": 98,
     "comments": 12
    }
   },
   "18:00": {
    "youtube": {
-    "count": 19,
-    "views": 2545,
-    "avg": 134,
+    "count": 20,
+    "views": 2563,
+    "avg": 128,
     "likes": 22,
     "comments": 2
    },
@@ -351,7 +351,7 @@
     "likes": 22,
     "comments": 0
    },
-   "weight": 1.042,
+   "weight": 1.073,
    "mature": 5
   },
   "find_error": {
@@ -369,14 +369,14 @@
     "likes": 19,
     "comments": 2
    },
-   "weight": 1.01,
+   "weight": 1.04,
    "mature": 6
   },
   "article": {
    "youtube": {
     "count": 6,
-    "views": 399,
-    "avg": 66,
+    "views": 417,
+    "avg": 70,
     "likes": 4,
     "comments": 0
    },
@@ -387,25 +387,25 @@
     "likes": 34,
     "comments": 4
    },
-   "weight": 0.921,
-   "mature": 8
+   "weight": 0.907,
+   "mature": 9
   },
   "level_test": {
    "youtube": {
-    "count": 2,
-    "views": 432,
-    "avg": 216,
-    "likes": 2,
+    "count": 3,
+    "views": 579,
+    "avg": 193,
+    "likes": 4,
     "comments": 0
    },
    "tiktok": {
-    "count": 6,
-    "views": 1199,
-    "avg": 200,
-    "likes": 33,
+    "count": 7,
+    "views": 1239,
+    "avg": 177,
+    "likes": 35,
     "comments": 7
    },
-   "weight": 1.142,
+   "weight": 1.18,
    "mature": 6
   },
   "a1_vs_b2": {
@@ -423,7 +423,7 @@
     "likes": 21,
     "comments": 3
    },
-   "weight": 0.924,
+   "weight": 0.952,
    "mature": 8
   },
   "five_words": {
@@ -441,8 +441,8 @@
     "likes": 18,
     "comments": 1
    },
-   "weight": 0.516,
-   "mature": 5
+   "weight": 0.35,
+   "mature": 6
   },
   "phrases": {
    "youtube": {
@@ -454,12 +454,12 @@
    },
    "tiktok": {
     "count": 9,
-    "views": 1884,
-    "avg": 209,
-    "likes": 57,
+    "views": 1939,
+    "avg": 215,
+    "likes": 65,
     "comments": 9
    },
-   "weight": 1.445,
+   "weight": 1.489,
    "mature": 10
   },
   "fill_blank": {
@@ -477,7 +477,7 @@
     "likes": 47,
     "comments": 8
    },
-   "weight": 0.924,
+   "weight": 0.952,
    "mature": 8
   },
   "mistakes": {
@@ -490,30 +490,30 @@
    },
    "tiktok": {
     "count": 6,
-    "views": 1702,
+    "views": 1703,
     "avg": 284,
     "likes": 27,
     "comments": 5
    },
-   "weight": 1.29,
+   "weight": 1.329,
    "mature": 7
   },
   "mini_exam": {
    "youtube": {
-    "count": 4,
-    "views": 883,
-    "avg": 221,
+    "count": 5,
+    "views": 888,
+    "avg": 178,
     "likes": 8,
     "comments": 0
    },
    "tiktok": {
     "count": 6,
-    "views": 1032,
+    "views": 1033,
     "avg": 172,
     "likes": 26,
     "comments": 3
    },
-   "weight": 0.787,
+   "weight": 0.811,
    "mature": 9
   }
  },
@@ -521,38 +521,38 @@
   "A": {
    "youtube": {
     "count": 22,
-    "views": 2371,
+    "views": 2372,
     "avg": 108,
     "likes": 23,
     "comments": 2
    },
    "tiktok": {
     "count": 31,
-    "views": 8376,
-    "avg": 270,
-    "likes": 162,
+    "views": 8431,
+    "avg": 272,
+    "likes": 170,
     "comments": 20
    }
   },
   "B": {
    "youtube": {
-    "count": 16,
-    "views": 3274,
-    "avg": 205,
-    "likes": 23,
+    "count": 18,
+    "views": 3443,
+    "avg": 191,
+    "likes": 25,
     "comments": 1
    },
    "tiktok": {
-    "count": 26,
-    "views": 5326,
-    "avg": 205,
-    "likes": 142,
+    "count": 27,
+    "views": 5368,
+    "avg": 199,
+    "likes": 144,
     "comments": 22
    }
   }
  },
  "totals": {
-  "videos": 75,
-  "views": 19347
+  "videos": 77,
+  "views": 19614
  }
 }
