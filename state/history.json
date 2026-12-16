@@ -2649,5 +2649,30 @@
   "telegram": {
    "ok": true
   }
+ },
+ {
+  "id": "20261216-080127-925dcf",
+  "created": "2026-12-16T08:01:37Z",
+  "platforms": [
+   "tiktok"
+  ],
+  "variant": "A",
+  "format": "phrases",
+  "level": "B1",
+  "lang": "uk",
+  "theme": "berlin",
+  "duration": 14.8,
+  "title": "Розмовна німецька: «Na klar!» і ще 2 фрази",
+  "key": "phrases:p10,p18,p38",
+  "runId": "49749045530",
+  "youtube": null,
+  "tiktok": {
+   "publish_id": "v_inbox_file~v2.7719808589396920342",
+   "mode": "inbox",
+   "status": "processing"
+  },
+  "telegram": {
+   "ok": true
+  }
  }
 ]
