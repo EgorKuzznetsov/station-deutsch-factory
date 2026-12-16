@@ -76,7 +76,8 @@
   "five_words:n:Aufzug,n:Fenster,n:Keller,n:Tisch,n:Treppe",
   "phrases:p10,p18,p38",
   "level_test:f13,f16,f38,f57",
-  "mini_exam:f63,n:Adresse,n:Herausforderung"
+  "mini_exam:f63,n:Adresse,n:Herausforderung",
+  "translate:n:Telefonnummer"
  ],
  "items": {
   "p02": "2026-11-27",
@@ -282,6 +283,7 @@
   "f57": "2026-12-16",
   "f63": "2026-12-16",
   "n:Adresse": "2026-12-16",
-  "n:Herausforderung": "2026-12-16"
+  "n:Herausforderung": "2026-12-16",
+  "n:Telefonnummer": "2026-12-16"
  }
 }

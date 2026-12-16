@@ -2768,5 +2768,30 @@
   "telegram": {
    "ok": true
   }
+ },
+ {
+  "id": "20261216-200123-61d775",
+  "created": "2026-12-16T20:01:30Z",
+  "platforms": [
+   "tiktok"
+  ],
+  "variant": "A",
+  "format": "translate",
+  "level": "A1",
+  "lang": "uk",
+  "theme": "sunset",
+  "duration": 12.5,
+  "title": "Що означає «die Telefonnummer»? Німецька за 10 секунд",
+  "key": "translate:n:Telefonnummer",
+  "runId": "49891538448",
+  "youtube": null,
+  "tiktok": {
+   "publish_id": "v_inbox_file~v2.7719994445541787670",
+   "mode": "inbox",
+   "status": "processing"
+  },
+  "telegram": {
+   "ok": true
+  }
  }
 ]
