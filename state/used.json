@@ -74,7 +74,8 @@
   "find_error:e42",
   "article:n:Bett,n:Regen,n:Stelle",
   "five_words:n:Aufzug,n:Fenster,n:Keller,n:Tisch,n:Treppe",
-  "phrases:p10,p18,p38"
+  "phrases:p10,p18,p38",
+  "level_test:f13,f16,f38,f57"
  ],
  "items": {
   "p02": "2026-11-27",
@@ -273,6 +274,10 @@
   "n:Treppe": "2026-12-15",
   "p10": "2026-12-16",
   "p18": "2026-12-16",
-  "p38": "2026-12-16"
+  "p38": "2026-12-16",
+  "f13": "2026-12-16",
+  "f16": "2026-12-16",
+  "f38": "2026-12-16",
+  "f57": "2026-12-16"
  }
 }
