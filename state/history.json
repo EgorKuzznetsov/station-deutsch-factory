@@ -2585,7 +2585,7 @@
    "post_id": "7719484943583218977",
    "stats": {
     "views": 78,
-    "likes": 2,
+    "likes": 3,
     "comments": 0,
     "shares": 0
    }
@@ -2679,7 +2679,7 @@
    "post_id": "7719809859939519783",
    "stats": {
     "views": 82,
-    "likes": 9,
+    "likes": 10,
     "comments": 0,
     "shares": 0
    }
@@ -2710,7 +2710,7 @@
    "privacy": "public",
    "status": "published",
    "stats": {
-    "views": 225,
+    "views": 229,
     "likes": 2,
     "comments": 0,
     "privacy": "public"
@@ -2723,7 +2723,7 @@
    "post_id": "7719871870555786529",
    "stats": {
     "views": 42,
-    "likes": 2,
+    "likes": 3,
     "comments": 0,
     "shares": 0
    }
@@ -2792,7 +2792,7 @@
    "post_id": "7719995055343226145",
    "stats": {
     "views": 77,
-    "likes": 0,
+    "likes": 1,
     "comments": 0,
     "shares": 0
    }
@@ -2820,7 +2820,14 @@
   "tiktok": {
    "publish_id": "v_inbox_file~v2.7720180017137731606",
    "mode": "inbox",
-   "status": "processing"
+   "status": "published",
+   "post_id": "7720183870145957159",
+   "stats": {
+    "views": 43,
+    "likes": 2,
+    "comments": 1,
+    "shares": 0
+   }
   },
   "telegram": {
    "ok": true
