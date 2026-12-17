@@ -80,7 +80,8 @@
   "translate:n:Telefonnummer",
   "mistakes:m20,m24,m25",
   "find_error:e01",
-  "five_words:n:Auseinandersetzung,n:Entscheidung,n:Ergebnis,n:Fehler,n:Vorschlag"
+  "five_words:n:Auseinandersetzung,n:Entscheidung,n:Ergebnis,n:Fehler,n:Vorschlag",
+  "article:n:Betrieb,n:Bruder,n:Bus"
  ],
  "items": {
   "p02": "2026-11-27",
@@ -296,6 +297,9 @@
   "n:Entscheidung": "2026-12-17",
   "n:Ergebnis": "2026-12-17",
   "n:Fehler": "2026-12-17",
-  "n:Vorschlag": "2026-12-17"
+  "n:Vorschlag": "2026-12-17",
+  "n:Betrieb": "2026-12-17",
+  "n:Bruder": "2026-12-17",
+  "n:Bus": "2026-12-17"
  }
 }

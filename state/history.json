@@ -2920,5 +2920,30 @@
   "telegram": {
    "ok": true
   }
+ },
+ {
+  "id": "20261217-200129-d7a267",
+  "created": "2026-12-17T20:01:40Z",
+  "platforms": [
+   "tiktok"
+  ],
+  "variant": "B",
+  "format": "article",
+  "level": "B1",
+  "lang": "uk",
+  "theme": "paper",
+  "duration": 13.8,
+  "title": "der, die чи das? Bruder, Betrieb, Bus",
+  "key": "article:n:Betrieb,n:Bruder,n:Bus",
+  "runId": "50144897967",
+  "youtube": null,
+  "tiktok": {
+   "publish_id": "v_inbox_file~v2.7720365612597348374",
+   "mode": "inbox",
+   "status": "processing"
+  },
+  "telegram": {
+   "ok": true
+  }
  }
 ]
