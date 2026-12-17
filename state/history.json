@@ -2800,5 +2800,30 @@
   "telegram": {
    "ok": true
   }
+ },
+ {
+  "id": "20261217-080122-f208a2",
+  "created": "2026-12-17T08:01:33Z",
+  "platforms": [
+   "tiktok"
+  ],
+  "variant": "A",
+  "format": "mistakes",
+  "level": "A2",
+  "lang": "uk",
+  "theme": "mint",
+  "duration": 16.6,
+  "title": "«Ich arbeite als ein Fahrer.»: так не кажуть!",
+  "key": "mistakes:m20,m24,m25",
+  "runId": "50005882767",
+  "youtube": null,
+  "tiktok": {
+   "publish_id": "v_inbox_file~v2.7720180017137731606",
+   "mode": "inbox",
+   "status": "processing"
+  },
+  "telegram": {
+   "ok": true
+  }
  }
 ]
