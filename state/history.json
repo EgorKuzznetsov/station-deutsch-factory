@@ -2105,7 +2105,7 @@
    "status": "published",
    "post_id": "7719114257593371943",
    "stats": {
-    "views": 223,
+    "views": 224,
     "likes": 4,
     "comments": 1,
     "shares": 0
@@ -2434,7 +2434,7 @@
    "privacy": "public",
    "status": "published",
    "stats": {
-    "views": 152,
+    "views": 154,
     "likes": 1,
     "comments": 0,
     "privacy": "public"
@@ -2483,7 +2483,7 @@
    "status": "published",
    "post_id": "7719215836073823527",
    "stats": {
-    "views": 236,
+    "views": 237,
     "likes": 5,
     "comments": 0,
     "shares": 0
@@ -2515,7 +2515,7 @@
    "status": "published",
    "post_id": "7719252978724523297",
    "stats": {
-    "views": 234,
+    "views": 235,
     "likes": 2,
     "comments": 1,
     "shares": 0
@@ -2572,7 +2572,7 @@
    "privacy": "public",
    "status": "published",
    "stats": {
-    "views": 104,
+    "views": 105,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -2584,7 +2584,7 @@
    "status": "published",
    "post_id": "7719484943583218977",
    "stats": {
-    "views": 78,
+    "views": 81,
     "likes": 3,
     "comments": 0,
     "shares": 0
@@ -2616,7 +2616,7 @@
    "privacy": "public",
    "status": "published",
    "stats": {
-    "views": 70,
+    "views": 75,
     "likes": 2,
     "comments": 0,
     "privacy": "public"
@@ -2678,7 +2678,7 @@
    "status": "published",
    "post_id": "7719809859939519783",
    "stats": {
-    "views": 82,
+    "views": 83,
     "likes": 10,
     "comments": 0,
     "shares": 0
@@ -2710,7 +2710,7 @@
    "privacy": "public",
    "status": "published",
    "stats": {
-    "views": 229,
+    "views": 230,
     "likes": 2,
     "comments": 0,
     "privacy": "public"
@@ -2722,8 +2722,8 @@
    "status": "published",
    "post_id": "7719871870555786529",
    "stats": {
-    "views": 42,
-    "likes": 3,
+    "views": 44,
+    "likes": 4,
     "comments": 0,
     "shares": 0
    }
@@ -2754,7 +2754,7 @@
    "privacy": "public",
    "status": "published",
    "stats": {
-    "views": 68,
+    "views": 72,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -2791,7 +2791,7 @@
    "status": "published",
    "post_id": "7719995055343226145",
    "stats": {
-    "views": 77,
+    "views": 78,
     "likes": 1,
     "comments": 0,
     "shares": 0
@@ -2823,8 +2823,8 @@
    "status": "published",
    "post_id": "7720183870145957159",
    "stats": {
-    "views": 43,
-    "likes": 2,
+    "views": 75,
+    "likes": 3,
     "comments": 1,
     "shares": 0
    }
@@ -2853,12 +2853,25 @@
    "id": "HHCtWQz-hpk",
    "url": "https://youtube.com/shorts/HHCtWQz-hpk",
    "privacy": "public",
-   "status": "published"
+   "status": "published",
+   "stats": {
+    "views": 172,
+    "likes": 1,
+    "comments": 0,
+    "privacy": "public"
+   }
   },
   "tiktok": {
    "publish_id": "v_inbox_file~v2.7720226447553710102",
    "mode": "inbox",
-   "status": "processing"
+   "status": "published",
+   "post_id": "7720227095611182369",
+   "stats": {
+    "views": 84,
+    "likes": 3,
+    "comments": 1,
+    "shares": 0
+   }
   },
   "telegram": {
    "ok": true
@@ -2884,12 +2897,25 @@
    "id": "nH1WgVSxYO8",
    "url": "https://youtube.com/shorts/nH1WgVSxYO8",
    "privacy": "public",
-   "status": "published"
+   "status": "published",
+   "stats": {
+    "views": 1,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
   },
   "tiktok": {
    "publish_id": "v_inbox_file~v2.7720322981147723798",
    "mode": "inbox",
-   "status": "processing"
+   "status": "published",
+   "post_id": "7720324386833681703",
+   "stats": {
+    "views": 28,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0
+   }
   },
   "telegram": {
    "ok": true
