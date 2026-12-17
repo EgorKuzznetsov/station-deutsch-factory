@@ -78,7 +78,8 @@
   "level_test:f13,f16,f38,f57",
   "mini_exam:f63,n:Adresse,n:Herausforderung",
   "translate:n:Telefonnummer",
-  "mistakes:m20,m24,m25"
+  "mistakes:m20,m24,m25",
+  "find_error:e01"
  ],
  "items": {
   "p02": "2026-11-27",
@@ -288,6 +289,7 @@
   "n:Telefonnummer": "2026-12-16",
   "m20": "2026-12-17",
   "m24": "2026-12-17",
-  "m25": "2026-12-17"
+  "m25": "2026-12-17",
+  "e01": "2026-12-17"
  }
 }

@@ -2832,5 +2832,36 @@
   "telegram": {
    "ok": true
   }
+ },
+ {
+  "id": "20261217-110127-63ae01",
+  "created": "2026-12-17T11:01:44Z",
+  "platforms": [
+   "youtube",
+   "tiktok"
+  ],
+  "variant": "B",
+  "format": "find_error",
+  "level": "A2",
+  "lang": "uk",
+  "theme": "paper",
+  "duration": 10.3,
+  "title": "Знайди помилку (A2): «Ich habe gestern nach Hause gegangen.»",
+  "key": "find_error:e01",
+  "runId": "50037402052",
+  "youtube": {
+   "id": "HHCtWQz-hpk",
+   "url": "https://youtube.com/shorts/HHCtWQz-hpk",
+   "privacy": "public",
+   "status": "published"
+  },
+  "tiktok": {
+   "publish_id": "v_inbox_file~v2.7720226447553710102",
+   "mode": "inbox",
+   "status": "processing"
+  },
+  "telegram": {
+   "ok": true
+  }
  }
 ]
