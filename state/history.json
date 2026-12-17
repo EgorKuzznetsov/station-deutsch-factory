@@ -2863,5 +2863,36 @@
   "telegram": {
    "ok": true
   }
+ },
+ {
+  "id": "20261217-171852-85d5b1",
+  "created": "2026-12-17T17:18:59Z",
+  "platforms": [
+   "youtube",
+   "tiktok"
+  ],
+  "variant": "A",
+  "format": "five_words",
+  "level": "B2",
+  "lang": "uk",
+  "theme": "midnight",
+  "duration": 16.4,
+  "title": "5 німецьких слів: B1–B2 слова",
+  "key": "five_words:n:Auseinandersetzung,n:Entscheidung,n:Ergebnis,n:Fehler,n:Vorschlag",
+  "runId": "50108222354",
+  "youtube": {
+   "id": "nH1WgVSxYO8",
+   "url": "https://youtube.com/shorts/nH1WgVSxYO8",
+   "privacy": "public",
+   "status": "published"
+  },
+  "tiktok": {
+   "publish_id": "v_inbox_file~v2.7720322981147723798",
+   "mode": "inbox",
+   "status": "processing"
+  },
+  "telegram": {
+   "ok": true
+  }
  }
 ]

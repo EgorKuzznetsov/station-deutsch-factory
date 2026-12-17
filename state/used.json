@@ -79,7 +79,8 @@
   "mini_exam:f63,n:Adresse,n:Herausforderung",
   "translate:n:Telefonnummer",
   "mistakes:m20,m24,m25",
-  "find_error:e01"
+  "find_error:e01",
+  "five_words:n:Auseinandersetzung,n:Entscheidung,n:Ergebnis,n:Fehler,n:Vorschlag"
  ],
  "items": {
   "p02": "2026-11-27",
@@ -290,6 +291,11 @@
   "m20": "2026-12-17",
   "m24": "2026-12-17",
   "m25": "2026-12-17",
-  "e01": "2026-12-17"
+  "e01": "2026-12-17",
+  "n:Auseinandersetzung": "2026-12-17",
+  "n:Entscheidung": "2026-12-17",
+  "n:Ergebnis": "2026-12-17",
+  "n:Fehler": "2026-12-17",
+  "n:Vorschlag": "2026-12-17"
  }
 }
