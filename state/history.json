@@ -3021,5 +3021,36 @@
   "telegram": {
    "ok": true
   }
+ },
+ {
+  "id": "20261218-170125-5a97cd",
+  "created": "2026-12-18T17:01:43Z",
+  "platforms": [
+   "youtube",
+   "tiktok"
+  ],
+  "variant": "A",
+  "format": "mini_exam",
+  "level": "A2",
+  "lang": "uk",
+  "theme": "midnight",
+  "duration": 24.5,
+  "title": "Міні-іспит з німецької: 3 питання",
+  "key": "mini_exam:f04,n:Ausbildung,n:Geschenk",
+  "runId": "50344476844",
+  "youtube": {
+   "id": "DEDwj8-6yDU",
+   "url": "https://youtube.com/shorts/DEDwj8-6yDU",
+   "privacy": "public",
+   "status": "published"
+  },
+  "tiktok": {
+   "publish_id": "v_inbox_file~v2.7720690335390681110",
+   "mode": "inbox",
+   "status": "sent_to_inbox"
+  },
+  "telegram": {
+   "ok": true
+  }
  }
 ]

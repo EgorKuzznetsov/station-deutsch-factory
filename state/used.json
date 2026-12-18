@@ -83,7 +83,8 @@
   "five_words:n:Auseinandersetzung,n:Entscheidung,n:Ergebnis,n:Fehler,n:Vorschlag",
   "article:n:Betrieb,n:Bruder,n:Bus",
   "find_error:e43",
-  "phrases:p13,p25,p35"
+  "phrases:p13,p25,p35",
+  "mini_exam:f04,n:Ausbildung,n:Geschenk"
  ],
  "items": {
   "p02": "2026-11-27",
@@ -306,6 +307,9 @@
   "e43": "2026-12-18",
   "p13": "2026-12-18",
   "p25": "2026-12-18",
-  "p35": "2026-12-18"
+  "p35": "2026-12-18",
+  "f04": "2026-12-18",
+  "n:Ausbildung": "2026-12-18",
+  "n:Geschenk": "2026-12-18"
  }
 }
