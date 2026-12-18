@@ -2977,5 +2977,36 @@
   "telegram": {
    "ok": true
   }
+ },
+ {
+  "id": "20261218-110126-9831d6",
+  "created": "2026-12-18T11:01:36Z",
+  "platforms": [
+   "youtube",
+   "tiktok"
+  ],
+  "variant": "A",
+  "format": "phrases",
+  "level": "B1",
+  "lang": "uk",
+  "theme": "mint",
+  "duration": 14.8,
+  "title": "Розмовна німецька: «Ich habe Spätschicht.» і ще 2 фрази",
+  "key": "phrases:p13,p25,p35",
+  "runId": "50281431684",
+  "youtube": {
+   "id": "H6YGmusgX8w",
+   "url": "https://youtube.com/shorts/H6YGmusgX8w",
+   "privacy": "public",
+   "status": "published"
+  },
+  "tiktok": {
+   "publish_id": "v_inbox_file~v2.7720597568765298710",
+   "mode": "inbox",
+   "status": "processing"
+  },
+  "telegram": {
+   "ok": true
+  }
  }
 ]

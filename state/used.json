@@ -82,7 +82,8 @@
   "find_error:e01",
   "five_words:n:Auseinandersetzung,n:Entscheidung,n:Ergebnis,n:Fehler,n:Vorschlag",
   "article:n:Betrieb,n:Bruder,n:Bus",
-  "find_error:e43"
+  "find_error:e43",
+  "phrases:p13,p25,p35"
  ],
  "items": {
   "p02": "2026-11-27",
@@ -302,6 +303,9 @@
   "n:Betrieb": "2026-12-17",
   "n:Bruder": "2026-12-17",
   "n:Bus": "2026-12-17",
-  "e43": "2026-12-18"
+  "e43": "2026-12-18",
+  "p13": "2026-12-18",
+  "p25": "2026-12-18",
+  "p35": "2026-12-18"
  }
 }
