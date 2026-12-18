@@ -84,7 +84,8 @@
   "article:n:Betrieb,n:Bruder,n:Bus",
   "find_error:e43",
   "phrases:p13,p25,p35",
-  "mini_exam:f04,n:Ausbildung,n:Geschenk"
+  "mini_exam:f04,n:Ausbildung,n:Geschenk",
+  "mistakes:m07,m12,m29"
  ],
  "items": {
   "p02": "2026-11-27",
@@ -310,6 +311,9 @@
   "p35": "2026-12-18",
   "f04": "2026-12-18",
   "n:Ausbildung": "2026-12-18",
-  "n:Geschenk": "2026-12-18"
+  "n:Geschenk": "2026-12-18",
+  "m07": "2026-12-18",
+  "m12": "2026-12-18",
+  "m29": "2026-12-18"
  }
 }

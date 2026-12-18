@@ -3058,5 +3058,30 @@
   "telegram": {
    "ok": true
   }
+ },
+ {
+  "id": "20261218-200148-021c46",
+  "created": "2026-12-18T20:01:55Z",
+  "platforms": [
+   "tiktok"
+  ],
+  "variant": "B",
+  "format": "mistakes",
+  "level": "B1",
+  "lang": "uk",
+  "theme": "berlin",
+  "duration": 11.7,
+  "title": "«Ich habe Angst für Hunde.»: так не кажуть!",
+  "key": "mistakes:m07,m12,m29",
+  "runId": "50377347619",
+  "youtube": null,
+  "tiktok": {
+   "publish_id": "v_inbox_file~v2.7720736704919111702",
+   "mode": "inbox",
+   "status": "sent_to_inbox"
+  },
+  "telegram": {
+   "ok": true
+  }
  }
 ]
