@@ -2952,5 +2952,30 @@
   "telegram": {
    "ok": true
   }
+ },
+ {
+  "id": "20261218-080125-dbfdd0",
+  "created": "2026-12-18T08:01:34Z",
+  "platforms": [
+   "tiktok"
+  ],
+  "variant": "B",
+  "format": "find_error",
+  "level": "B2",
+  "lang": "uk",
+  "theme": "sunset",
+  "duration": 10.3,
+  "title": "Знайди помилку (B2): «Je mehr ich lerne, desto ich verstehe mehr.»",
+  "key": "find_error:e43",
+  "runId": "50252907824",
+  "youtube": null,
+  "tiktok": {
+   "publish_id": "v_inbox_file~v2.7720551076830922774",
+   "mode": "inbox",
+   "status": "processing"
+  },
+  "telegram": {
+   "ok": true
+  }
  }
 ]
