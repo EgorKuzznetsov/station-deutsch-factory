@@ -86,7 +86,8 @@
   "phrases:p13,p25,p35",
   "mini_exam:f04,n:Ausbildung,n:Geschenk",
   "mistakes:m07,m12,m29",
-  "level_test:f07,f23,f51,f53"
+  "level_test:f07,f23,f51,f53",
+  "five_words:n:Flasche,n:Löffel,n:Messer,n:Pfanne,n:Tasse"
  ],
  "items": {
   "p02": "2026-11-27",
@@ -319,6 +320,11 @@
   "f07": "2026-12-19",
   "f23": "2026-12-19",
   "f51": "2026-12-19",
-  "f53": "2026-12-19"
+  "f53": "2026-12-19",
+  "n:Flasche": "2026-12-19",
+  "n:Löffel": "2026-12-19",
+  "n:Messer": "2026-12-19",
+  "n:Pfanne": "2026-12-19",
+  "n:Tasse": "2026-12-19"
  }
 }

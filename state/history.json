@@ -3108,5 +3108,36 @@
   "telegram": {
    "ok": true
   }
+ },
+ {
+  "id": "20261219-110119-e7361d",
+  "created": "2026-12-19T11:01:27Z",
+  "platforms": [
+   "youtube",
+   "tiktok"
+  ],
+  "variant": "A",
+  "format": "five_words",
+  "level": "A2",
+  "lang": "uk",
+  "theme": "mint",
+  "duration": 16.4,
+  "title": "5 німецьких слів: кухня",
+  "key": "five_words:n:Flasche,n:Löffel,n:Messer,n:Pfanne,n:Tasse",
+  "runId": "50479254046",
+  "youtube": {
+   "id": "rOKxVYZqj9k",
+   "url": "https://youtube.com/shorts/rOKxVYZqj9k",
+   "privacy": "public",
+   "status": "published"
+  },
+  "tiktok": {
+   "publish_id": "v_inbox_file~v2.7720968534645508118",
+   "mode": "inbox",
+   "status": "sent_to_inbox"
+  },
+  "telegram": {
+   "ok": true
+  }
  }
 ]
