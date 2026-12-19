@@ -3139,5 +3139,36 @@
   "telegram": {
    "ok": true
   }
+ },
+ {
+  "id": "20261219-170124-877dee",
+  "created": "2026-12-19T17:01:37Z",
+  "platforms": [
+   "youtube",
+   "tiktok"
+  ],
+  "variant": "A",
+  "format": "article",
+  "level": "B2",
+  "lang": "uk",
+  "theme": "sunset",
+  "duration": 18.7,
+  "title": "der, die чи das? Fähigkeit, Stunde, Wort",
+  "key": "article:n:Fähigkeit,n:Stunde,n:Wort",
+  "runId": "50514488164",
+  "youtube": {
+   "id": "hCKroiwOFmM",
+   "url": "https://youtube.com/shorts/hCKroiwOFmM",
+   "privacy": "public",
+   "status": "published"
+  },
+  "tiktok": {
+   "publish_id": "v_inbox_file~v2.7721061358431078422",
+   "mode": "inbox",
+   "status": "processing"
+  },
+  "telegram": {
+   "ok": true
+  }
  }
 ]

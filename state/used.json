@@ -87,7 +87,8 @@
   "mini_exam:f04,n:Ausbildung,n:Geschenk",
   "mistakes:m07,m12,m29",
   "level_test:f07,f23,f51,f53",
-  "five_words:n:Flasche,n:Löffel,n:Messer,n:Pfanne,n:Tasse"
+  "five_words:n:Flasche,n:Löffel,n:Messer,n:Pfanne,n:Tasse",
+  "article:n:Fähigkeit,n:Stunde,n:Wort"
  ],
  "items": {
   "p02": "2026-11-27",
@@ -325,6 +326,9 @@
   "n:Löffel": "2026-12-19",
   "n:Messer": "2026-12-19",
   "n:Pfanne": "2026-12-19",
-  "n:Tasse": "2026-12-19"
+  "n:Tasse": "2026-12-19",
+  "n:Fähigkeit": "2026-12-19",
+  "n:Stunde": "2026-12-19",
+  "n:Wort": "2026-12-19"
  }
 }
