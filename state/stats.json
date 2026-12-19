@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T19:52:56Z",
+ "updated": "2026-12-19T00:43:46Z",
  "weights": {
   "translate": 0.735,
   "find_error": 1.121,
@@ -15,7 +15,7 @@
  "platforms": {
   "youtube": {
    "count": 44,
-   "views": 6383,
+   "views": 6389,
    "avg": 145,
    "likes": 52,
    "comments": 3
@@ -32,17 +32,6 @@
   }
  },
  "daily": [
-  {
-   "date": "2026-11-28",
-   "views": {
-    "youtube": 193,
-    "tiktok": 1467
-   },
-   "videos": {
-    "youtube": 2,
-    "tiktok": 2
-   }
-  },
   {
    "date": "2026-11-29",
    "views": {
@@ -262,6 +251,17 @@
     "youtube": 2,
     "tiktok": 1
    }
+  },
+  {
+   "date": "2026-12-19",
+   "views": {
+    "youtube": 6,
+    "tiktok": 0
+   },
+   "videos": {
+    "youtube": 0,
+    "tiktok": 0
+   }
   }
  ],
  "slots": {
@@ -284,7 +284,7 @@
   "12:00": {
    "youtube": {
     "count": 21,
-    "views": 3588,
+    "views": 3590,
     "avg": 171,
     "likes": 27,
     "comments": 1
@@ -300,8 +300,8 @@
   "18:00": {
    "youtube": {
     "count": 22,
-    "views": 2780,
-    "avg": 126,
+    "views": 2784,
+    "avg": 127,
     "likes": 24,
     "comments": 2
    },
@@ -458,7 +458,7 @@
   "phrases": {
    "youtube": {
     "count": 8,
-    "views": 1794,
+    "views": 1796,
     "avg": 224,
     "likes": 12,
     "comments": 0
@@ -512,8 +512,8 @@
   "mini_exam": {
    "youtube": {
     "count": 6,
-    "views": 1008,
-    "avg": 168,
+    "views": 1012,
+    "avg": 169,
     "likes": 10,
     "comments": 0
    },
@@ -532,7 +532,7 @@
   "A": {
    "youtube": {
     "count": 25,
-    "views": 2589,
+    "views": 2595,
     "avg": 104,
     "likes": 26,
     "comments": 2
@@ -563,7 +563,7 @@
   }
  },
  "totals": {
-  "videos": 85,
-  "views": 20682
+  "videos": 86,
+  "views": 20688
  }
 }
