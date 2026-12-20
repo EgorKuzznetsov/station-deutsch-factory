@@ -90,7 +90,8 @@
   "five_words:n:Flasche,n:Löffel,n:Messer,n:Pfanne,n:Tasse",
   "article:n:Fähigkeit,n:Stunde,n:Wort",
   "fill_blank:f61",
-  "find_error:e39"
+  "find_error:e39",
+  "five_words:n:Banane,n:Brot,n:Käse,n:Saft,n:Tee"
  ],
  "items": {
   "p02": "2026-11-27",
@@ -333,6 +334,11 @@
   "n:Stunde": "2026-12-19",
   "n:Wort": "2026-12-19",
   "f61": "2026-12-19",
-  "e39": "2026-12-20"
+  "e39": "2026-12-20",
+  "n:Banane": "2026-12-20",
+  "n:Brot": "2026-12-20",
+  "n:Käse": "2026-12-20",
+  "n:Saft": "2026-12-20",
+  "n:Tee": "2026-12-20"
  }
 }

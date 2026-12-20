@@ -3232,5 +3232,36 @@
   "telegram": {
    "ok": true
   }
+ },
+ {
+  "id": "20261220-110205-9fe6d7",
+  "created": "2026-12-20T11:02:20Z",
+  "platforms": [
+   "youtube",
+   "tiktok"
+  ],
+  "variant": "B",
+  "format": "five_words",
+  "level": "A1",
+  "lang": "uk",
+  "theme": "berlin",
+  "duration": 11.5,
+  "title": "5 німецьких слів: їжа",
+  "key": "five_words:n:Banane,n:Brot,n:Käse,n:Saft,n:Tee",
+  "runId": "50616538552",
+  "youtube": {
+   "id": "ZJon6tooi0M",
+   "url": "https://youtube.com/shorts/ZJon6tooi0M",
+   "privacy": "public",
+   "status": "published"
+  },
+  "tiktok": {
+   "publish_id": "v_inbox_file~v2.7721339895855253526",
+   "mode": "inbox",
+   "status": "sent_to_inbox"
+  },
+  "telegram": {
+   "ok": true
+  }
  }
 ]
