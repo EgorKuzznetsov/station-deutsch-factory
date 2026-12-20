@@ -3269,5 +3269,36 @@
   "telegram": {
    "ok": true
   }
+ },
+ {
+  "id": "20261220-170132-4e8e8d",
+  "created": "2026-12-20T17:01:42Z",
+  "platforms": [
+   "youtube",
+   "tiktok"
+  ],
+  "variant": "A",
+  "format": "a1_vs_b2",
+  "level": "B2",
+  "lang": "uk",
+  "theme": "midnight",
+  "duration": 13.7,
+  "title": "«Ich habe Erfahrung.»: як сказати на B2?",
+  "key": "a1_vs_b2:c05,c21",
+  "runId": "50653848240",
+  "youtube": {
+   "id": "BTPB0lWh4cY",
+   "url": "https://youtube.com/shorts/BTPB0lWh4cY",
+   "privacy": "public",
+   "status": "published"
+  },
+  "tiktok": {
+   "publish_id": "v_inbox_file~v2.7721432482772355094",
+   "mode": "inbox",
+   "status": "sent_to_inbox"
+  },
+  "telegram": {
+   "ok": true
+  }
  }
 ]

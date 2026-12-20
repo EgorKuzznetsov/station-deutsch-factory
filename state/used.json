@@ -91,7 +91,8 @@
   "article:n:Fähigkeit,n:Stunde,n:Wort",
   "fill_blank:f61",
   "find_error:e39",
-  "five_words:n:Banane,n:Brot,n:Käse,n:Saft,n:Tee"
+  "five_words:n:Banane,n:Brot,n:Käse,n:Saft,n:Tee",
+  "a1_vs_b2:c05,c21"
  ],
  "items": {
   "p02": "2026-11-27",
@@ -339,6 +340,8 @@
   "n:Brot": "2026-12-20",
   "n:Käse": "2026-12-20",
   "n:Saft": "2026-12-20",
-  "n:Tee": "2026-12-20"
+  "n:Tee": "2026-12-20",
+  "c05": "2026-12-20",
+  "c21": "2026-12-20"
  }
 }
