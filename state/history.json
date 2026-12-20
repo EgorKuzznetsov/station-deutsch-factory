@@ -3306,5 +3306,30 @@
   "telegram": {
    "ok": true
   }
+ },
+ {
+  "id": "20261220-200129-c1090b",
+  "created": "2026-12-20T20:01:36Z",
+  "platforms": [
+   "tiktok"
+  ],
+  "variant": "B",
+  "format": "find_error",
+  "level": "B1",
+  "lang": "uk",
+  "theme": "mint",
+  "duration": 10.3,
+  "title": "Знайди помилку (B1): «Ich bleibe zu Hause, weil ich bin krank.»",
+  "key": "find_error:e35",
+  "runId": "50673030128",
+  "youtube": null,
+  "tiktok": {
+   "publish_id": "v_inbox_file~v2.7721478836290029590",
+   "mode": "inbox",
+   "status": "sent_to_inbox"
+  },
+  "telegram": {
+   "ok": true
+  }
  }
 ]
