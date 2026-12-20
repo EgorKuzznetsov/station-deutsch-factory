@@ -3044,7 +3044,7 @@
    "privacy": "public",
    "status": "published",
    "stats": {
-    "views": 57,
+    "views": 60,
     "likes": 2,
     "comments": 0,
     "privacy": "public"
@@ -3253,7 +3253,13 @@
    "id": "ZJon6tooi0M",
    "url": "https://youtube.com/shorts/ZJon6tooi0M",
    "privacy": "public",
-   "status": "published"
+   "status": "published",
+   "stats": {
+    "views": 188,
+    "likes": 1,
+    "comments": 0,
+    "privacy": "public"
+   }
   },
   "tiktok": {
    "publish_id": "v_inbox_file~v2.7721339895855253526",
