@@ -3207,5 +3207,30 @@
   "telegram": {
    "ok": true
   }
+ },
+ {
+  "id": "20261220-080124-25959d",
+  "created": "2026-12-20T08:01:31Z",
+  "platforms": [
+   "tiktok"
+  ],
+  "variant": "A",
+  "format": "find_error",
+  "level": "B1",
+  "lang": "uk",
+  "theme": "berlin",
+  "duration": 13.3,
+  "title": "Знайди помилку (B1): «Ich wasche mich die Hände.»",
+  "key": "find_error:e39",
+  "runId": "50599385092",
+  "youtube": null,
+  "tiktok": {
+   "publish_id": "v_inbox_file~v2.7721293286735874070",
+   "mode": "inbox",
+   "status": "sent_to_inbox"
+  },
+  "telegram": {
+   "ok": true
+  }
  }
 ]
