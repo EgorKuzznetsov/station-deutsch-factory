@@ -3338,5 +3338,30 @@
   "telegram": {
    "ok": true
   }
+ },
+ {
+  "id": "20261221-080125-831a03",
+  "created": "2026-12-21T08:01:35Z",
+  "platforms": [
+   "tiktok"
+  ],
+  "variant": "A",
+  "format": "phrases",
+  "level": "B2",
+  "lang": "uk",
+  "theme": "midnight",
+  "duration": 14.8,
+  "title": "Розмовна німецька: «Ich bin pleite.» і ще 2 фрази",
+  "key": "phrases:p06,p09,p20",
+  "runId": "50756120826",
+  "youtube": null,
+  "tiktok": {
+   "publish_id": "v_inbox_file~v2.7721664348271708182",
+   "mode": "inbox",
+   "status": "sent_to_inbox"
+  },
+  "telegram": {
+   "ok": true
+  }
  }
 ]
