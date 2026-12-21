@@ -3131,8 +3131,8 @@
    "privacy": "public",
    "status": "published",
    "stats": {
-    "views": 815,
-    "likes": 5,
+    "views": 947,
+    "likes": 6,
     "comments": 0,
     "privacy": "public"
    }
@@ -3329,8 +3329,8 @@
    "status": "published",
    "post_id": "7721489110229175591",
    "stats": {
-    "views": 202,
-    "likes": 3,
+    "views": 254,
+    "likes": 4,
     "comments": 0,
     "shares": 0
    }
@@ -3358,7 +3358,14 @@
   "tiktok": {
    "publish_id": "v_inbox_file~v2.7721664348271708182",
    "mode": "inbox",
-   "status": "sent_to_inbox"
+   "status": "published",
+   "post_id": "7721665063303662881",
+   "stats": {
+    "views": 124,
+    "likes": 7,
+    "comments": 0,
+    "shares": 0
+   }
   },
   "telegram": {
    "ok": true
