@@ -3432,5 +3432,30 @@
   "telegram": {
    "ok": true
   }
+ },
+ {
+  "id": "20261221-200126-99ca2e",
+  "created": "2026-12-21T20:01:37Z",
+  "platforms": [
+   "tiktok"
+  ],
+  "variant": "A",
+  "format": "mistakes",
+  "level": "B1",
+  "lang": "uk",
+  "theme": "paper",
+  "duration": 16.6,
+  "title": "«Ich bin langweilig.»: так не кажуть!",
+  "key": "mistakes:m04,m08,m22",
+  "runId": "50886724963",
+  "youtube": null,
+  "tiktok": {
+   "publish_id": "v_inbox_file~v2.7721849881786288150",
+   "mode": "inbox",
+   "status": "sent_to_inbox"
+  },
+  "telegram": {
+   "ok": true
+  }
  }
 ]
