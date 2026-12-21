@@ -2911,7 +2911,7 @@
    "status": "published",
    "post_id": "7720324386833681703",
    "stats": {
-    "views": 80,
+    "views": 81,
     "likes": 4,
     "comments": 0,
     "shares": 0
@@ -3131,7 +3131,7 @@
    "privacy": "public",
    "status": "published",
    "stats": {
-    "views": 947,
+    "views": 945,
     "likes": 6,
     "comments": 0,
     "privacy": "public"
@@ -3255,7 +3255,7 @@
    "privacy": "public",
    "status": "published",
    "stats": {
-    "views": 206,
+    "views": 203,
     "likes": 1,
     "comments": 0,
     "privacy": "public"
@@ -3292,7 +3292,7 @@
    "privacy": "public",
    "status": "published",
    "stats": {
-    "views": 59,
+    "views": 57,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -3329,8 +3329,8 @@
    "status": "published",
    "post_id": "7721489110229175591",
    "stats": {
-    "views": 254,
-    "likes": 4,
+    "views": 266,
+    "likes": 5,
     "comments": 0,
     "shares": 0
    }
@@ -3361,8 +3361,8 @@
    "status": "published",
    "post_id": "7721665063303662881",
    "stats": {
-    "views": 124,
-    "likes": 7,
+    "views": 232,
+    "likes": 10,
     "comments": 0,
     "shares": 0
    }
@@ -3391,12 +3391,25 @@
    "id": "phbQ8RrwimU",
    "url": "https://youtube.com/shorts/phbQ8RrwimU",
    "privacy": "public",
-   "status": "published"
+   "status": "published",
+   "stats": {
+    "views": 35,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
   },
   "tiktok": {
    "publish_id": "v_inbox_file~v2.7721710814029301782",
    "mode": "inbox",
-   "status": "sent_to_inbox"
+   "status": "published",
+   "post_id": "7721718267840056609",
+   "stats": {
+    "views": 237,
+    "likes": 4,
+    "comments": 0,
+    "shares": 0
+   }
   },
   "telegram": {
    "ok": true
@@ -3422,7 +3435,13 @@
    "id": "6Cv61ptYhVU",
    "url": "https://youtube.com/shorts/6Cv61ptYhVU",
    "privacy": "public",
-   "status": "published"
+   "status": "published",
+   "stats": {
+    "views": 36,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
   },
   "tiktok": {
    "publish_id": "v_inbox_file~v2.7721803652926965782",
