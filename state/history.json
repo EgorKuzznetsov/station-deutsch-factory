@@ -3370,5 +3370,36 @@
   "telegram": {
    "ok": true
   }
+ },
+ {
+  "id": "20261221-110125-37861b",
+  "created": "2026-12-21T11:01:34Z",
+  "platforms": [
+   "youtube",
+   "tiktok"
+  ],
+  "variant": "A",
+  "format": "a1_vs_b2",
+  "level": "B2",
+  "lang": "uk",
+  "theme": "midnight",
+  "duration": 13.7,
+  "title": "«Das ist eine gute Idee.»: як сказати на B2?",
+  "key": "a1_vs_b2:c04,c22",
+  "runId": "50785884841",
+  "youtube": {
+   "id": "phbQ8RrwimU",
+   "url": "https://youtube.com/shorts/phbQ8RrwimU",
+   "privacy": "public",
+   "status": "published"
+  },
+  "tiktok": {
+   "publish_id": "v_inbox_file~v2.7721710814029301782",
+   "mode": "inbox",
+   "status": "sent_to_inbox"
+  },
+  "telegram": {
+   "ok": true
+  }
  }
 ]
