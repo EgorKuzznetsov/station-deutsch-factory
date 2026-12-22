@@ -3532,5 +3532,36 @@
   "telegram": {
    "ok": true
   }
+ },
+ {
+  "id": "20261222-170126-ee6f0e",
+  "created": "2026-12-22T17:01:33Z",
+  "platforms": [
+   "youtube",
+   "tiktok"
+  ],
+  "variant": "A",
+  "format": "translate",
+  "level": "A1",
+  "lang": "uk",
+  "theme": "berlin",
+  "duration": 12.5,
+  "title": "Що означає «die Haltestelle»? Німецька за 10 секунд",
+  "key": "translate:n:Haltestelle",
+  "runId": "51117046357",
+  "youtube": {
+   "id": "9C-eKHeXmQQ",
+   "url": "https://youtube.com/shorts/9C-eKHeXmQQ",
+   "privacy": "public",
+   "status": "published"
+  },
+  "tiktok": {
+   "publish_id": "v_inbox_file~v2.7722174626499430422",
+   "mode": "inbox",
+   "status": "sent_to_inbox"
+  },
+  "telegram": {
+   "ok": true
+  }
  }
 ]

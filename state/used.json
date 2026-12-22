@@ -99,7 +99,8 @@
   "level_test:f11,f28,f32,f58",
   "mistakes:m04,m08,m22",
   "phrases:p02,p34,p39",
-  "article:n:Kirche,n:Krankenhaus,n:Regenschirm"
+  "article:n:Kirche,n:Krankenhaus,n:Regenschirm",
+  "translate:n:Haltestelle"
  ],
  "items": {
   "p02": "2026-12-22",
@@ -364,6 +365,7 @@
   "m22": "2026-12-21",
   "n:Kirche": "2026-12-22",
   "n:Krankenhaus": "2026-12-22",
-  "n:Regenschirm": "2026-12-22"
+  "n:Regenschirm": "2026-12-22",
+  "n:Haltestelle": "2026-12-22"
  }
 }
