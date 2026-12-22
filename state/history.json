@@ -3501,5 +3501,36 @@
   "telegram": {
    "ok": true
   }
+ },
+ {
+  "id": "20261222-110129-fb6cdf",
+  "created": "2026-12-22T11:01:44Z",
+  "platforms": [
+   "youtube",
+   "tiktok"
+  ],
+  "variant": "A",
+  "format": "article",
+  "level": "A2",
+  "lang": "uk",
+  "theme": "paper",
+  "duration": 18.7,
+  "title": "der, die чи das? Kirche, Krankenhaus, Regenschirm",
+  "key": "article:n:Kirche,n:Krankenhaus,n:Regenschirm",
+  "runId": "51040523702",
+  "youtube": {
+   "id": "MiPS7DKP2gk",
+   "url": "https://youtube.com/shorts/MiPS7DKP2gk",
+   "privacy": "public",
+   "status": "published"
+  },
+  "tiktok": {
+   "publish_id": "v_inbox_file~v2.7722081943109552150",
+   "mode": "inbox",
+   "status": "sent_to_inbox"
+  },
+  "telegram": {
+   "ok": true
+  }
  }
 ]
