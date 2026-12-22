@@ -3476,5 +3476,30 @@
   "telegram": {
    "ok": true
   }
+ },
+ {
+  "id": "20261222-080143-08c5c0",
+  "created": "2026-12-22T08:01:49Z",
+  "platforms": [
+   "tiktok"
+  ],
+  "variant": "B",
+  "format": "phrases",
+  "level": "B1",
+  "lang": "uk",
+  "theme": "midnight",
+  "duration": 10.3,
+  "title": "Розмовна німецька: «Passt schon.» і ще 2 фрази",
+  "key": "phrases:p02,p34,p39",
+  "runId": "51005922107",
+  "youtube": null,
+  "tiktok": {
+   "publish_id": "v_inbox_file~v2.7722035123139217430",
+   "mode": "inbox",
+   "status": "sent_to_inbox"
+  },
+  "telegram": {
+   "ok": true
+  }
  }
 ]
