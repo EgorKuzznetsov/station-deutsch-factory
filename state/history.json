@@ -3632,5 +3632,36 @@
   "telegram": {
    "ok": true
   }
+ },
+ {
+  "id": "20261223-110126-aa36aa",
+  "created": "2026-12-23T11:01:55Z",
+  "platforms": [
+   "youtube",
+   "tiktok"
+  ],
+  "variant": "B",
+  "format": "mini_exam",
+  "level": "B1",
+  "lang": "uk",
+  "theme": "sunset",
+  "duration": 19.6,
+  "title": "Міні-іспит з німецької: 3 питання",
+  "key": "mini_exam:f25,n:Mutter,n:Ware",
+  "runId": "51315720067",
+  "youtube": {
+   "id": "pZRTzJQmqU4",
+   "url": "https://youtube.com/shorts/pZRTzJQmqU4",
+   "privacy": "public",
+   "status": "published"
+  },
+  "tiktok": {
+   "publish_id": "v_inbox_file~v2.7722453043568068630",
+   "mode": "inbox",
+   "status": "sent_to_inbox"
+  },
+  "telegram": {
+   "ok": true
+  }
  }
 ]

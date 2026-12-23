@@ -102,7 +102,8 @@
   "article:n:Kirche,n:Krankenhaus,n:Regenschirm",
   "translate:n:Haltestelle",
   "level_test:f01,f19,f37,f62",
-  "fill_blank:f52"
+  "fill_blank:f52",
+  "mini_exam:f25,n:Mutter,n:Ware"
  ],
  "items": {
   "p02": "2026-12-22",
@@ -371,6 +372,9 @@
   "n:Haltestelle": "2026-12-22",
   "f19": "2026-12-22",
   "f37": "2026-12-22",
-  "f52": "2026-12-23"
+  "f52": "2026-12-23",
+  "f25": "2026-12-23",
+  "n:Mutter": "2026-12-23",
+  "n:Ware": "2026-12-23"
  }
 }
