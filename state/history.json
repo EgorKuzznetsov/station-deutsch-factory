@@ -3706,5 +3706,30 @@
   "telegram": {
    "ok": true
   }
+ },
+ {
+  "id": "20261223-200204-4e2b63",
+  "created": "2026-12-23T20:02:10Z",
+  "platforms": [
+   "tiktok"
+  ],
+  "variant": "B",
+  "format": "phrases",
+  "level": "B2",
+  "lang": "uk",
+  "theme": "sunset",
+  "duration": 10.3,
+  "title": "Розмовна німецька: «Gute Besserung!» і ще 2 фрази",
+  "key": "phrases:p11,p16,p33",
+  "runId": "51425494765",
+  "youtube": null,
+  "tiktok": {
+   "publish_id": "v_inbox_file~v2.7722592254736680963",
+   "mode": "inbox",
+   "status": "sent_to_inbox"
+  },
+  "telegram": {
+   "ok": true
+  }
  }
 ]
