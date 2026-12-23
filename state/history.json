@@ -3103,7 +3103,14 @@
   "tiktok": {
    "publish_id": "v_inbox_file~v2.7720922216677869590",
    "mode": "inbox",
-   "status": "sent_to_inbox"
+   "status": "published",
+   "post_id": "7722221370033179937",
+   "stats": {
+    "views": 142,
+    "likes": 2,
+    "comments": 0,
+    "shares": 0
+   }
   },
   "telegram": {
    "ok": true
@@ -3393,7 +3400,7 @@
    "privacy": "public",
    "status": "published",
    "stats": {
-    "views": 35,
+    "views": 36,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -3437,7 +3444,7 @@
    "privacy": "public",
    "status": "published",
    "stats": {
-    "views": 50,
+    "views": 51,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -3524,7 +3531,7 @@
    "privacy": "public",
    "status": "published",
    "stats": {
-    "views": 62,
+    "views": 80,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -3561,7 +3568,7 @@
    "privacy": "public",
    "status": "published",
    "stats": {
-    "views": 88,
+    "views": 130,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
