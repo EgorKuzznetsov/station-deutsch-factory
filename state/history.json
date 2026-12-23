@@ -3607,5 +3607,30 @@
   "telegram": {
    "ok": true
   }
+ },
+ {
+  "id": "20261223-080201-15e888",
+  "created": "2026-12-23T08:02:08Z",
+  "platforms": [
+   "tiktok"
+  ],
+  "variant": "B",
+  "format": "fill_blank",
+  "level": "B1",
+  "lang": "uk",
+  "theme": "midnight",
+  "duration": 10.3,
+  "title": "Встав слово: «Ich habe vergessen, ___ Chef anzurufen.»",
+  "key": "fill_blank:f52",
+  "runId": "51281774334",
+  "youtube": null,
+  "tiktok": {
+   "publish_id": "v_inbox_file~v2.7722406683544766486",
+   "mode": "inbox",
+   "status": "sent_to_inbox"
+  },
+  "telegram": {
+   "ok": true
+  }
  }
 ]
