@@ -3731,5 +3731,30 @@
   "telegram": {
    "ok": true
   }
+ },
+ {
+  "id": "20261224-080129-c96447",
+  "created": "2026-12-24T08:01:39Z",
+  "platforms": [
+   "tiktok"
+  ],
+  "variant": "B",
+  "format": "fill_blank",
+  "level": "B1",
+  "lang": "uk",
+  "theme": "mint",
+  "duration": 10.3,
+  "title": "Встав слово: «Der Vertrag muss bis Freitag ___ werden.»",
+  "key": "fill_blank:f48",
+  "runId": "51541198220",
+  "youtube": null,
+  "tiktok": {
+   "publish_id": "v_inbox_file~v2.7722777606126569494",
+   "mode": "inbox",
+   "status": "sent_to_inbox"
+  },
+  "telegram": {
+   "ok": true
+  }
  }
 ]
