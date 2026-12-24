@@ -3787,5 +3787,36 @@
   "telegram": {
    "ok": true
   }
+ },
+ {
+  "id": "20261224-171006-011d13",
+  "created": "2026-12-24T17:10:40Z",
+  "platforms": [
+   "youtube",
+   "tiktok"
+  ],
+  "variant": "B",
+  "format": "mini_exam",
+  "level": "A2",
+  "lang": "uk",
+  "theme": "sunset",
+  "duration": 19.6,
+  "title": "Міні-іспит з німецької: 3 питання",
+  "key": "mini_exam:f22,n:Bauch,n:Geburtstag",
+  "runId": "51630123684",
+  "youtube": {
+   "id": "0FDN5XLhTq8",
+   "url": "https://youtube.com/shorts/0FDN5XLhTq8",
+   "privacy": "public",
+   "status": "published"
+  },
+  "tiktok": {
+   "publish_id": "v_inbox_file~v2.7722919153476356118",
+   "mode": "inbox",
+   "status": "sent_to_inbox"
+  },
+  "telegram": {
+   "ok": true
+  }
  }
 ]

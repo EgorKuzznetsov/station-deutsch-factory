@@ -107,7 +107,8 @@
   "level_test:f10,f21,f34,f56",
   "phrases:p11,p16,p33",
   "fill_blank:f48",
-  "article:n:Heft,n:Mädchen,n:Tochter"
+  "article:n:Heft,n:Mädchen,n:Tochter",
+  "mini_exam:f22,n:Bauch,n:Geburtstag"
  ],
  "items": {
   "p02": "2026-12-22",
@@ -385,6 +386,9 @@
   "f48": "2026-12-24",
   "n:Heft": "2026-12-24",
   "n:Mädchen": "2026-12-24",
-  "n:Tochter": "2026-12-24"
+  "n:Tochter": "2026-12-24",
+  "f22": "2026-12-24",
+  "n:Bauch": "2026-12-24",
+  "n:Geburtstag": "2026-12-24"
  }
 }
