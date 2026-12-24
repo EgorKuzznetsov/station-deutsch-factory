@@ -2710,7 +2710,7 @@
    "privacy": "public",
    "status": "published",
    "stats": {
-    "views": 234,
+    "views": 236,
     "likes": 2,
     "comments": 0,
     "privacy": "public"
@@ -2791,7 +2791,7 @@
    "status": "published",
    "post_id": "7719995055343226145",
    "stats": {
-    "views": 80,
+    "views": 81,
     "likes": 1,
     "comments": 0,
     "shares": 0
@@ -2823,7 +2823,7 @@
    "status": "published",
    "post_id": "7720183870145957159",
    "stats": {
-    "views": 78,
+    "views": 79,
     "likes": 3,
     "comments": 1,
     "shares": 0
@@ -2867,7 +2867,7 @@
    "status": "published",
    "post_id": "7720227095611182369",
    "stats": {
-    "views": 87,
+    "views": 89,
     "likes": 3,
     "comments": 1,
     "shares": 0
@@ -2911,7 +2911,7 @@
    "status": "published",
    "post_id": "7720324386833681703",
    "stats": {
-    "views": 82,
+    "views": 83,
     "likes": 4,
     "comments": 0,
     "shares": 0
@@ -3138,7 +3138,7 @@
    "privacy": "public",
    "status": "published",
    "stats": {
-    "views": 946,
+    "views": 945,
     "likes": 6,
     "comments": 0,
     "privacy": "public"
@@ -3262,7 +3262,7 @@
    "privacy": "public",
    "status": "published",
    "stats": {
-    "views": 203,
+    "views": 206,
     "likes": 1,
     "comments": 0,
     "privacy": "public"
@@ -3299,7 +3299,7 @@
    "privacy": "public",
    "status": "published",
    "stats": {
-    "views": 57,
+    "views": 53,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -3336,7 +3336,7 @@
    "status": "published",
    "post_id": "7721489110229175591",
    "stats": {
-    "views": 275,
+    "views": 276,
     "likes": 6,
     "comments": 0,
     "shares": 0
@@ -3655,7 +3655,7 @@
    "privacy": "public",
    "status": "published",
    "stats": {
-    "views": 78,
+    "views": 110,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -3692,8 +3692,8 @@
    "privacy": "public",
    "status": "published",
    "stats": {
-    "views": 0,
-    "likes": 0,
+    "views": 45,
+    "likes": 2,
     "comments": 0,
     "privacy": "public"
    }
