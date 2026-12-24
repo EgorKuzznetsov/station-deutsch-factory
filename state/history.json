@@ -3756,5 +3756,36 @@
   "telegram": {
    "ok": true
   }
+ },
+ {
+  "id": "20261224-110150-8dc6eb",
+  "created": "2026-12-24T11:01:59Z",
+  "platforms": [
+   "youtube",
+   "tiktok"
+  ],
+  "variant": "A",
+  "format": "article",
+  "level": "A1",
+  "lang": "uk",
+  "theme": "berlin",
+  "duration": 18.7,
+  "title": "der, die чи das? Tochter, Mädchen, Heft",
+  "key": "article:n:Heft,n:Mädchen,n:Tochter",
+  "runId": "51570967308",
+  "youtube": {
+   "id": "NFw7FflItqU",
+   "url": "https://youtube.com/shorts/NFw7FflItqU",
+   "privacy": "public",
+   "status": "published"
+  },
+  "tiktok": {
+   "publish_id": "v_inbox_file~v2.7722824127509366806",
+   "mode": "inbox",
+   "status": "sent_to_inbox"
+  },
+  "telegram": {
+   "ok": true
+  }
  }
 ]
