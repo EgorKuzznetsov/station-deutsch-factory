@@ -3862,5 +3862,30 @@
   "telegram": {
    "ok": true
   }
+ },
+ {
+  "id": "20261225-080207-1755b0",
+  "created": "2026-12-25T08:02:14Z",
+  "platforms": [
+   "tiktok"
+  ],
+  "variant": "B",
+  "format": "fill_blank",
+  "level": "A2",
+  "lang": "uk",
+  "theme": "mint",
+  "duration": 10.3,
+  "title": "Встав слово: «Ich brauche ___ Hilfe.»",
+  "key": "fill_blank:f31",
+  "runId": "51751718479",
+  "youtube": null,
+  "tiktok": {
+   "publish_id": "v_inbox_file~v2.7723148890698745878",
+   "mode": "inbox",
+   "status": "sent_to_inbox"
+  },
+  "telegram": {
+   "ok": true
+  }
  }
 ]
