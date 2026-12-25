@@ -3887,5 +3887,36 @@
   "telegram": {
    "ok": true
   }
+ },
+ {
+  "id": "20261225-110122-34e079",
+  "created": "2026-12-25T11:01:37Z",
+  "platforms": [
+   "youtube",
+   "tiktok"
+  ],
+  "variant": "B",
+  "format": "a1_vs_b2",
+  "level": "B2",
+  "lang": "uk",
+  "theme": "paper",
+  "duration": 10.3,
+  "title": "«Das Essen schmeckt gut.»: як сказати на B2?",
+  "key": "a1_vs_b2:c11,c24",
+  "runId": "51774475962",
+  "youtube": {
+   "id": "Clqkun86wdI",
+   "url": "https://youtube.com/shorts/Clqkun86wdI",
+   "privacy": "public",
+   "status": "published"
+  },
+  "tiktok": {
+   "publish_id": "v_inbox_file~v2.7723195109717788694",
+   "mode": "inbox",
+   "status": "sent_to_inbox"
+  },
+  "telegram": {
+   "ok": true
+  }
  }
 ]

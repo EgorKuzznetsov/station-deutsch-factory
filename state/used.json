@@ -110,7 +110,8 @@
   "article:n:Heft,n:Mädchen,n:Tochter",
   "mini_exam:f22,n:Bauch,n:Geburtstag",
   "find_error:e41",
-  "fill_blank:f31"
+  "fill_blank:f31",
+  "a1_vs_b2:c11,c24"
  ],
  "items": {
   "p02": "2026-12-22",
@@ -393,6 +394,8 @@
   "n:Bauch": "2026-12-24",
   "n:Geburtstag": "2026-12-24",
   "e41": "2026-12-24",
-  "f31": "2026-12-25"
+  "f31": "2026-12-25",
+  "c11": "2026-12-25",
+  "c24": "2026-12-25"
  }
 }
