@@ -3655,7 +3655,7 @@
    "privacy": "public",
    "status": "published",
    "stats": {
-    "views": 121,
+    "views": 122,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -3692,7 +3692,7 @@
    "privacy": "public",
    "status": "published",
    "stats": {
-    "views": 57,
+    "views": 62,
     "likes": 2,
     "comments": 0,
     "privacy": "public"
@@ -3791,8 +3791,8 @@
    "status": "published",
    "post_id": "7722824535401041191",
    "stats": {
-    "views": 138,
-    "likes": 3,
+    "views": 235,
+    "likes": 5,
     "comments": 0,
     "shares": 0
    }
@@ -3823,8 +3823,8 @@
    "privacy": "public",
    "status": "published",
    "stats": {
-    "views": 36,
-    "likes": 1,
+    "views": 70,
+    "likes": 0,
     "comments": 0,
     "privacy": "public"
    }
