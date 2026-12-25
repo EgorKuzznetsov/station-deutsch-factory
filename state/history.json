@@ -3961,5 +3961,30 @@
   "telegram": {
    "ok": true
   }
+ },
+ {
+  "id": "20261225-200153-247099",
+  "created": "2026-12-25T20:02:00Z",
+  "platforms": [
+   "tiktok"
+  ],
+  "variant": "B",
+  "format": "translate",
+  "level": "A2",
+  "lang": "uk",
+  "theme": "paper",
+  "duration": 10.3,
+  "title": "Що означає «das Gehalt»? Німецька за 10 секунд",
+  "key": "translate:n:Gehalt",
+  "runId": "51840312121",
+  "youtube": null,
+  "tiktok": {
+   "publish_id": "v_inbox_file~v2.7723334377568110614",
+   "mode": "inbox",
+   "status": "sent_to_inbox"
+  },
+  "telegram": {
+   "ok": true
+  }
  }
 ]
