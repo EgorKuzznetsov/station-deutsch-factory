@@ -4011,5 +4011,36 @@
   "telegram": {
    "ok": true
   }
+ },
+ {
+  "id": "20261226-110120-efb132",
+  "created": "2026-12-26T11:01:29Z",
+  "platforms": [
+   "youtube",
+   "tiktok"
+  ],
+  "variant": "B",
+  "format": "fill_blank",
+  "level": "B1",
+  "lang": "uk",
+  "theme": "berlin",
+  "duration": 10.3,
+  "title": "Встав слово: «Sie hat Angst ___ der Prüfung.»",
+  "key": "fill_blank:f50",
+  "runId": "51938190348",
+  "youtube": {
+   "id": "GYPDMsFOJBk",
+   "url": "https://youtube.com/shorts/GYPDMsFOJBk",
+   "privacy": "public",
+   "status": "published"
+  },
+  "tiktok": {
+   "publish_id": "v_inbox_file~v2.7723566170904840214",
+   "mode": "inbox",
+   "status": "sent_to_inbox"
+  },
+  "telegram": {
+   "ok": true
+  }
  }
 ]
