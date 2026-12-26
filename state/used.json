@@ -113,7 +113,8 @@
   "fill_blank:f31",
   "a1_vs_b2:c11,c24",
   "level_test:f03,f26,f43,f54",
-  "translate:n:Gehalt"
+  "translate:n:Gehalt",
+  "five_words:n:Bad,n:Müll,n:Tür,n:Wohnung,n:Zimmer"
  ],
  "items": {
   "p02": "2026-12-22",
@@ -399,6 +400,11 @@
   "f31": "2026-12-25",
   "c11": "2026-12-25",
   "c24": "2026-12-25",
-  "n:Gehalt": "2026-12-25"
+  "n:Gehalt": "2026-12-25",
+  "n:Bad": "2026-12-26",
+  "n:Müll": "2026-12-26",
+  "n:Tür": "2026-12-26",
+  "n:Wohnung": "2026-12-26",
+  "n:Zimmer": "2026-12-26"
  }
 }

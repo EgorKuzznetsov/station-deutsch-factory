@@ -3986,5 +3986,30 @@
   "telegram": {
    "ok": true
   }
+ },
+ {
+  "id": "20261226-080122-e2b673",
+  "created": "2026-12-26T08:01:27Z",
+  "platforms": [
+   "tiktok"
+  ],
+  "variant": "B",
+  "format": "five_words",
+  "level": "A2",
+  "lang": "uk",
+  "theme": "midnight",
+  "duration": 11.5,
+  "title": "5 німецьких слів: дім",
+  "key": "five_words:n:Bad,n:Müll,n:Tür,n:Wohnung,n:Zimmer",
+  "runId": "51918912729",
+  "youtube": null,
+  "tiktok": {
+   "publish_id": "v_inbox_file~v2.7723519769168578582",
+   "mode": "inbox",
+   "status": "sent_to_inbox"
+  },
+  "telegram": {
+   "ok": true
+  }
  }
 ]
