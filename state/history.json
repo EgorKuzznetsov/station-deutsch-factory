@@ -4042,5 +4042,36 @@
   "telegram": {
    "ok": true
   }
+ },
+ {
+  "id": "20261226-170126-79826f",
+  "created": "2026-12-26T17:01:35Z",
+  "platforms": [
+   "youtube",
+   "tiktok"
+  ],
+  "variant": "A",
+  "format": "a1_vs_b2",
+  "level": "B2",
+  "lang": "uk",
+  "theme": "midnight",
+  "duration": 13.7,
+  "title": "«Ich will den Job.»: як сказати на B2?",
+  "key": "a1_vs_b2:c07,c17",
+  "runId": "51979294896",
+  "youtube": {
+   "id": "_AMHp131i5s",
+   "url": "https://youtube.com/shorts/_AMHp131i5s",
+   "privacy": "public",
+   "status": "published"
+  },
+  "tiktok": {
+   "publish_id": "v_inbox_file~v2.7723658976755353622",
+   "mode": "inbox",
+   "status": "sent_to_inbox"
+  },
+  "telegram": {
+   "ok": true
+  }
  }
 ]

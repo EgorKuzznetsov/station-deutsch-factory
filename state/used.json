@@ -115,7 +115,8 @@
   "level_test:f03,f26,f43,f54",
   "translate:n:Gehalt",
   "five_words:n:Bad,n:Müll,n:Tür,n:Wohnung,n:Zimmer",
-  "fill_blank:f50"
+  "fill_blank:f50",
+  "a1_vs_b2:c07,c17"
  ],
  "items": {
   "p02": "2026-12-22",
@@ -406,6 +407,8 @@
   "n:Müll": "2026-12-26",
   "n:Tür": "2026-12-26",
   "n:Wohnung": "2026-12-26",
-  "n:Zimmer": "2026-12-26"
+  "n:Zimmer": "2026-12-26",
+  "c07": "2026-12-26",
+  "c17": "2026-12-26"
  }
 }
