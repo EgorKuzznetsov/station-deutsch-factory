@@ -2218,7 +2218,7 @@
    "status": "published",
    "post_id": "7718561466801999143",
    "stats": {
-    "views": 236,
+    "views": 237,
     "likes": 5,
     "comments": 0,
     "shares": 0
@@ -2975,7 +2975,7 @@
    "status": "published",
    "post_id": "7720556349507095847",
    "stats": {
-    "views": 76,
+    "views": 77,
     "likes": 2,
     "comments": 0,
     "shares": 0
@@ -3336,7 +3336,7 @@
    "status": "published",
    "post_id": "7721489110229175591",
    "stats": {
-    "views": 277,
+    "views": 278,
     "likes": 6,
     "comments": 0,
     "shares": 0
@@ -3791,7 +3791,7 @@
    "status": "published",
    "post_id": "7722824535401041191",
    "stats": {
-    "views": 236,
+    "views": 237,
     "likes": 5,
     "comments": 0,
     "shares": 0
@@ -3947,7 +3947,7 @@
    "privacy": "public",
    "status": "published",
    "stats": {
-    "views": 38,
+    "views": 39,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -4034,7 +4034,7 @@
    "privacy": "public",
    "status": "published",
    "stats": {
-    "views": 90,
+    "views": 87,
     "likes": 1,
     "comments": 0,
     "privacy": "public"
@@ -4071,7 +4071,7 @@
    "privacy": "public",
    "status": "published",
    "stats": {
-    "views": 39,
+    "views": 36,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -4158,7 +4158,7 @@
    "privacy": "public",
    "status": "published",
    "stats": {
-    "views": 0,
+    "views": 45,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -4193,7 +4193,13 @@
    "id": "5BVEAHB-d58",
    "url": "https://youtube.com/shorts/5BVEAHB-d58",
    "privacy": "public",
-   "status": "published"
+   "status": "published",
+   "stats": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
   },
   "tiktok": {
    "publish_id": "v_inbox_file~v2.7724030190229653506",
