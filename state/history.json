@@ -4110,5 +4110,30 @@
   "telegram": {
    "ok": true
   }
+ },
+ {
+  "id": "20261227-080146-1f1531",
+  "created": "2026-12-27T08:02:00Z",
+  "platforms": [
+   "tiktok"
+  ],
+  "variant": "B",
+  "format": "mini_exam",
+  "level": "B1",
+  "lang": "uk",
+  "theme": "sunset",
+  "duration": 19.6,
+  "title": "Міні-іспит з німецької: 3 питання",
+  "key": "mini_exam:f49,n:Fluss,n:Kopf",
+  "runId": "52078493020",
+  "youtube": null,
+  "tiktok": {
+   "publish_id": "v_inbox_file~v2.7723890989332695062",
+   "mode": "inbox",
+   "status": "sent_to_inbox"
+  },
+  "telegram": {
+   "ok": true
+  }
  }
 ]
