@@ -118,7 +118,8 @@
   "fill_blank:f50",
   "a1_vs_b2:c07,c17",
   "level_test:f02,f29,f42,f64",
-  "mini_exam:f49,n:Fluss,n:Kopf"
+  "mini_exam:f49,n:Fluss,n:Kopf",
+  "find_error:e18"
  ],
  "items": {
   "p02": "2026-12-22",
@@ -413,6 +414,7 @@
   "c07": "2026-12-26",
   "c17": "2026-12-26",
   "n:Fluss": "2026-12-27",
-  "n:Kopf": "2026-12-27"
+  "n:Kopf": "2026-12-27",
+  "e18": "2026-12-27"
  }
 }

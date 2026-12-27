@@ -4135,5 +4135,36 @@
   "telegram": {
    "ok": true
   }
+ },
+ {
+  "id": "20261227-110124-9acbf1",
+  "created": "2026-12-27T11:01:41Z",
+  "platforms": [
+   "youtube",
+   "tiktok"
+  ],
+  "variant": "B",
+  "format": "find_error",
+  "level": "A2",
+  "lang": "uk",
+  "theme": "sunset",
+  "duration": 10.3,
+  "title": "Знайди помилку (A2): «Er hat den Brief geschreibt.»",
+  "key": "find_error:e18",
+  "runId": "52098561727",
+  "youtube": {
+   "id": "HdWpfZWGbe0",
+   "url": "https://youtube.com/shorts/HdWpfZWGbe0",
+   "privacy": "public",
+   "status": "published"
+  },
+  "tiktok": {
+   "publish_id": "v_inbox_file~v2.7723937282713241622",
+   "mode": "inbox",
+   "status": "sent_to_inbox"
+  },
+  "telegram": {
+   "ok": true
+  }
  }
 ]
