@@ -4209,5 +4209,30 @@
   "telegram": {
    "ok": true
   }
+ },
+ {
+  "id": "20261227-200139-350b64",
+  "created": "2026-12-27T20:01:46Z",
+  "platforms": [
+   "tiktok"
+  ],
+  "variant": "B",
+  "format": "translate",
+  "level": "A1",
+  "lang": "uk",
+  "theme": "sunset",
+  "duration": 10.3,
+  "title": "Що означає «das Problem»? Німецька за 10 секунд",
+  "key": "translate:n:Problem",
+  "runId": "52163635794",
+  "youtube": null,
+  "tiktok": {
+   "publish_id": "v_inbox_file~v2.7724076504304355351",
+   "mode": "inbox",
+   "status": "sent_to_inbox"
+  },
+  "telegram": {
+   "ok": true
+  }
  }
 ]
