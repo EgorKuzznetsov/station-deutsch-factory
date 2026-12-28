@@ -4195,7 +4195,7 @@
    "privacy": "public",
    "status": "published",
    "stats": {
-    "views": 35,
+    "views": 36,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -4280,7 +4280,13 @@
    "id": "yN7OG18ubYg",
    "url": "https://youtube.com/shorts/yN7OG18ubYg",
    "privacy": "public",
-   "status": "published"
+   "status": "published",
+   "stats": {
+    "views": 1,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
   },
   "tiktok": {
    "publish_id": "v_inbox_file~v2.7724308367682045974",
