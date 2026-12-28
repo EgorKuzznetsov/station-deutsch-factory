@@ -4259,5 +4259,36 @@
   "telegram": {
    "ok": true
   }
+ },
+ {
+  "id": "20261228-110123-1a296a",
+  "created": "2026-12-28T11:01:38Z",
+  "platforms": [
+   "youtube",
+   "tiktok"
+  ],
+  "variant": "B",
+  "format": "a1_vs_b2",
+  "level": "B2",
+  "lang": "uk",
+  "theme": "midnight",
+  "duration": 10.3,
+  "title": "«Das ist gut für die Umwelt.»: як сказати на B2?",
+  "key": "a1_vs_b2:c06,c16",
+  "runId": "52281014243",
+  "youtube": {
+   "id": "yN7OG18ubYg",
+   "url": "https://youtube.com/shorts/yN7OG18ubYg",
+   "privacy": "public",
+   "status": "published"
+  },
+  "tiktok": {
+   "publish_id": "v_inbox_file~v2.7724308367682045974",
+   "mode": "inbox",
+   "status": "processing"
+  },
+  "telegram": {
+   "ok": true
+  }
  }
 ]
