@@ -121,7 +121,8 @@
   "mini_exam:f49,n:Fluss,n:Kopf",
   "find_error:e18",
   "level_test:f09,f27,f35,f55",
-  "translate:n:Problem"
+  "translate:n:Problem",
+  "five_words:n:Monat,n:Morgen,n:Nacht,n:Tag,n:Uhr"
  ],
  "items": {
   "p02": "2026-12-22",
@@ -418,6 +419,11 @@
   "n:Fluss": "2026-12-27",
   "n:Kopf": "2026-12-27",
   "e18": "2026-12-27",
-  "n:Problem": "2026-12-27"
+  "n:Problem": "2026-12-27",
+  "n:Monat": "2026-12-28",
+  "n:Morgen": "2026-12-28",
+  "n:Nacht": "2026-12-28",
+  "n:Tag": "2026-12-28",
+  "n:Uhr": "2026-12-28"
  }
 }

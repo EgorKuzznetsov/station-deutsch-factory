@@ -4234,5 +4234,30 @@
   "telegram": {
    "ok": true
   }
+ },
+ {
+  "id": "20261228-080124-464443",
+  "created": "2026-12-28T08:01:31Z",
+  "platforms": [
+   "tiktok"
+  ],
+  "variant": "B",
+  "format": "five_words",
+  "level": "A1",
+  "lang": "uk",
+  "theme": "berlin",
+  "duration": 11.5,
+  "title": "5 німецьких слів: час",
+  "key": "five_words:n:Monat,n:Morgen,n:Nacht,n:Tag,n:Uhr",
+  "runId": "52252687049",
+  "youtube": null,
+  "tiktok": {
+   "publish_id": "v_inbox_file~v2.7724261928922744854",
+   "mode": "inbox",
+   "status": "processing"
+  },
+  "telegram": {
+   "ok": true
+  }
  }
 ]
