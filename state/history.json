@@ -4296,5 +4296,36 @@
   "telegram": {
    "ok": true
   }
+ },
+ {
+  "id": "20261228-170130-cc1113",
+  "created": "2026-12-28T17:01:47Z",
+  "platforms": [
+   "youtube",
+   "tiktok"
+  ],
+  "variant": "B",
+  "format": "find_error",
+  "level": "B1",
+  "lang": "uk",
+  "theme": "midnight",
+  "duration": 10.3,
+  "title": "Знайди помилку (B1): «Mein Bruder ist älter als mich.»",
+  "key": "find_error:e36",
+  "runId": "52342750916",
+  "youtube": {
+   "id": "EjtjM17uiZg",
+   "url": "https://youtube.com/shorts/EjtjM17uiZg",
+   "privacy": "public",
+   "status": "published"
+  },
+  "tiktok": {
+   "publish_id": "v_inbox_file~v2.7724400925418473494",
+   "mode": "inbox",
+   "status": "sent_to_inbox"
+  },
+  "telegram": {
+   "ok": true
+  }
  }
 ]
