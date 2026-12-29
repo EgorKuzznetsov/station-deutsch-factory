@@ -1,22 +1,22 @@
 {
- "updated": "2026-12-29T17:26:01Z",
+ "updated": "2026-12-29T23:47:44Z",
  "weights": {
   "translate": 0.35,
-  "find_error": 1.24,
-  "article": 1.295,
-  "level_test": 1.543,
+  "find_error": 0.961,
+  "article": 1.336,
+  "level_test": 1.592,
   "a1_vs_b2": 0.35,
-  "five_words": 0.457,
-  "phrases": 1.743,
-  "fill_blank": 0.84,
-  "mistakes": 1.572,
-  "mini_exam": 0.732
+  "five_words": 0.472,
+  "phrases": 1.799,
+  "fill_blank": 0.867,
+  "mistakes": 1.622,
+  "mini_exam": 0.755
  },
  "platforms": {
   "youtube": {
    "count": 65,
-   "views": 8654,
-   "avg": 133,
+   "views": 8697,
+   "avg": 134,
    "likes": 63,
    "comments": 3
   },
@@ -32,17 +32,6 @@
   }
  },
  "daily": [
-  {
-   "date": "2026-12-09",
-   "views": {
-    "youtube": 271,
-    "tiktok": 474
-   },
-   "videos": {
-    "youtube": 2,
-    "tiktok": 3
-   }
-  },
   {
    "date": "2026-12-10",
    "views": {
@@ -262,6 +251,17 @@
     "youtube": 1,
     "tiktok": 0
    }
+  },
+  {
+   "date": "2026-12-30",
+   "views": {
+    "youtube": 43,
+    "tiktok": 0
+   },
+   "videos": {
+    "youtube": 0,
+    "tiktok": 0
+   }
   }
  ],
  "slots": {
@@ -284,7 +284,7 @@
   "12:00": {
    "youtube": {
     "count": 31,
-    "views": 5231,
+    "views": 5233,
     "avg": 169,
     "likes": 36,
     "comments": 1
@@ -300,8 +300,8 @@
   "18:00": {
    "youtube": {
     "count": 33,
-    "views": 3408,
-    "avg": 103,
+    "views": 3449,
+    "avg": 105,
     "likes": 26,
     "comments": 2
    },
@@ -368,8 +368,8 @@
   "find_error": {
    "youtube": {
     "count": 7,
-    "views": 794,
-    "avg": 113,
+    "views": 804,
+    "avg": 115,
     "likes": 5,
     "comments": 0
    },
@@ -380,8 +380,8 @@
     "likes": 31,
     "comments": 3
    },
-   "weight": 1.24,
-   "mature": 13
+   "weight": 0.961,
+   "mature": 12
   },
   "article": {
    "youtube": {
@@ -398,13 +398,13 @@
     "likes": 43,
     "comments": 4
    },
-   "weight": 1.295,
+   "weight": 1.336,
    "mature": 12
   },
   "level_test": {
    "youtube": {
     "count": 7,
-    "views": 880,
+    "views": 881,
     "avg": 126,
     "likes": 6,
     "comments": 0
@@ -416,7 +416,7 @@
     "likes": 42,
     "comments": 7
    },
-   "weight": 1.543,
+   "weight": 1.592,
    "mature": 15
   },
   "a1_vs_b2": {
@@ -452,7 +452,7 @@
     "likes": 22,
     "comments": 1
    },
-   "weight": 0.457,
+   "weight": 0.472,
    "mature": 10
   },
   "phrases": {
@@ -470,14 +470,14 @@
     "likes": 76,
     "comments": 9
    },
-   "weight": 1.743,
+   "weight": 1.799,
    "mature": 15
   },
   "fill_blank": {
    "youtube": {
     "count": 4,
-    "views": 651,
-    "avg": 163,
+    "views": 681,
+    "avg": 170,
     "likes": 5,
     "comments": 1
    },
@@ -488,7 +488,7 @@
     "likes": 47,
     "comments": 8
    },
-   "weight": 0.84,
+   "weight": 0.867,
    "mature": 13
   },
   "mistakes": {
@@ -506,14 +506,14 @@
     "likes": 30,
     "comments": 6
    },
-   "weight": 1.572,
+   "weight": 1.622,
    "mature": 9
   },
   "mini_exam": {
    "youtube": {
     "count": 8,
-    "views": 1220,
-    "avg": 152,
+    "views": 1222,
+    "avg": 153,
     "likes": 10,
     "comments": 0
    },
@@ -524,7 +524,7 @@
     "likes": 26,
     "comments": 3
    },
-   "weight": 0.732,
+   "weight": 0.755,
    "mature": 13
   }
  },
@@ -532,8 +532,8 @@
   "A": {
    "youtube": {
     "count": 37,
-    "views": 4120,
-    "avg": 111,
+    "views": 4153,
+    "avg": 112,
     "likes": 35,
     "comments": 2
    },
@@ -548,7 +548,7 @@
   "B": {
    "youtube": {
     "count": 28,
-    "views": 4534,
+    "views": 4544,
     "avg": 162,
     "likes": 28,
     "comments": 1
@@ -563,7 +563,7 @@
   }
  },
  "totals": {
-  "videos": 128,
-  "views": 24222
+  "videos": 129,
+  "views": 24265
  }
 }
