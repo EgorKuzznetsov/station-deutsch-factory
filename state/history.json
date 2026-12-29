@@ -4358,5 +4358,30 @@
   "telegram": {
    "ok": true
   }
+ },
+ {
+  "id": "20261229-080127-1f9c55",
+  "created": "2026-12-29T08:01:39Z",
+  "platforms": [
+   "tiktok"
+  ],
+  "variant": "A",
+  "format": "article",
+  "level": "B1",
+  "lang": "uk",
+  "theme": "mint",
+  "duration": 18.7,
+  "title": "der, die чи das? Medikament, Krankmeldung, Rock",
+  "key": "article:n:Krankmeldung,n:Medikament,n:Rock",
+  "runId": "52477658474",
+  "youtube": null,
+  "tiktok": {
+   "publish_id": "v_inbox_file~v2.7724633051720075286",
+   "mode": "inbox",
+   "status": "sent_to_inbox"
+  },
+  "telegram": {
+   "ok": true
+  }
  }
 ]
