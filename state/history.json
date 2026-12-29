@@ -4420,5 +4420,30 @@
   "telegram": {
    "ok": true
   }
+ },
+ {
+  "id": "20261229-200126-f7a9bc",
+  "created": "2026-12-29T20:01:34Z",
+  "platforms": [
+   "tiktok"
+  ],
+  "variant": "B",
+  "format": "find_error",
+  "level": "A2",
+  "lang": "uk",
+  "theme": "mint",
+  "duration": 10.3,
+  "title": "Знайди помилку (A2): «Ich fahre zu Hause.»",
+  "key": "find_error:e08",
+  "runId": "52602317918",
+  "youtube": null,
+  "tiktok": {
+   "publish_id": "v_inbox_file~v2.7724818613823424534",
+   "mode": "inbox",
+   "status": "sent_to_inbox"
+  },
+  "telegram": {
+   "ok": true
+  }
  }
 ]
