@@ -4383,5 +4383,36 @@
   "telegram": {
    "ok": true
   }
+ },
+ {
+  "id": "20261229-170124-7c9048",
+  "created": "2026-12-29T17:01:32Z",
+  "platforms": [
+   "youtube",
+   "tiktok"
+  ],
+  "variant": "A",
+  "format": "fill_blank",
+  "level": "B1",
+  "lang": "uk",
+  "theme": "mint",
+  "duration": 12.7,
+  "title": "Встав слово: «Ich habe keine Lust, heute ___ kochen.»",
+  "key": "fill_blank:f45",
+  "runId": "52569892732",
+  "youtube": {
+   "id": "FGwNuAD1Y64",
+   "url": "https://youtube.com/shorts/FGwNuAD1Y64",
+   "privacy": "public",
+   "status": "published"
+  },
+  "tiktok": {
+   "publish_id": "v_inbox_file~v2.7724772232689453078",
+   "mode": "inbox",
+   "status": "sent_to_inbox"
+  },
+  "telegram": {
+   "ok": true
+  }
  }
 ]
