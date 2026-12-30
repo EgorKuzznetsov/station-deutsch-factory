@@ -4470,5 +4470,36 @@
   "telegram": {
    "ok": true
   }
+ },
+ {
+  "id": "20261230-193146-4fdbb8",
+  "created": "2026-12-30T19:32:00Z",
+  "platforms": [
+   "youtube",
+   "tiktok"
+  ],
+  "variant": "B",
+  "format": "fill_blank",
+  "level": "B1",
+  "lang": "uk",
+  "theme": "paper",
+  "duration": 10.3,
+  "title": "Встав слово: «Wenn ich reich ___, würde ich reisen.»",
+  "key": "fill_blank:f41",
+  "runId": "52797639688",
+  "youtube": {
+   "id": "jBESmI2Ov9I",
+   "url": "https://youtube.com/shorts/jBESmI2Ov9I",
+   "privacy": "public",
+   "status": "published"
+  },
+  "tiktok": {
+   "publish_id": "v_inbox_file~v2.7725182066627233795",
+   "mode": "inbox",
+   "status": "sent_to_inbox"
+  },
+  "telegram": {
+   "ok": true
+  }
  }
 ]
