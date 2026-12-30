@@ -130,7 +130,8 @@
   "fill_blank:f45",
   "find_error:e08",
   "five_words:n:Hemd,n:Hose,n:Kleid,n:Mantel,n:Mütze",
-  "fill_blank:f41"
+  "fill_blank:f41",
+  "article:n:Katze,n:Probezeit,n:Vertrag"
  ],
  "items": {
   "p02": "2026-12-22",
@@ -444,6 +445,9 @@
   "n:Hose": "2026-12-30",
   "n:Kleid": "2026-12-30",
   "n:Mantel": "2026-12-30",
-  "n:Mütze": "2026-12-30"
+  "n:Mütze": "2026-12-30",
+  "n:Katze": "2026-12-30",
+  "n:Probezeit": "2026-12-30",
+  "n:Vertrag": "2026-12-30"
  }
 }

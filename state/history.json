@@ -4501,5 +4501,30 @@
   "telegram": {
    "ok": true
   }
+ },
+ {
+  "id": "20261230-200129-302cba",
+  "created": "2026-12-30T20:01:37Z",
+  "platforms": [
+   "tiktok"
+  ],
+  "variant": "B",
+  "format": "article",
+  "level": "B1",
+  "lang": "uk",
+  "theme": "sunset",
+  "duration": 13.8,
+  "title": "der, die чи das? Katze, Probezeit, Vertrag",
+  "key": "article:n:Katze,n:Probezeit,n:Vertrag",
+  "runId": "52829088706",
+  "youtube": null,
+  "tiktok": {
+   "publish_id": "v_inbox_file~v2.7725189721961433110",
+   "mode": "inbox",
+   "status": "sent_to_inbox"
+  },
+  "telegram": {
+   "ok": true
+  }
  }
 ]
