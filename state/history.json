@@ -1387,7 +1387,7 @@
    "status": "published",
    "post_id": "7716469845151223073",
    "stats": {
-    "views": 227,
+    "views": 228,
     "likes": 2,
     "comments": 1,
     "shares": 0
@@ -2616,7 +2616,7 @@
    "privacy": "public",
    "status": "published",
    "stats": {
-    "views": 77,
+    "views": 78,
     "likes": 2,
     "comments": 0,
     "privacy": "public"
@@ -2722,7 +2722,7 @@
    "status": "published",
    "post_id": "7719871870555786529",
    "stats": {
-    "views": 44,
+    "views": 45,
     "likes": 4,
     "comments": 0,
     "shares": 0
@@ -3138,7 +3138,7 @@
    "privacy": "public",
    "status": "published",
    "stats": {
-    "views": 945,
+    "views": 946,
     "likes": 7,
     "comments": 0,
     "privacy": "public"
@@ -3368,7 +3368,7 @@
    "status": "published",
    "post_id": "7721665063303662881",
    "stats": {
-    "views": 240,
+    "views": 241,
     "likes": 10,
     "comments": 0,
     "shares": 0
@@ -4282,7 +4282,7 @@
    "privacy": "public",
    "status": "published",
    "stats": {
-    "views": 29,
+    "views": 30,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -4319,7 +4319,7 @@
    "privacy": "public",
    "status": "published",
    "stats": {
-    "views": 86,
+    "views": 87,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -4491,7 +4491,13 @@
    "id": "jBESmI2Ov9I",
    "url": "https://youtube.com/shorts/jBESmI2Ov9I",
    "privacy": "public",
-   "status": "published"
+   "status": "published",
+   "stats": {
+    "views": 30,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
   },
   "tiktok": {
    "publish_id": "v_inbox_file~v2.7725182066627233795",
