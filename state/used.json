@@ -128,7 +128,8 @@
   "level_test:f06,f14,f40,f59",
   "article:n:Krankmeldung,n:Medikament,n:Rock",
   "fill_blank:f45",
-  "find_error:e08"
+  "find_error:e08",
+  "five_words:n:Hemd,n:Hose,n:Kleid,n:Mantel,n:Mütze"
  ],
  "items": {
   "p02": "2026-12-22",
@@ -437,6 +438,11 @@
   "n:Krankmeldung": "2026-12-29",
   "n:Medikament": "2026-12-29",
   "n:Rock": "2026-12-29",
-  "e08": "2026-12-29"
+  "e08": "2026-12-29",
+  "n:Hemd": "2026-12-30",
+  "n:Hose": "2026-12-30",
+  "n:Kleid": "2026-12-30",
+  "n:Mantel": "2026-12-30",
+  "n:Mütze": "2026-12-30"
  }
 }

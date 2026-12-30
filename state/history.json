@@ -4445,5 +4445,30 @@
   "telegram": {
    "ok": true
   }
+ },
+ {
+  "id": "20261230-080124-82a29c",
+  "created": "2026-12-30T08:01:31Z",
+  "platforms": [
+   "tiktok"
+  ],
+  "variant": "A",
+  "format": "five_words",
+  "level": "A1",
+  "lang": "uk",
+  "theme": "paper",
+  "duration": 16.4,
+  "title": "5 німецьких слів: одяг",
+  "key": "five_words:n:Hemd,n:Hose,n:Kleid,n:Mantel,n:Mütze",
+  "runId": "52707824483",
+  "youtube": null,
+  "tiktok": {
+   "publish_id": "v_inbox_file~v2.7725004087443556374",
+   "mode": "inbox",
+   "status": "sent_to_inbox"
+  },
+  "telegram": {
+   "ok": true
+  }
  }
 ]
