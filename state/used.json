@@ -134,7 +134,8 @@
   "article:n:Katze,n:Probezeit,n:Vertrag",
   "level_test:f05,f24,f36,f60",
   "phrases:p04,p07,p12",
-  "find_error:e44"
+  "find_error:e44",
+  "article:n:Blume,n:Handy,n:Lieferung"
  ],
  "items": {
   "p02": "2026-12-22",
@@ -452,6 +453,9 @@
   "n:Katze": "2026-12-30",
   "n:Probezeit": "2026-12-30",
   "n:Vertrag": "2026-12-30",
-  "e44": "2026-12-31"
+  "e44": "2026-12-31",
+  "n:Blume": "2026-12-31",
+  "n:Handy": "2026-12-31",
+  "n:Lieferung": "2026-12-31"
  }
 }

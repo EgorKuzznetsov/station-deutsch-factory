@@ -4631,5 +4631,30 @@
   "telegram": {
    "ok": true
   }
+ },
+ {
+  "id": "20261231-200120-a17508",
+  "created": "2026-12-31T20:01:28Z",
+  "platforms": [
+   "tiktok"
+  ],
+  "variant": "B",
+  "format": "article",
+  "level": "B1",
+  "lang": "uk",
+  "theme": "midnight",
+  "duration": 13.8,
+  "title": "der, die чи das? Blume, Lieferung, Handy",
+  "key": "article:n:Blume,n:Handy,n:Lieferung",
+  "runId": "53029727766",
+  "youtube": null,
+  "tiktok": {
+   "publish_id": "v_inbox_file~v2.7725560748893669398",
+   "mode": "inbox",
+   "status": "sent_to_inbox"
+  },
+  "telegram": {
+   "ok": true
+  }
  }
 ]
