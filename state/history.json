@@ -4557,5 +4557,36 @@
   "telegram": {
    "ok": true
   }
+ },
+ {
+  "id": "20261231-110206-fd63de",
+  "created": "2026-12-31T11:02:23Z",
+  "platforms": [
+   "youtube",
+   "tiktok"
+  ],
+  "variant": "B",
+  "format": "phrases",
+  "level": "B1",
+  "lang": "uk",
+  "theme": "sunset",
+  "duration": 10.3,
+  "title": "Розмовна німецька: «Halb so wild.» і ще 2 фрази",
+  "key": "phrases:p04,p07,p12",
+  "runId": "52952584897",
+  "youtube": {
+   "id": "Xu3lByr6C_Q",
+   "url": "https://youtube.com/shorts/Xu3lByr6C_Q",
+   "privacy": "public",
+   "status": "published"
+  },
+  "tiktok": {
+   "publish_id": "v_inbox_file~v2.7725421844211271702",
+   "mode": "inbox",
+   "status": "sent_to_inbox"
+  },
+  "telegram": {
+   "ok": true
+  }
  }
 ]
