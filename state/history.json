@@ -4588,5 +4588,36 @@
   "telegram": {
    "ok": true
   }
+ },
+ {
+  "id": "20261231-170757-6cd046",
+  "created": "2026-12-31T17:08:18Z",
+  "platforms": [
+   "youtube",
+   "tiktok"
+  ],
+  "variant": "B",
+  "format": "find_error",
+  "level": "B2",
+  "lang": "uk",
+  "theme": "sunset",
+  "duration": 10.3,
+  "title": "Знайди помилку (B2): «Nachdem ich esse, gehe ich spazieren.»",
+  "key": "find_error:e44",
+  "runId": "53004428787",
+  "youtube": {
+   "id": "4OSmJzS6Ar8",
+   "url": "https://youtube.com/shorts/4OSmJzS6Ar8",
+   "privacy": "public",
+   "status": "published"
+  },
+  "tiktok": {
+   "publish_id": "v_inbox_file~v2.7725516140486772758",
+   "mode": "inbox",
+   "status": "sent_to_inbox"
+  },
+  "telegram": {
+   "ok": true
+  }
  }
 ]
