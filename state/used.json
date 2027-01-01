@@ -136,7 +136,8 @@
   "phrases:p04,p07,p12",
   "find_error:e44",
   "article:n:Blume,n:Handy,n:Lieferung",
-  "phrases:p05,p30,p41"
+  "phrases:p05,p30,p41",
+  "five_words:n:Auge,n:Bein,n:Hand,n:Mund,n:Nase"
  ],
  "items": {
   "p02": "2026-12-22",
@@ -457,6 +458,11 @@
   "e44": "2026-12-31",
   "n:Blume": "2026-12-31",
   "n:Handy": "2026-12-31",
-  "n:Lieferung": "2026-12-31"
+  "n:Lieferung": "2026-12-31",
+  "n:Auge": "2027-01-01",
+  "n:Bein": "2027-01-01",
+  "n:Hand": "2027-01-01",
+  "n:Mund": "2027-01-01",
+  "n:Nase": "2027-01-01"
  }
 }

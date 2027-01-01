@@ -4681,5 +4681,36 @@
   "telegram": {
    "ok": true
   }
+ },
+ {
+  "id": "20270101-110134-31f2c5",
+  "created": "2027-01-01T11:01:51Z",
+  "platforms": [
+   "youtube",
+   "tiktok"
+  ],
+  "variant": "B",
+  "format": "five_words",
+  "level": "A1",
+  "lang": "uk",
+  "theme": "sunset",
+  "duration": 11.5,
+  "title": "5 німецьких слів: тіло",
+  "key": "five_words:n:Auge,n:Bein,n:Hand,n:Mund,n:Nase",
+  "runId": "53129067262",
+  "youtube": {
+   "id": "PVylz_t7OeI",
+   "url": "https://youtube.com/shorts/PVylz_t7OeI",
+   "privacy": "public",
+   "status": "published"
+  },
+  "tiktok": {
+   "publish_id": "v_inbox_file~v2.7725792782001981462",
+   "mode": "inbox",
+   "status": "sent_to_inbox"
+  },
+  "telegram": {
+   "ok": true
+  }
  }
 ]
