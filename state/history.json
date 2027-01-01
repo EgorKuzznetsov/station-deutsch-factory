@@ -4656,5 +4656,30 @@
   "telegram": {
    "ok": true
   }
+ },
+ {
+  "id": "20270101-080200-6a67b7",
+  "created": "2027-01-01T08:02:06Z",
+  "platforms": [
+   "tiktok"
+  ],
+  "variant": "B",
+  "format": "phrases",
+  "level": "B1",
+  "lang": "uk",
+  "theme": "paper",
+  "duration": 10.3,
+  "title": "Розмовна німецька: «Das ist mir Wurst.» і ще 2 фрази",
+  "key": "phrases:p05,p30,p41",
+  "runId": "53110271911",
+  "youtube": null,
+  "tiktok": {
+   "publish_id": "v_inbox_file~v2.7725746463212455958",
+   "mode": "inbox",
+   "status": "sent_to_inbox"
+  },
+  "telegram": {
+   "ok": true
+  }
  }
 ]
