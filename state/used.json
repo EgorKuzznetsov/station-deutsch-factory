@@ -138,7 +138,8 @@
   "article:n:Blume,n:Handy,n:Lieferung",
   "phrases:p05,p30,p41",
   "five_words:n:Auge,n:Bein,n:Hand,n:Mund,n:Nase",
-  "mini_exam:f33,n:Beruf,n:Lebenslauf"
+  "mini_exam:f33,n:Beruf,n:Lebenslauf",
+  "phrases:p31,p37,p42"
  ],
  "items": {
   "p02": "2026-12-22",
@@ -221,11 +222,11 @@
   "n:Geld": "2026-12-05",
   "n:Kasse": "2026-12-05",
   "n:Tasche": "2026-12-05",
-  "p31": "2026-12-05",
+  "p31": "2027-01-01",
   "p41": "2027-01-01",
-  "p42": "2026-12-05",
+  "p42": "2027-01-01",
   "e26": "2026-12-05",
-  "p37": "2026-12-05",
+  "p37": "2027-01-01",
   "f02": "2026-12-26",
   "f27": "2026-12-27",
   "f41": "2026-12-30",

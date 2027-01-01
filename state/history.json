@@ -4755,5 +4755,30 @@
   "telegram": {
    "ok": true
   }
+ },
+ {
+  "id": "20270101-200117-54e420",
+  "created": "2027-01-01T20:01:22Z",
+  "platforms": [
+   "tiktok"
+  ],
+  "variant": "B",
+  "format": "phrases",
+  "level": "A2",
+  "lang": "uk",
+  "theme": "sunset",
+  "duration": 10.3,
+  "title": "Розмовна німецька: «Krass!» і ще 2 фрази",
+  "key": "phrases:p31,p37,p42",
+  "runId": "53191804928",
+  "youtube": null,
+  "tiktok": {
+   "publish_id": "v_inbox_file~v2.7725931824358115350",
+   "mode": "inbox",
+   "status": "sent_to_inbox"
+  },
+  "telegram": {
+   "ok": true
+  }
  }
 ]
