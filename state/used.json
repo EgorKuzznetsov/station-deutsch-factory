@@ -137,7 +137,8 @@
   "find_error:e44",
   "article:n:Blume,n:Handy,n:Lieferung",
   "phrases:p05,p30,p41",
-  "five_words:n:Auge,n:Bein,n:Hand,n:Mund,n:Nase"
+  "five_words:n:Auge,n:Bein,n:Hand,n:Mund,n:Nase",
+  "mini_exam:f33,n:Beruf,n:Lebenslauf"
  ],
  "items": {
   "p02": "2026-12-22",
@@ -270,7 +271,7 @@
   "p21": "2026-12-09",
   "p23": "2026-12-09",
   "p36": "2026-12-09",
-  "f33": "2026-12-10",
+  "f33": "2027-01-01",
   "e12": "2026-12-10",
   "m02": "2026-12-10",
   "m17": "2026-12-10",
@@ -463,6 +464,8 @@
   "n:Bein": "2027-01-01",
   "n:Hand": "2027-01-01",
   "n:Mund": "2027-01-01",
-  "n:Nase": "2027-01-01"
+  "n:Nase": "2027-01-01",
+  "n:Beruf": "2027-01-01",
+  "n:Lebenslauf": "2027-01-01"
  }
 }
