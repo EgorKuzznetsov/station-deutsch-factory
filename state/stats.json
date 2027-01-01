@@ -1,48 +1,37 @@
 {
- "updated": "2027-01-01T17:37:03Z",
+ "updated": "2027-01-01T23:53:23Z",
  "weights": {
-  "translate": 0.4,
-  "find_error": 0.901,
-  "article": 0.983,
-  "level_test": 0.801,
-  "a1_vs_b2": 0.479,
+  "translate": 0.406,
+  "find_error": 0.913,
+  "article": 0.864,
+  "level_test": 0.811,
+  "a1_vs_b2": 0.485,
   "five_words": 0.35,
-  "phrases": 2.572,
-  "fill_blank": 0.557,
-  "mistakes": 2.393,
-  "mini_exam": 0.914
+  "phrases": 2.606,
+  "fill_blank": 0.564,
+  "mistakes": 2.425,
+  "mini_exam": 0.926
  },
  "platforms": {
   "youtube": {
    "count": 70,
-   "views": 8942,
-   "avg": 128,
+   "views": 9005,
+   "avg": 129,
    "likes": 63,
    "comments": 3
   },
   "tiktok": {
    "count": 69,
-   "views": 15576,
+   "views": 15577,
    "avg": 226,
    "likes": 365,
    "comments": 44,
    "accountVideos": 72,
-   "accountViews": 16466,
+   "accountViews": 16467,
    "connected": true
   }
  },
  "daily": [
-  {
-   "date": "2026-12-12",
-   "views": {
-    "youtube": 320,
-    "tiktok": 1007
-   },
-   "videos": {
-    "youtube": 2,
-    "tiktok": 3
-   }
-  },
   {
    "date": "2026-12-13",
    "views": {
@@ -262,6 +251,17 @@
     "youtube": 2,
     "tiktok": 0
    }
+  },
+  {
+   "date": "2027-01-02",
+   "views": {
+    "youtube": 63,
+    "tiktok": 1
+   },
+   "videos": {
+    "youtube": 0,
+    "tiktok": 0
+   }
   }
  ],
  "slots": {
@@ -275,7 +275,7 @@
    },
    "tiktok": {
     "count": 19,
-    "views": 3798,
+    "views": 3799,
     "avg": 200,
     "likes": 102,
     "comments": 13
@@ -284,8 +284,8 @@
   "12:00": {
    "youtube": {
     "count": 33,
-    "views": 5394,
-    "avg": 163,
+    "views": 5396,
+    "avg": 164,
     "likes": 36,
     "comments": 1
    },
@@ -300,8 +300,8 @@
   "18:00": {
    "youtube": {
     "count": 35,
-    "views": 3505,
-    "avg": 100,
+    "views": 3566,
+    "avg": 102,
     "likes": 26,
     "comments": 2
    },
@@ -362,14 +362,14 @@
     "likes": 23,
     "comments": 0
    },
-   "weight": 0.4,
+   "weight": 0.406,
    "mature": 6
   },
   "find_error": {
    "youtube": {
     "count": 8,
-    "views": 857,
-    "avg": 107,
+    "views": 861,
+    "avg": 108,
     "likes": 5,
     "comments": 0
    },
@@ -380,7 +380,7 @@
     "likes": 31,
     "comments": 3
    },
-   "weight": 0.901,
+   "weight": 0.913,
    "mature": 14
   },
   "article": {
@@ -398,8 +398,8 @@
     "likes": 43,
     "comments": 4
    },
-   "weight": 0.983,
-   "mature": 14
+   "weight": 0.864,
+   "mature": 13
   },
   "level_test": {
    "youtube": {
@@ -416,7 +416,7 @@
     "likes": 42,
     "comments": 7
    },
-   "weight": 0.801,
+   "weight": 0.811,
    "mature": 15
   },
   "a1_vs_b2": {
@@ -434,13 +434,13 @@
     "likes": 25,
     "comments": 3
    },
-   "weight": 0.479,
+   "weight": 0.485,
    "mature": 11
   },
   "five_words": {
    "youtube": {
     "count": 5,
-    "views": 1560,
+    "views": 1561,
     "avg": 312,
     "likes": 11,
     "comments": 2
@@ -458,7 +458,7 @@
   "phrases": {
    "youtube": {
     "count": 9,
-    "views": 1844,
+    "views": 1845,
     "avg": 205,
     "likes": 12,
     "comments": 0
@@ -470,7 +470,7 @@
     "likes": 76,
     "comments": 9
    },
-   "weight": 2.572,
+   "weight": 2.606,
    "mature": 14
   },
   "fill_blank": {
@@ -488,7 +488,7 @@
     "likes": 47,
     "comments": 8
    },
-   "weight": 0.557,
+   "weight": 0.564,
    "mature": 12
   },
   "mistakes": {
@@ -506,25 +506,25 @@
     "likes": 30,
     "comments": 6
    },
-   "weight": 2.393,
+   "weight": 2.425,
    "mature": 9
   },
   "mini_exam": {
    "youtube": {
     "count": 9,
-    "views": 1224,
-    "avg": 136,
+    "views": 1281,
+    "avg": 142,
     "likes": 10,
     "comments": 0
    },
    "tiktok": {
     "count": 6,
-    "views": 1034,
+    "views": 1035,
     "avg": 172,
     "likes": 26,
     "comments": 3
    },
-   "weight": 0.914,
+   "weight": 0.926,
    "mature": 10
   }
  },
@@ -532,8 +532,8 @@
   "A": {
    "youtube": {
     "count": 38,
-    "views": 4155,
-    "avg": 109,
+    "views": 4212,
+    "avg": 111,
     "likes": 35,
     "comments": 2
    },
@@ -548,14 +548,14 @@
   "B": {
    "youtube": {
     "count": 32,
-    "views": 4787,
+    "views": 4793,
     "avg": 150,
     "likes": 28,
     "comments": 1
    },
    "tiktok": {
     "count": 32,
-    "views": 6165,
+    "views": 6166,
     "avg": 193,
     "likes": 167,
     "comments": 23
@@ -563,7 +563,7 @@
   }
  },
  "totals": {
-  "videos": 139,
-  "views": 24518
+  "videos": 140,
+  "views": 24582
  }
 }
