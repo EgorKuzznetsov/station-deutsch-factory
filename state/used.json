@@ -139,7 +139,8 @@
   "phrases:p05,p30,p41",
   "five_words:n:Auge,n:Bein,n:Hand,n:Mund,n:Nase",
   "mini_exam:f33,n:Beruf,n:Lebenslauf",
-  "phrases:p31,p37,p42"
+  "phrases:p31,p37,p42",
+  "fill_blank:f46"
  ],
  "items": {
   "p02": "2026-12-22",
@@ -288,7 +289,7 @@
   "n:Vermieter": "2026-12-11",
   "f09": "2026-12-27",
   "f18": "2026-12-11",
-  "f46": "2026-12-11",
+  "f46": "2027-01-02",
   "f55": "2026-12-27",
   "f30": "2026-12-12",
   "n:Buch": "2026-12-12",

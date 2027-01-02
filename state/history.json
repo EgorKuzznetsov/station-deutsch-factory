@@ -4780,5 +4780,30 @@
   "telegram": {
    "ok": true
   }
+ },
+ {
+  "id": "20270102-080130-85dc00",
+  "created": "2027-01-02T08:01:37Z",
+  "platforms": [
+   "tiktok"
+  ],
+  "variant": "A",
+  "format": "fill_blank",
+  "level": "B1",
+  "lang": "uk",
+  "theme": "mint",
+  "duration": 12.7,
+  "title": "Встав слово: «Ich spare Geld, ___ ein Auto zu kaufen.»",
+  "key": "fill_blank:f46",
+  "runId": "53269469206",
+  "youtube": null,
+  "tiktok": {
+   "publish_id": "v_inbox_file~v2.7726117400168384534",
+   "mode": "inbox",
+   "status": "sent_to_inbox"
+  },
+  "telegram": {
+   "ok": true
+  }
  }
 ]
